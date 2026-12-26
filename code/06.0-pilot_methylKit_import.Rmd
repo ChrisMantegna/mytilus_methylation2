@@ -1,0 +1,128 @@
+---
+title: "06.0 | Local verified handoff and pilot methylKit import"
+output: html_document
+---
+
+## 1. Directory assignments
+
+```{r}
+config <- if (file.exists("code/06.00-local_config.R")) {
+  "code/06.00-local_config.R"
+} else {
+  "06.00-local_config.R"
+}
+source(config)
+```
+
+## 2. Packages
+
+```{r}
+library(methylKit)
+```
+
+## 3. Data loading and validation
+
+The local copy is checked against **Raven's SHA-256 manifest**, not inferred from basenames. The original metadata remains unchanged.
+
+```{r}
+metadata <- read.delim(file.path(handoff_dir, "sample_manifest.tsv"),
+                       stringsAsFactors = FALSE)
+files <- read.delim(file.path(handoff_dir, "coverage_manifest.tsv"),
+                    stringsAsFactors = FALSE)
+stopifnot(nrow(metadata) == 24L, nrow(files) == 24L,
+          !anyNA(metadata), !anyDuplicated(metadata$sample_id),
+          !anyDuplicated(metadata$sample_code),
+          !anyDuplicated(files$sample_id),
+          setequal(metadata$sample_id, files$sample_id))
+# Explicitly join by the original sequencing sample ID.
+files <- files[match(metadata$sample_id, files$sample_id), ]
+stopifnot(identical(metadata$sample_id, files$sample_id))
+stopifnot(all(grepl("^[A-Za-z0-9_-]+$", metadata$sample_id)))
+expected_paths <- file.path("methylation_extraction", run_id, "full",
+                            metadata$sample_id,
+                            paste0(metadata$sample_id, ".bismark.cov.gz"))
+stopifnot(identical(files$cov_relative_path, expected_paths))
+metadata$path_cov_raw <- file.path(output_dir, files$cov_relative_path)
+metadata$coverage_sha256 <- files$sha256
+stopifnot(all(file.exists(metadata$path_cov_raw)),
+          all(file.info(metadata$path_cov_raw)$size == files$bytes))
+# macOS has shasum; hash one file at a time without loading it into R.
+for (i in seq_len(nrow(metadata))) {
+  result <- system2("/usr/bin/shasum",
+                    args = c("-a", "256", shQuote(metadata$path_cov_raw[i])),
+                    stdout = TRUE)
+  stopifnot(length(result) == 1L,
+            strsplit(result, "[[:space:]]+")[[1]][1] == files$sha256[i])
+}
+stopifnot(all(tolower(metadata$pah_group) %in% c("low", "high")),
+          all(metadata$treatment == as.integer(tolower(metadata$pah_group) == "high")),
+          all(table(metadata$treatment) == 12L),
+          length(unique(metadata$site_name)) == 6L,
+          all(table(metadata$site_name) == 4L))
+for (site in unique(metadata$site_name)) {
+  rows <- metadata[metadata$site_name == site, ]
+  stopifnot(length(unique(rows$treatment)) == 1L,
+            setequal(rows$replicate_within_site, 1:4))
+}
+print(table(metadata$site_name, metadata$pah_group))
+write.csv(metadata, file.path(inventory_dir, "metadata_analysis.csv"), row.names = FALSE)
+```
+
+## 4. Preview the standard Bismark coverage fields
+
+```{r}
+# Historical candidate: Elliott Bay first replicate, change only if necessary.
+pilot_code <- "EB60"
+pilot <- metadata[metadata$sample_code == pilot_code, ]
+stopifnot(nrow(pilot) == 1L)
+con <- gzfile(pilot$path_cov_raw, "rt")
+preview <- read.delim(con, header = FALSE, nrows = 100)
+close(con)
+stopifnot(nrow(preview) > 0, ncol(preview) == 6)
+names(preview) <- c("chr", "start", "end", "percent", "numCs", "numTs")
+depth <- preview$numCs + preview$numTs
+stopifnot(all(preview$start == preview$end), all(preview$start >= 1),
+          all(depth >= 1), all(abs(preview$percent - 100 * preview$numCs / depth) < 0.02))
+head(preview)
+```
+
+## 5. Analysis parameters and pilot import
+
+Import the unfiltered CpG coverage. Coverage thresholds belong to later sensitivity analyses; mincov=1 is the raw baseline. Tabix stores the data on the external volume instead of loading all loci in memory.
+
+```{r}
+pilot_dir <- file.path(object_dir, "pilot_cov1")
+if (dir.exists(pilot_dir)) stop("Pilot directory already exists; inspect or rename it before re-running.")
+dir.create(pilot_dir, recursive = TRUE)
+elapsed <- system.time({
+  methyl_pilot <- methRead(location = pilot$path_cov_raw,
+                           sample.id = pilot$sample_code,
+                           assembly = assembly,
+                           context = "CpG",
+                           pipeline = "bismarkCoverage",
+                           mincov = 1,
+                           dbtype = "tabix",
+                           dbdir = pilot_dir)
+})
+stopifnot(inherits(methyl_pilot, "methylRawDB"),
+          identical(as.character(getSampleID(methyl_pilot)), pilot$sample_code))
+show(methyl_pilot)
+```
+
+## 6. Export and verify
+
+```{r}
+rds <- file.path(pilot_dir, "methyl_pilot.rds")
+saveRDS(methyl_pilot, rds)
+reloaded <- readRDS(rds)
+stopifnot(inherits(reloaded, "methylRawDB"),
+          identical(as.character(getSampleID(reloaded)), pilot$sample_code),
+          file.exists(getDBPath(reloaded)))
+write.csv(data.frame(sample_code = pilot$sample_code,
+                     input_bytes = file.info(pilot$path_cov_raw)$size,
+                     elapsed_seconds = unname(elapsed["elapsed"]),
+                     methylKit_version = as.character(packageVersion("methylKit"))),
+          file.path(qc_dir, "pilot_import_summary.csv"), row.names = FALSE)
+writeLines(capture.output(sessionInfo()), file.path(logs_dir, "pilot_session.txt"))
+writeLines(as.character(Sys.time()), file.path(pilot_dir, "PASS"))
+```

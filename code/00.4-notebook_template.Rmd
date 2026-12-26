@@ -1,0 +1,28 @@
+---
+title: "NN.N | Short descriptive title"
+output: html_document
+---
+
+## 1. Directory assignments
+
+Define paths and parameters in one place.
+
+## 2. Packages
+
+Load only required packages and record versions.
+
+## 3. Data loading and validation
+
+Check existence, format, expected sample count, identifiers and treatments.
+
+## 4. Analysis parameters
+
+State the decision, its rationale and alternative candidates.
+
+## 5. Processing and quality control
+
+Use readable base R when possible. Verify outputs and explicitly report failures.
+
+## 6. Export and reproducibility
+
+Write results, a manifest and session information. Preserve inputs and previous analysis runs.

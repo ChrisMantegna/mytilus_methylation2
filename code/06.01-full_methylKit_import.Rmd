@@ -1,0 +1,101 @@
+---
+title: "06.01 | Full methylKit tabix import"
+output: html_document
+---
+
+## 1. Directory assignments
+
+```{r}
+config <- if (file.exists("code/06.00-local_config.R")) {
+  "code/06.00-local_config.R"
+} else {
+  "06.00-local_config.R"
+}
+source(config)
+```
+
+## 2. Packages
+
+```{r}
+library(methylKit)
+```
+
+## 3. Data loading and verification
+
+Run the pilot notebook first. Repeat the hash check at production import so replacing a coverage file after the pilot cannot silently change inputs.
+
+```{r}
+stopifnot(file.exists(file.path(object_dir, "pilot_cov1", "PASS")))
+metadata <- read.csv(file.path(inventory_dir, "metadata_analysis.csv"),
+                     stringsAsFactors = FALSE)
+stopifnot(nrow(metadata) == 24L, !anyNA(metadata),
+          !anyDuplicated(metadata$sample_id),
+          !anyDuplicated(metadata$sample_code),
+          !anyDuplicated(metadata$path_cov_raw),
+          all(file.exists(metadata$path_cov_raw)),
+          all(metadata$treatment == as.integer(tolower(metadata$pah_group) == "high")),
+          all(table(metadata$treatment) == 12L))
+for (i in seq_len(nrow(metadata))) {
+  result <- system2("/usr/bin/shasum",
+                    args = c("-a", "256", shQuote(metadata$path_cov_raw[i])),
+                    stdout = TRUE)
+  stopifnot(length(result) == 1L,
+            strsplit(result, "[[:space:]]+")[[1]][1] == metadata$coverage_sha256[i])
+}
+print(table(metadata$site_name, metadata$treatment))
+```
+
+## 4. Analysis parameters and import
+
+Fresh database directory; never overwrite an existing import, and do not relocate tabix files independently of their R objects.
+
+```{r}
+raw_dir <- file.path(object_dir, "raw_cov1")
+if (dir.exists(raw_dir)) stop("Existing raw_cov1 directory; inspect or rename it, never overwrite automatically.")
+dir.create(raw_dir, recursive = TRUE)
+elapsed <- system.time({
+  methyl_raw <- methRead(location = as.list(metadata$path_cov_raw),
+                         sample.id = as.list(metadata$sample_code),
+                         treatment = as.integer(metadata$treatment),
+                         assembly = assembly,
+                         context = "CpG",
+                         pipeline = "bismarkCoverage",
+                         mincov = 1,
+                         dbtype = "tabix",
+                         dbdir = raw_dir)
+})
+```
+
+## 5. Validate imported structure
+
+```{r}
+stopifnot(inherits(methyl_raw, "methylRawListDB"),
+          length(methyl_raw) == 24L,
+          identical(as.character(unlist(getSampleID(methyl_raw))), metadata$sample_code),
+          identical(as.integer(getTreatment(methyl_raw)), as.integer(metadata$treatment)))
+paths <- unlist(lapply(methyl_raw, getDBPath))
+stopifnot(length(paths) == 24L, all(file.exists(paths)), !anyDuplicated(paths))
+print(table(getTreatment(methyl_raw)))
+```
+
+## 6. Export and reload
+
+```{r}
+rds <- file.path(raw_dir, "methyl_raw_cov1.rds")
+saveRDS(methyl_raw, rds)
+reloaded <- readRDS(rds)
+stopifnot(inherits(reloaded, "methylRawListDB"),
+          length(reloaded) == 24L,
+          identical(as.character(unlist(getSampleID(reloaded))), metadata$sample_code),
+          identical(as.integer(getTreatment(reloaded)), as.integer(metadata$treatment)),
+          all(file.exists(unlist(lapply(reloaded, getDBPath)))))
+write.csv(metadata, file.path(raw_dir, "import_manifest.csv"), row.names = FALSE)
+write.csv(data.frame(samples = length(reloaded),
+                     elapsed_seconds = unname(elapsed["elapsed"]),
+                     methylKit_version = as.character(packageVersion("methylKit"))),
+          file.path(qc_dir, "full_import_summary.csv"), row.names = FALSE)
+writeLines(capture.output(sessionInfo()), file.path(logs_dir, "full_import_session.txt"))
+writeLines(as.character(Sys.time()), file.path(raw_dir, "PASS"))
+```
+
+The next phase covers per-sample depth distributions, coverage retention, site-aware comparisons and sensitivity analysis. This notebook deliberately stops at a verified raw import.
