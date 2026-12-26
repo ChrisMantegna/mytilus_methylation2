@@ -1,0 +1,25 @@
+sample_id	sample_code	site_name	pah_group	treatment	replicate_within_site
+69M	EB60	Elliot Bay, Myrtle Edwards	High	1	1
+70M	EB61	Elliot Bay, Myrtle Edwards	High	1	2
+71M	EB62	Elliot Bay, Myrtle Edwards	High	1	3
+72M	EB63	Elliot Bay, Myrtle Edwards	High	1	4
+78M	SA40	Seattle Aquarium, Pier 59	High	1	1
+79M	SA41	Seattle Aquarium, Pier 59	High	1	2
+80M	SA42	Seattle Aquarium, Pier 59	High	1	3
+81M	SA43	Seattle Aquarium, Pier 59	High	1	4
+92M	SC50	Smith Cove, Terminal 91	High	1	1
+93M	SC51	Smith Cove, Terminal 91	High	1	2
+94M	SC52	Smith Cove, Terminal 91	High	1	3
+95M	SC53	Smith Cove, Terminal 91	High	1	4
+105M	HC20	Hood Canal Holly	Low	0	1
+106M	HC21	Hood Canal Holly	Low	0	2
+107M	HC22	Hood Canal Holly	Low	0	3
+109M	HC23	Hood Canal Holly	Low	0	4
+239M	AP10	Aiston Preserve	Low	0	1
+240M	AP11	Aiston Preserve	Low	0	2
+241M	AP12	Aiston Preserve	Low	0	3
+242M	AP13	Aiston Preserve	Low	0	4
+269M	BS30	Broad Spit, Fisherman's Point	Low	0	1
+270M	BS31	Broad Spit, Fisherman's Point	Low	0	2
+271M	BS32	Broad Spit, Fisherman's Point	Low	0	3
+272M	BS33	Broad Spit, Fisherman's Point	Low	0	4
