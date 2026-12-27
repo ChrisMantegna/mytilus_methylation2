@@ -7,7 +7,7 @@ require_file "$REF_QC/reference.PASS"
 [[ "$(cat "$REF_QC/reference.PASS")" == "$(file_sha "$GENOME_FASTA")" ]] || die "Reference changed after verification"
 space_check "$GENOME_DIR"
 lock_settings "$REF_QC/index" "reference_sha=$(file_sha "$GENOME_FASTA")" "bowtie2=$(version "$BOWTIE2_BIN")" "bismark_prep=$BISMARK_PREP_BIN"
-if [[ ! -s "$REF_QC/index/PASS" ]]; then
+if [[ "${1:-}" != "--verify-only" && ! -s "$REF_QC/index/PASS" ]]; then
     if [[ -d "$GENOME_DIR/Bisulfite_Genome" ]]; then
         mv "$GENOME_DIR/Bisulfite_Genome" "$GENOME_DIR/Bisulfite_Genome.incomplete.$(date +%s).$$"
     fi
@@ -17,13 +17,24 @@ fi
 cut -f1 "$REF_QC/reference_sequence_dictionary.tsv" | tail -n +2 | LC_ALL=C sort > "$REF_QC/index/expected_names.txt"
 for pair in CT GA; do
     d="$GENOME_DIR/Bisulfite_Genome/${pair}_conversion"
-    first="$(one_file "$d/"*.1.bt2 "$d/"*.1.bt2l)"
-    prefix="${first%.1.bt2}"; prefix="${prefix%.1.bt2l}"
+    # Explicit index prefix for CT or GA conversion.
+# Avoid matching reverse-index files.
+prefix="$d/BS_${pair}"
+
+# Verify whether a standard or large Bowtie2 index exists.
+if [[ -s "$prefix.1.bt2" ]]; then
+    extension="bt2"
+elif [[ -s "$prefix.1.bt2l" ]]; then
+    extension="bt2l"
+else
+    die "Bowtie2 index missing for $pair conversion"
+fi
     "$BOWTIE2_INSPECT_BIN" -n "$prefix" | awk '{print $1}' | sed -E 's/_(CT|GA)_converted$//' | LC_ALL=C sort > "$REF_QC/index/${pair}_names.txt"
     diff -u "$REF_QC/index/expected_names.txt" "$REF_QC/index/${pair}_names.txt"
+    # Verify all six index components exist and are nonempty.
     for suffix in 1 2 3 4 rev.1 rev.2; do
-        one_file "$prefix.$suffix".bt2* >/dev/null
-    done
+      require_file "$prefix.$suffix.$extension"
+done
 done
 date > "$REF_QC/index/PASS"
 note "PASS: both indexes complete and dictionary names concordant."
