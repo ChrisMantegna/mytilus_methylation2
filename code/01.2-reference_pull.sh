@@ -13,7 +13,9 @@ unzip -tq "$zip"
 mkdir -p "$REF_DIR/unpacked" "$GENOME_DIR"
 unzip -oq "$zip" -d "$REF_DIR/unpacked"
 src="$REF_DIR/unpacked/ncbi_dataset/data/$ASSEMBLY"
-fasta="$(one_file "$src/"*_genomic.fna)"
+# Select the full genomic FASTA using the assembly accession.
+# This excludes the coding-sequence FASTA.
+fasta="$(one_file "$src/${ASSEMBLY}_"*_genomic.fna)"
 require_file "$src/sequence_report.jsonl"
 require_file "$src/genomic.gff"
 if [[ -e "$GENOME_FASTA" ]]; then
