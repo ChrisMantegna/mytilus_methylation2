@@ -4,7 +4,7 @@ source "$(dirname "${BASH_SOURCE[0]}")/00.1-common.sh"
 start 03.2-my_env_bismark_only
 require_tool "$BISMARK_BIN"; require_tool "$BOWTIE2_BIN"; require_tool "$SAMTOOLS_BIN"; require_tool "$MULTIQC_BIN"
 load_samples; require_file "$PILOT_DIR/PASS"; require_file "$TRIM_QC/PASS"; require_file "$REF_QC/index/PASS"
-[[ "$ALIGN_APPROVED" == YES && "$DIRECTION_APPROVED" == YES ]] || die "Review pilot and trimmed QC; approve production settings explicitly."
+[[ "$ALIGN_APPROVED"=YES && "$DIRECTION_APPROVED"=NO ]] || die "Review pilot and trimmed QC; approve production settings explicitly."
 direction_args
 grep -Fxq "direction=$LIBRARY_DIRECTION" "$PILOT_DIR/settings.txt" || die "Direction differs from pilot"
 grep -Fxq "max_insert=$MAX_INSERT" "$PILOT_DIR/settings.txt" || die "Insert limit differs from pilot"

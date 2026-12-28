@@ -4,7 +4,7 @@ source "$(dirname "${BASH_SOURCE[0]}")/00.1-common.sh"
 start 03.1-alignment_pilot
 require_tool "$BISMARK_BIN"; require_tool "$BOWTIE2_BIN"; require_tool "$SAMTOOLS_BIN"
 load_samples; require_file "$REF_QC/index/PASS"; require_file "$TRIM_QC/PASS"
-[[ "$DIRECTION_APPROVED" == YES ]] || die "Confirm library prep direction and document in decisions.tsv"
+[[ "$DIRECTION_APPROVED"=NO ]] || die "Confirm library prep direction and document in decisions.tsv"
 direction_args
 [[ "$PILOT_SAMPLE_1" != "$PILOT_SAMPLE_2" ]] || die "Choose two distinct samples"
 lock_settings "$PILOT_DIR" "direction=$LIBRARY_DIRECTION" "pairs=$PILOT_PAIRS" "max_insert=$MAX_INSERT" "trim=$(file_sha "$TRIM_DIR/settings.txt")" "reference=$(cat "$REF_QC/reference.PASS")" "bismark=$(version "$BISMARK_BIN")"

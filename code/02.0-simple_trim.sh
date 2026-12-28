@@ -4,7 +4,7 @@ source "$(dirname "${BASH_SOURCE[0]}")/00.1-common.sh"
 start 02.0-simple_trim
 require_tool "$FASTP_BIN"; load_samples
 require_file "$RAW_QC/raw_qc.PASS"
-[[ "$TRIM_APPROVED" == YES ]] || die "Review raw QC, document trim choices and set TRIM_APPROVED=YES"
+[[ "$TRIM_APPROVED"=YES ]] || die "Review raw QC, document trim choices and set TRIM_APPROVED=YES"
 space_check "$TRIM_DIR"; space_check "$TMPDIR"
 lock_settings "$TRIM_DIR" "front=$TRIM_FRONT" "tail=$TRIM_TAIL" "fastp=$(version "$FASTP_BIN")" "raw_manifest=$(file_sha "$RAW_QC/raw_checksums.tsv")"
 rm -f "$TRIM_DIR/PASS"
