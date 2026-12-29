@@ -1,0 +1,4 @@
+[2026-12-26 17:05:57] 01.2-reference_pull | host raven | run raven_rebuild_01
+No errors detected in compressed data of /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/ref/GCF_036588685.1/ref.zip.
+code/01.2-reference_pull.sh: line 26: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/output/reference_qc/GCF_036588685.1/reference_sha256.txt: No such file or directory
+FAILED at line 26 (exit 1)

@@ -1,0 +1,2 @@
+source=https://owl.fish.washington.edu/nightingales/M_trossulus
+manifest=e73b61ae8a740ee61499c450fa83337d0c689d99cb0c25b403567ce3cf87b62a

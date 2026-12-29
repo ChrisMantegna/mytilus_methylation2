@@ -1,0 +1,2 @@
+[2026-12-27 21:19:14] 03.1-alignment_pilot | host raven | run raven_rebuild_01
+code/03.1-alignment_pilot.sh: line 7: conditional binary operator expected

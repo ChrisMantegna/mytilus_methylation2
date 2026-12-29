@@ -1,0 +1,2530 @@
+[2026-12-26 17:17:36] 03.0-bisulfite_index | host raven | run raven_rebuild_01
+Using 4 threads for the top and bottom strand indexing processes each, so using 8 cores in total
+Writing bisulfite genomes out into a single MFA (multi FastA) file
+
+Bisulfite Genome Indexer version v0.25.1 (last modified: 19 May 2022)
+
+Step I - Prepare genome folders - completed
+
+
+
+Total number of conversions performed:
+C->T:	210201209
+G->A:	210207269
+
+Step II - Genome bisulfite conversions - completed
+
+
+Bismark Genome Preparation - Step III: Launching the Bowtie 2 indexer
+Please be aware that this process can - depending on genome size - take several hours!
+Settings:
+  Output files: "BS_CT.*.bt2"
+  Line rate: 6 (line is 64 bytes)
+  Lines per side: 1 (side is 64 bytes)
+  Offset rate: 4 (one in 16)
+  FTable chars: 10
+  Strings: unpacked
+  Max bucket size: default
+  Max bucket size, sqrt multiplier: default
+  Max bucket size, len divisor: 16
+  Difference-cover sample period: 1024
+  Endianness: little
+  Actual local endianness: little
+  Sanity checking: disabled
+  Assertions: disabled
+  Random seed: 0
+  Sizeofs: void*:8, int:4, long:8, size_t:8
+Input files DNA, FASTA:
+  genome_mfa.CT_conversion.fa
+Building a SMALL index
+Reading reference sizes
+Settings:
+  Output files: "BS_GA.*.bt2"
+  Line rate: 6 (line is 64 bytes)
+  Lines per side: 1 (side is 64 bytes)
+  Offset rate: 4 (one in 16)
+  FTable chars: 10
+  Strings: unpacked
+  Max bucket size: default
+  Max bucket size, sqrt multiplier: default
+  Max bucket size, len divisor: 16
+  Difference-cover sample period: 1024
+  Endianness: little
+  Actual local endianness: little
+  Sanity checking: disabled
+  Assertions: disabled
+  Random seed: 0
+  Sizeofs: void*:8, int:4, long:8, size_t:8
+Input files DNA, FASTA:
+  genome_mfa.GA_conversion.fa
+Building a SMALL index
+Reading reference sizes
+  Time reading reference sizes: 00:00:07
+Calculating joined length
+Writing header
+Reserving space for joined string
+Joining reference sequences
+  Time reading reference sizes: 00:00:07
+Calculating joined length
+Writing header
+Reserving space for joined string
+Joining reference sequences
+  Time to join reference sequences: 00:00:08
+bmax according to bmaxDivN setting: 81155272
+Using parameters --bmax 60866454 --dcv 1024
+  Doing ahead-of-time memory usage test
+  Time to join reference sequences: 00:00:08
+bmax according to bmaxDivN setting: 81155272
+Using parameters --bmax 60866454 --dcv 1024
+  Doing ahead-of-time memory usage test
+  Passed!  Constructing with these parameters: --bmax 60866454 --dcv 1024
+Constructing suffix-array element generator
+Building DifferenceCoverSample
+  Building sPrime
+  Building sPrimeOrder
+  V-Sorting samples
+  Passed!  Constructing with these parameters: --bmax 60866454 --dcv 1024
+Constructing suffix-array element generator
+Building DifferenceCoverSample
+  Building sPrime
+  Building sPrimeOrder
+  V-Sorting samples
+  V-Sorting samples time: 00:00:23
+  Allocating rank array
+  Ranking v-sort output
+  V-Sorting samples time: 00:00:25
+  Allocating rank array
+  Ranking v-sort output
+  Ranking v-sort output time: 00:00:14
+  Invoking Larsson-Sadakane on ranks
+  Ranking v-sort output time: 00:00:14
+  Invoking Larsson-Sadakane on ranks
+  Invoking Larsson-Sadakane on ranks time: 00:00:15
+  Sanity-checking and returning
+Building samples
+Reserving space for 44 sample suffixes
+Generating random suffixes
+QSorting 44 sample offsets, eliminating duplicates
+QSorting sample offsets, eliminating duplicates time: 00:00:00
+Multikey QSorting 44 samples
+  (Using difference cover)
+  Multikey QSorting samples time: 00:00:00
+Calculating bucket sizes
+  Invoking Larsson-Sadakane on ranks time: 00:00:15
+  Sanity-checking and returning
+Building samples
+Reserving space for 44 sample suffixes
+Generating random suffixes
+QSorting 44 sample offsets, eliminating duplicates
+QSorting sample offsets, eliminating duplicates time: 00:00:00
+Multikey QSorting 44 samples
+  (Using difference cover)
+  Multikey QSorting samples time: 00:00:00
+Calculating bucket sizes
+Splitting and merging
+  Splitting and merging time: 00:00:00
+Split 8, merged 21; iterating...
+Splitting and merging
+  Splitting and merging time: 00:00:00
+Split 5, merged 21; iterating...
+Splitting and merging
+  Splitting and merging time: 00:00:00
+Split 5, merged 6; iterating...
+Splitting and merging
+  Splitting and merging time: 00:00:00
+Split 3, merged 4; iterating...
+Splitting and merging
+  Splitting and merging time: 00:00:00
+Split 1, merged 1; iterating...
+Splitting and merging
+  Splitting and merging time: 00:00:00
+Split 2, merged 1; iterating...
+Splitting and merging
+  Splitting and merging time: 00:00:00
+Avg bucket size: 4.18866e+07 (target: 60866453)
+Converting suffix-array elements to index image
+Allocating ftab, absorbFtab
+Entering Ebwt loop
+Getting block 1 of 31
+  Reserving size (60866454) for bucket 1
+Getting block 2 of 31
+  Calculating Z arrays for bucket 1
+  Reserving size (60866454) for bucket 2
+Getting block 3 of 31
+  Reserving size (60866454) for bucket 3
+  Entering block accumulator loop for bucket 1:
+  Calculating Z arrays for bucket 2
+  Calculating Z arrays for bucket 3
+  Entering block accumulator loop for bucket 3:
+  Entering block accumulator loop for bucket 2:
+Splitting and merging
+  Splitting and merging time: 00:00:00
+Split 1, merged 1; iterating...
+  bucket 1: 10%
+  bucket 2: 10%
+  bucket 3: 10%
+  bucket 1: 20%
+  bucket 2: 20%
+  bucket 3: 20%
+  bucket 1: 30%
+  bucket 2: 30%
+  bucket 3: 30%
+  bucket 1: 40%
+  bucket 2: 40%
+  bucket 3: 40%
+  bucket 1: 50%
+  bucket 2: 50%
+  bucket 3: 50%
+  bucket 1: 60%
+  bucket 2: 60%
+  bucket 3: 60%
+  bucket 1: 70%
+  bucket 2: 70%
+  bucket 3: 70%
+  bucket 1: 80%
+  bucket 2: 80%
+  bucket 3: 80%
+  bucket 1: 90%
+  bucket 2: 90%
+  bucket 3: 90%
+  bucket 1: 100%
+  Sorting block of length 57737626 for bucket 1
+  (Using difference cover)
+  bucket 2: 100%
+  Sorting block of length 7927576 for bucket 2
+  (Using difference cover)
+  bucket 3: 100%
+  Sorting block of length 54201732 for bucket 3
+  (Using difference cover)
+Splitting and merging
+  Splitting and merging time: 00:00:00
+Split 1, merged 1; iterating...
+Avg bucket size: 4.47753e+07 (target: 60866453)
+Converting suffix-array elements to index image
+Allocating ftab, absorbFtab
+Entering Ebwt loop
+Getting block 1 of 29
+  Reserving size (60866454) for bucket 1
+  Calculating Z arrays for bucket 1
+  Entering block accumulator loop for bucket 1:
+Getting block 2 of 29
+  Reserving size (60866454) for bucket 2
+Getting block 3 of 29
+  Reserving size (60866454) for bucket 3
+  Calculating Z arrays for bucket 2
+  Calculating Z arrays for bucket 3
+  Entering block accumulator loop for bucket 3:
+  Entering block accumulator loop for bucket 2:
+  Sorting block time: 00:00:07
+Returning block of 7927577 for bucket 2
+Getting block 4 of 31
+  Reserving size (60866454) for bucket 4
+  Calculating Z arrays for bucket 4
+  Entering block accumulator loop for bucket 4:
+  bucket 1: 10%
+  bucket 2: 10%
+  bucket 3: 10%
+  bucket 1: 20%
+  bucket 4: 10%
+  bucket 2: 20%
+  bucket 3: 20%
+  bucket 1: 30%
+  bucket 2: 30%
+  bucket 4: 20%
+  bucket 3: 30%
+  bucket 1: 40%
+  bucket 2: 40%
+  bucket 4: 30%
+  bucket 3: 40%
+  bucket 1: 50%
+  bucket 2: 50%
+  bucket 4: 40%
+  bucket 3: 50%
+  bucket 1: 60%
+  bucket 2: 60%
+  bucket 3: 60%
+  bucket 1: 70%
+  bucket 4: 50%
+  bucket 2: 70%
+  bucket 1: 80%
+  bucket 4: 60%
+  bucket 3: 70%
+  bucket 2: 80%
+  bucket 1: 90%
+  bucket 2: 90%
+  bucket 3: 80%
+  bucket 4: 70%
+  bucket 1: 100%
+  Sorting block of length 58364308 for bucket 1
+  (Using difference cover)
+  bucket 2: 100%
+  Sorting block of length 16329647 for bucket 2
+  (Using difference cover)
+  bucket 3: 90%
+  bucket 4: 80%
+  bucket 3: 100%
+  Sorting block of length 50367085 for bucket 3
+  (Using difference cover)
+  bucket 4: 90%
+  bucket 4: 100%
+  Sorting block of length 37650173 for bucket 4
+  (Using difference cover)
+  Sorting block time: 00:00:19
+Returning block of 16329648 for bucket 2
+Getting block 4 of 29
+  Reserving size (60866454) for bucket 4
+  Calculating Z arrays for bucket 4
+  Entering block accumulator loop for bucket 4:
+  bucket 4: 10%
+  bucket 4: 20%
+  bucket 4: 30%
+  bucket 4: 40%
+  Sorting block time: 00:00:54
+Returning block of 54201733 for bucket 3
+Getting block 5 of 31
+  Reserving size (60866454) for bucket 5
+  Calculating Z arrays for bucket 5
+  Entering block accumulator loop for bucket 5:
+  bucket 4: 50%
+  Sorting block time: 00:00:58
+Returning block of 57737627 for bucket 1
+  bucket 4: 60%
+  bucket 5: 10%
+Getting block 6 of 31
+  Reserving size (60866454) for bucket 6
+  Calculating Z arrays for bucket 6
+  Entering block accumulator loop for bucket 6:
+  bucket 4: 70%
+  bucket 5: 20%
+  bucket 6: 10%
+  bucket 4: 80%
+  bucket 5: 30%
+  bucket 6: 20%
+  bucket 4: 90%
+  bucket 5: 40%
+  bucket 4: 100%
+  Sorting block of length 58224226 for bucket 4
+  (Using difference cover)
+  bucket 6: 30%
+  bucket 5: 50%
+  Sorting block time: 00:00:38
+Returning block of 37650174 for bucket 4
+  bucket 6: 40%
+Getting block 7 of 31
+  Reserving size (60866454) for bucket 7
+  Calculating Z arrays for bucket 7
+  Entering block accumulator loop for bucket 7:
+  bucket 5: 60%
+  bucket 6: 50%
+  bucket 7: 10%
+  bucket 5: 70%
+  bucket 6: 60%
+  bucket 7: 20%
+  bucket 5: 80%
+  bucket 6: 70%
+  bucket 7: 30%
+  bucket 5: 90%
+  bucket 6: 80%
+  bucket 7: 40%
+  bucket 5: 100%
+  Sorting block of length 35865043 for bucket 5
+  (Using difference cover)
+  bucket 6: 90%
+  bucket 7: 50%
+  Sorting block time: 00:00:59
+Returning block of 50367086 for bucket 3
+  bucket 6: 100%
+  Sorting block of length 27749525 for bucket 6
+  (Using difference cover)
+Getting block 5 of 29
+  Reserving size (60866454) for bucket 5
+  Calculating Z arrays for bucket 5
+  Entering block accumulator loop for bucket 5:
+  bucket 7: 60%
+  bucket 5: 10%
+  bucket 7: 70%
+  bucket 5: 20%
+  Sorting block time: 00:01:09
+Returning block of 58364309 for bucket 1
+  bucket 7: 80%
+  bucket 5: 30%
+Getting block 6 of 29
+  Reserving size (60866454) for bucket 6
+  Calculating Z arrays for bucket 6
+  Entering block accumulator loop for bucket 6:
+  bucket 7: 90%
+  bucket 5: 40%
+  bucket 6: 10%
+  bucket 7: 100%
+  Sorting block of length 59324771 for bucket 7
+  (Using difference cover)
+  bucket 5: 50%
+  bucket 6: 20%
+  bucket 5: 60%
+  bucket 6: 30%
+  bucket 5: 70%
+  bucket 6: 40%
+  bucket 5: 80%
+  bucket 6: 50%
+  bucket 6: 60%
+  bucket 5: 90%
+  bucket 6: 70%
+  bucket 5: 100%
+  Sorting block of length 53339051 for bucket 5
+  (Using difference cover)
+  bucket 6: 80%
+  bucket 6: 90%
+  Sorting block time: 00:00:32
+Returning block of 27749526 for bucket 6
+Getting block 8 of 31
+  Reserving size (60866454) for bucket 8
+  Calculating Z arrays for bucket 8
+  Entering block accumulator loop for bucket 8:
+  bucket 6: 100%
+  Sorting block of length 28715552 for bucket 6
+  (Using difference cover)
+  Sorting block time: 00:00:37
+Returning block of 35865044 for bucket 5
+Getting block 9 of 31
+  Reserving size (60866454) for bucket 9
+  Calculating Z arrays for bucket 9
+  Entering block accumulator loop for bucket 9:
+  bucket 8: 10%
+  bucket 9: 10%
+  bucket 8: 20%
+  bucket 9: 20%
+  bucket 8: 30%
+  bucket 9: 30%
+  bucket 8: 40%
+  bucket 9: 40%
+  bucket 8: 50%
+  bucket 8: 60%
+  bucket 9: 50%
+  Sorting block time: 00:01:12
+Returning block of 58224227 for bucket 4
+  bucket 9: 60%
+  bucket 8: 70%
+Getting block 7 of 29
+  Reserving size (60866454) for bucket 7
+  Calculating Z arrays for bucket 7
+  Entering block accumulator loop for bucket 7:
+  bucket 9: 70%
+  bucket 8: 80%
+  bucket 7: 10%
+  bucket 9: 80%
+  bucket 8: 90%
+  bucket 7: 20%
+  bucket 8: 100%
+  Sorting block of length 57652928 for bucket 8
+  (Using difference cover)
+  bucket 9: 90%
+  bucket 7: 30%
+  bucket 9: 100%
+  Sorting block of length 56000824 for bucket 9
+  (Using difference cover)
+  bucket 7: 40%
+  Sorting block time: 00:00:33
+Returning block of 28715553 for bucket 6
+Getting block 8 of 29
+  Reserving size (60866454) for bucket 8
+  Calculating Z arrays for bucket 8
+  Entering block accumulator loop for bucket 8:
+  bucket 7: 50%
+  bucket 8: 10%
+  bucket 7: 60%
+  Sorting block time: 00:01:00
+Returning block of 59324772 for bucket 7
+  bucket 8: 20%
+Getting block 10 of 31
+  Reserving size (60866454) for bucket 10
+  Calculating Z arrays for bucket 10
+  Entering block accumulator loop for bucket 10:
+  bucket 7: 70%
+  bucket 8: 30%
+  bucket 10: 10%
+  bucket 8: 40%
+  bucket 7: 80%
+  bucket 10: 20%
+  bucket 7: 90%
+  bucket 8: 50%
+  bucket 10: 30%
+  bucket 8: 60%
+  bucket 7: 100%
+  Sorting block of length 102059751 for bucket 7
+  (Using difference cover)
+  bucket 10: 40%
+  bucket 8: 70%
+  bucket 10: 50%
+  bucket 8: 80%
+  bucket 10: 60%
+  bucket 8: 90%
+  Sorting block time: 00:01:07
+Returning block of 53339052 for bucket 5
+Getting block 9 of 29
+  Reserving size (60866454) for bucket 9
+  Calculating Z arrays for bucket 9
+  Entering block accumulator loop for bucket 9:
+  bucket 10: 70%
+  bucket 8: 100%
+  Sorting block of length 1440928 for bucket 8
+  (Using difference cover)
+  bucket 9: 10%
+  bucket 10: 80%
+  Sorting block time: 00:00:02
+Returning block of 1440929 for bucket 8
+Getting block 10 of 29
+  Reserving size (60866454) for bucket 10
+  Calculating Z arrays for bucket 10
+  Entering block accumulator loop for bucket 10:
+  bucket 9: 20%
+  bucket 10: 90%
+  bucket 10: 10%
+  bucket 9: 30%
+  bucket 10: 100%
+  Sorting block of length 53254834 for bucket 10
+  (Using difference cover)
+  bucket 10: 20%
+  bucket 9: 40%
+  bucket 10: 30%
+  bucket 9: 50%
+  bucket 10: 40%
+  bucket 9: 60%
+  bucket 10: 50%
+  bucket 9: 70%
+  bucket 10: 60%
+  bucket 9: 80%
+  bucket 10: 70%
+  Sorting block time: 00:00:55
+Returning block of 56000825 for bucket 9
+  Sorting block time: 00:00:58
+Returning block of 57652929 for bucket 8
+  bucket 9: 90%
+  bucket 10: 80%
+Getting block 11 of 31
+  Reserving size (60866454) for bucket 11
+  Calculating Z arrays for bucket 11
+  Entering block accumulator loop for bucket 11:
+Getting block 12 of 31
+  Reserving size (60866454) for bucket 12
+  Calculating Z arrays for bucket 12
+  Entering block accumulator loop for bucket 12:
+  bucket 9: 100%
+  Sorting block of length 47756005 for bucket 9
+  (Using difference cover)
+  bucket 10: 90%
+  bucket 11: 10%
+  bucket 12: 10%
+  bucket 10: 100%
+  Sorting block of length 29556658 for bucket 10
+  (Using difference cover)
+  bucket 11: 20%
+  bucket 12: 20%
+  bucket 12: 30%
+  bucket 11: 30%
+  bucket 11: 40%
+  bucket 12: 40%
+  bucket 12: 50%
+  bucket 11: 50%
+  bucket 11: 60%
+  bucket 12: 60%
+  bucket 11: 70%
+  bucket 12: 70%
+  bucket 11: 80%
+  bucket 12: 80%
+  bucket 11: 90%
+  bucket 12: 90%
+  bucket 11: 100%
+  Sorting block of length 35433647 for bucket 11
+  (Using difference cover)
+  bucket 12: 100%
+  Sorting block of length 35682381 for bucket 12
+  (Using difference cover)
+  Sorting block time: 00:00:57
+Returning block of 53254835 for bucket 10
+Getting block 13 of 31
+  Reserving size (60866454) for bucket 13
+  Calculating Z arrays for bucket 13
+  Entering block accumulator loop for bucket 13:
+  Sorting block time: 00:00:38
+Returning block of 29556659 for bucket 10
+  bucket 13: 10%
+Getting block 11 of 29
+  Reserving size (60866454) for bucket 11
+  Calculating Z arrays for bucket 11
+  Entering block accumulator loop for bucket 11:
+  bucket 11: 10%
+  bucket 13: 20%
+  bucket 11: 20%
+  bucket 13: 30%
+  bucket 11: 30%
+  bucket 13: 40%
+  bucket 11: 40%
+  bucket 13: 50%
+  bucket 11: 50%
+  bucket 13: 60%
+  bucket 11: 60%
+  Sorting block time: 00:00:58
+Returning block of 47756006 for bucket 9
+Getting block 12 of 29
+  Reserving size (60866454) for bucket 12
+  Calculating Z arrays for bucket 12
+  Entering block accumulator loop for bucket 12:
+  bucket 13: 70%
+  bucket 11: 70%
+  Sorting block time: 00:00:35
+Returning block of 35433648 for bucket 11
+  bucket 12: 10%
+Getting block 14 of 31
+  Reserving size (60866454) for bucket 14
+  Calculating Z arrays for bucket 14
+  Entering block accumulator loop for bucket 14:
+  bucket 11: 80%
+  Sorting block time: 00:00:37
+Returning block of 35682382 for bucket 12
+  bucket 13: 80%
+Getting block 15 of 31
+  Reserving size (60866454) for bucket 15
+  Calculating Z arrays for bucket 15
+  Entering block accumulator loop for bucket 15:
+  bucket 12: 20%
+  bucket 14: 10%
+  bucket 11: 90%
+  bucket 13: 90%
+  bucket 12: 30%
+  bucket 15: 10%
+  bucket 14: 20%
+  bucket 11: 100%
+  Sorting block of length 47927705 for bucket 11
+  (Using difference cover)
+  bucket 12: 40%
+  bucket 13: 100%
+  Sorting block of length 60592855 for bucket 13
+  (Using difference cover)
+  bucket 15: 20%
+  bucket 14: 30%
+  bucket 12: 50%
+  bucket 15: 30%
+  bucket 14: 40%
+  bucket 12: 60%
+  bucket 14: 50%
+  bucket 15: 40%
+  bucket 12: 70%
+  bucket 14: 60%
+  bucket 15: 50%
+  bucket 12: 80%
+  Sorting block time: 00:02:04
+Returning block of 102059752 for bucket 7
+  bucket 14: 70%
+  bucket 15: 60%
+  bucket 12: 90%
+Getting block 13 of 29
+  Reserving size (60866454) for bucket 13
+  Calculating Z arrays for bucket 13
+  Entering block accumulator loop for bucket 13:
+  bucket 14: 80%
+  bucket 15: 70%
+  bucket 12: 100%
+  Sorting block of length 57496958 for bucket 12
+  (Using difference cover)
+  bucket 13: 10%
+  bucket 14: 90%
+  bucket 15: 80%
+  bucket 13: 20%
+  bucket 14: 100%
+  Sorting block of length 17404690 for bucket 14
+  (Using difference cover)
+  bucket 13: 30%
+  bucket 15: 90%
+  bucket 15: 100%
+  Sorting block of length 56689496 for bucket 15
+  (Using difference cover)
+  bucket 13: 40%
+  bucket 13: 50%
+  bucket 13: 60%
+  bucket 13: 70%
+  bucket 13: 80%
+  Sorting block time: 00:00:19
+Returning block of 17404691 for bucket 14
+  bucket 13: 90%
+Getting block 16 of 31
+  Reserving size (60866454) for bucket 16
+  Calculating Z arrays for bucket 16
+  Entering block accumulator loop for bucket 16:
+  bucket 13: 100%
+  Sorting block of length 47016199 for bucket 13
+  (Using difference cover)
+  bucket 16: 10%
+  bucket 16: 20%
+  bucket 16: 30%
+  Sorting block time: 00:00:57
+Returning block of 47927706 for bucket 11
+  bucket 16: 40%
+Getting block 14 of 29
+  Reserving size (60866454) for bucket 14
+  Calculating Z arrays for bucket 14
+  Entering block accumulator loop for bucket 14:
+  bucket 14: 10%
+  bucket 16: 50%
+  bucket 14: 20%
+  bucket 16: 60%
+  bucket 14: 30%
+  bucket 16: 70%
+  Sorting block time: 00:01:08
+Returning block of 60592856 for bucket 13
+  bucket 14: 40%
+  bucket 16: 80%
+Getting block 17 of 31
+  Reserving size (60866454) for bucket 17
+  Calculating Z arrays for bucket 17
+  Entering block accumulator loop for bucket 17:
+  bucket 16: 90%
+  bucket 14: 50%
+  bucket 17: 10%
+  bucket 16: 100%
+  Sorting block of length 51540688 for bucket 16
+  (Using difference cover)
+  bucket 14: 60%
+  bucket 17: 20%
+  bucket 14: 70%
+  bucket 17: 30%
+  bucket 14: 80%
+  bucket 17: 40%
+  bucket 14: 90%
+  bucket 17: 50%
+  Sorting block time: 00:01:00
+Returning block of 56689497 for bucket 15
+  bucket 14: 100%
+  Sorting block of length 50290144 for bucket 14
+  (Using difference cover)
+Getting block 18 of 31
+  Reserving size (60866454) for bucket 18
+  Calculating Z arrays for bucket 18
+  Entering block accumulator loop for bucket 18:
+  bucket 17: 60%
+  bucket 18: 10%
+  bucket 17: 70%
+  Sorting block time: 00:01:15
+Returning block of 57496959 for bucket 12
+  bucket 18: 20%
+  bucket 17: 80%
+Getting block 15 of 29
+  Reserving size (60866454) for bucket 15
+  Calculating Z arrays for bucket 15
+  Entering block accumulator loop for bucket 15:
+  bucket 18: 30%
+  bucket 17: 90%
+  bucket 15: 10%
+  bucket 18: 40%
+  bucket 17: 100%
+  Sorting block of length 18482701 for bucket 17
+  (Using difference cover)
+  bucket 15: 20%
+  Sorting block time: 00:00:58
+Returning block of 47016200 for bucket 13
+  bucket 18: 50%
+Getting block 16 of 29
+  Reserving size (60866454) for bucket 16
+  Calculating Z arrays for bucket 16
+  Entering block accumulator loop for bucket 16:
+  bucket 15: 30%
+  bucket 18: 60%
+  bucket 16: 10%
+  bucket 15: 40%
+  bucket 18: 70%
+  bucket 16: 20%
+  bucket 18: 80%
+  bucket 15: 50%
+  bucket 16: 30%
+  bucket 18: 90%
+  bucket 15: 60%
+  bucket 16: 40%
+  bucket 18: 100%
+  Sorting block of length 52597596 for bucket 18
+  (Using difference cover)
+  bucket 15: 70%
+  Sorting block time: 00:00:19
+Returning block of 18482702 for bucket 17
+Getting block 19 of 31
+  Reserving size (60866454) for bucket 19
+  Calculating Z arrays for bucket 19
+  Entering block accumulator loop for bucket 19:
+  bucket 16: 50%
+  bucket 15: 80%
+  bucket 19: 10%
+  bucket 16: 60%
+  bucket 15: 90%
+  bucket 19: 20%
+  bucket 16: 70%
+  bucket 19: 30%
+  bucket 15: 100%
+  Sorting block of length 48298409 for bucket 15
+  (Using difference cover)
+  bucket 16: 80%
+  Sorting block time: 00:00:57
+Returning block of 51540689 for bucket 16
+Getting block 20 of 31
+  Reserving size (60866454) for bucket 20
+  Calculating Z arrays for bucket 20
+  Entering block accumulator loop for bucket 20:
+  bucket 19: 40%
+  bucket 16: 90%
+  bucket 16: 100%
+  Sorting block of length 15132964 for bucket 16
+  (Using difference cover)
+  bucket 20: 10%
+  bucket 19: 50%
+  bucket 20: 20%
+  bucket 19: 60%
+  bucket 20: 30%
+  bucket 19: 70%
+  bucket 20: 40%
+  bucket 19: 80%
+  bucket 20: 50%
+  bucket 19: 90%
+  bucket 20: 60%
+  Sorting block time: 00:01:04
+Returning block of 50290145 for bucket 14
+  bucket 19: 100%
+  Sorting block of length 20805510 for bucket 19
+  (Using difference cover)
+Getting block 17 of 29
+  Reserving size (60866454) for bucket 17
+  Calculating Z arrays for bucket 17
+  Entering block accumulator loop for bucket 17:
+  bucket 20: 70%
+  Sorting block time: 00:00:19
+Returning block of 15132965 for bucket 16
+Getting block 18 of 29
+  Reserving size (60866454) for bucket 18
+  Calculating Z arrays for bucket 18
+  Entering block accumulator loop for bucket 18:
+  bucket 17: 10%
+  bucket 20: 80%
+  bucket 18: 10%
+  bucket 17: 20%
+  bucket 20: 90%
+  bucket 18: 20%
+  bucket 17: 30%
+  bucket 20: 100%
+  Sorting block of length 44436718 for bucket 20
+  (Using difference cover)
+  bucket 18: 30%
+  bucket 17: 40%
+  bucket 18: 40%
+  bucket 17: 50%
+  bucket 18: 50%
+  bucket 17: 60%
+  Sorting block time: 00:00:55
+Returning block of 52597597 for bucket 18
+Getting block 21 of 31
+  Reserving size (60866454) for bucket 21
+  Calculating Z arrays for bucket 21
+  Entering block accumulator loop for bucket 21:
+  Sorting block time: 00:00:22
+Returning block of 20805511 for bucket 19
+Getting block 22 of 31
+  Reserving size (60866454) for bucket 22
+  Calculating Z arrays for bucket 22
+  Entering block accumulator loop for bucket 22:
+  bucket 18: 60%
+  bucket 17: 70%
+  bucket 21: 10%
+  bucket 22: 10%
+  bucket 18: 70%
+  bucket 17: 80%
+  bucket 21: 20%
+  bucket 22: 20%
+  bucket 18: 80%
+  bucket 17: 90%
+  bucket 21: 30%
+  bucket 22: 30%
+  bucket 18: 90%
+  bucket 17: 100%
+  Sorting block of length 48340554 for bucket 17
+  (Using difference cover)
+  Sorting block time: 00:00:59
+Returning block of 48298410 for bucket 15
+  bucket 21: 40%
+  bucket 22: 40%
+  bucket 18: 100%
+  Sorting block of length 58377441 for bucket 18
+  (Using difference cover)
+Getting block 19 of 29
+  Reserving size (60866454) for bucket 19
+  Calculating Z arrays for bucket 19
+  Entering block accumulator loop for bucket 19:
+  bucket 21: 50%
+  bucket 22: 50%
+  bucket 19: 10%
+  bucket 22: 60%
+  bucket 21: 60%
+  bucket 19: 20%
+  bucket 22: 70%
+  bucket 21: 70%
+  bucket 19: 30%
+  bucket 22: 80%
+  bucket 21: 80%
+  bucket 19: 40%
+  bucket 22: 90%
+  bucket 21: 90%
+  bucket 19: 50%
+  bucket 22: 100%
+  Sorting block of length 59733392 for bucket 22
+  (Using difference cover)
+  bucket 21: 100%
+  Sorting block of length 24974605 for bucket 21
+  (Using difference cover)
+  Sorting block time: 00:00:46
+Returning block of 44436719 for bucket 20
+  bucket 19: 60%
+Getting block 23 of 31
+  Reserving size (60866454) for bucket 23
+  Calculating Z arrays for bucket 23
+  Entering block accumulator loop for bucket 23:
+  bucket 19: 70%
+  bucket 23: 10%
+  bucket 23: 20%
+  bucket 19: 80%
+  bucket 23: 30%
+  bucket 19: 90%
+  bucket 23: 40%
+  bucket 19: 100%
+  Sorting block of length 30098715 for bucket 19
+  (Using difference cover)
+  bucket 23: 50%
+  bucket 23: 60%
+  bucket 23: 70%
+  bucket 23: 80%
+  Sorting block time: 00:00:26
+Returning block of 24974606 for bucket 21
+Getting block 24 of 31
+  Reserving size (60866454) for bucket 24
+  Calculating Z arrays for bucket 24
+  Entering block accumulator loop for bucket 24:
+  bucket 23: 90%
+  bucket 24: 10%
+  bucket 23: 100%
+  Sorting block of length 14563255 for bucket 23
+  (Using difference cover)
+  bucket 24: 20%
+  Sorting block time: 00:00:57
+Returning block of 48340555 for bucket 17
+Getting block 20 of 29
+  Reserving size (60866454) for bucket 20
+  Calculating Z arrays for bucket 20
+  Entering block accumulator loop for bucket 20:
+  bucket 24: 30%
+  bucket 20: 10%
+  bucket 24: 40%
+  bucket 20: 20%
+  bucket 24: 50%
+  Sorting block time: 00:00:14
+Returning block of 14563256 for bucket 23
+  bucket 20: 30%
+Getting block 25 of 31
+  Reserving size (60866454) for bucket 25
+  Calculating Z arrays for bucket 25
+  Entering block accumulator loop for bucket 25:
+  Sorting block time: 00:01:08
+Returning block of 58377442 for bucket 18
+  bucket 24: 60%
+Getting block 21 of 29
+  Reserving size (60866454) for bucket 21
+  Calculating Z arrays for bucket 21
+  Entering block accumulator loop for bucket 21:
+  bucket 25: 10%
+  bucket 20: 40%
+  bucket 24: 70%
+  bucket 21: 10%
+  Sorting block time: 00:00:35
+Returning block of 30098716 for bucket 19
+Getting block 22 of 29
+  Reserving size (60866454) for bucket 22
+  Calculating Z arrays for bucket 22
+  Entering block accumulator loop for bucket 22:
+  bucket 25: 20%
+  bucket 24: 80%
+  bucket 20: 50%
+  bucket 21: 20%
+  bucket 22: 10%
+  bucket 25: 30%
+  bucket 24: 90%
+  bucket 21: 30%
+  bucket 20: 60%
+  bucket 22: 20%
+  bucket 25: 40%
+  bucket 24: 100%
+  Sorting block of length 53387189 for bucket 24
+  (Using difference cover)
+  bucket 21: 40%
+  Sorting block time: 00:01:02
+Returning block of 59733393 for bucket 22
+  bucket 20: 70%
+  bucket 25: 50%
+Getting block 26 of 31
+  Reserving size (60866454) for bucket 26
+  Calculating Z arrays for bucket 26
+  Entering block accumulator loop for bucket 26:
+  bucket 22: 30%
+  bucket 21: 50%
+  bucket 20: 80%
+  bucket 25: 60%
+  bucket 26: 10%
+  bucket 22: 40%
+  bucket 21: 60%
+  bucket 25: 70%
+  bucket 20: 90%
+  bucket 22: 50%
+  bucket 26: 20%
+  bucket 21: 70%
+  bucket 25: 80%
+  bucket 20: 100%
+  Sorting block of length 60666645 for bucket 20
+  (Using difference cover)
+  bucket 21: 80%
+  bucket 22: 60%
+  bucket 25: 90%
+  bucket 26: 30%
+  bucket 21: 90%
+  bucket 25: 100%
+  Sorting block of length 10658876 for bucket 25
+  (Using difference cover)
+  bucket 26: 40%
+  bucket 22: 70%
+  bucket 21: 100%
+  Sorting block of length 13562006 for bucket 21
+  (Using difference cover)
+  bucket 26: 50%
+  bucket 22: 80%
+  bucket 26: 60%
+  bucket 22: 90%
+  bucket 26: 70%
+  Sorting block time: 00:00:10
+Returning block of 10658877 for bucket 25
+  bucket 22: 100%
+  Sorting block of length 50342298 for bucket 22
+  (Using difference cover)
+Getting block 27 of 31
+  Reserving size (60866454) for bucket 27
+  Calculating Z arrays for bucket 27
+  Entering block accumulator loop for bucket 27:
+  bucket 26: 80%
+  bucket 27: 10%
+  bucket 27: 20%
+  bucket 26: 90%
+  Sorting block time: 00:00:15
+Returning block of 13562007 for bucket 21
+Getting block 23 of 29
+  Reserving size (60866454) for bucket 23
+  Calculating Z arrays for bucket 23
+  Entering block accumulator loop for bucket 23:
+  bucket 27: 30%
+  bucket 26: 100%
+  Sorting block of length 56406930 for bucket 26
+  (Using difference cover)
+  bucket 23: 10%
+  bucket 27: 40%
+  bucket 23: 20%
+  bucket 27: 50%
+  bucket 23: 30%
+  bucket 27: 60%
+  bucket 23: 40%
+  bucket 27: 70%
+  bucket 23: 50%
+  bucket 27: 80%
+  bucket 27: 90%
+  Sorting block time: 00:00:54
+Returning block of 53387190 for bucket 24
+  bucket 23: 60%
+Getting block 28 of 31
+  Reserving size (60866454) for bucket 28
+  Calculating Z arrays for bucket 28
+  Entering block accumulator loop for bucket 28:
+  bucket 27: 100%
+  Sorting block of length 45624975 for bucket 27
+  (Using difference cover)
+  bucket 23: 70%
+  bucket 28: 10%
+  bucket 23: 80%
+  bucket 28: 20%
+  bucket 23: 90%
+  bucket 28: 30%
+  bucket 23: 100%
+  Sorting block of length 58744858 for bucket 23
+  (Using difference cover)
+  bucket 28: 40%
+  bucket 28: 50%
+  bucket 28: 60%
+  bucket 28: 70%
+  bucket 28: 80%
+  bucket 28: 90%
+  Sorting block time: 00:01:12
+Returning block of 60666646 for bucket 20
+  bucket 28: 100%
+  Sorting block of length 21784475 for bucket 28
+  (Using difference cover)
+Getting block 24 of 29
+  Reserving size (60866454) for bucket 24
+  Calculating Z arrays for bucket 24
+  Entering block accumulator loop for bucket 24:
+  Sorting block time: 00:01:00
+Returning block of 50342299 for bucket 22
+Getting block 25 of 29
+  Reserving size (60866454) for bucket 25
+  Calculating Z arrays for bucket 25
+  Entering block accumulator loop for bucket 25:
+  bucket 24: 10%
+  Sorting block time: 00:00:53
+Returning block of 56406931 for bucket 26
+  bucket 25: 10%
+Getting block 29 of 31
+  Reserving size (60866454) for bucket 29
+  Calculating Z arrays for bucket 29
+  Entering block accumulator loop for bucket 29:
+  bucket 24: 20%
+  bucket 25: 20%
+  bucket 29: 10%
+  bucket 25: 30%
+  bucket 29: 20%
+  bucket 24: 30%
+  Sorting block time: 00:00:44
+Returning block of 45624976 for bucket 27
+  bucket 29: 30%
+  bucket 25: 40%
+Getting block 30 of 31
+  Reserving size (60866454) for bucket 30
+  Calculating Z arrays for bucket 30
+  Entering block accumulator loop for bucket 30:
+  bucket 24: 40%
+  bucket 29: 40%
+  bucket 25: 50%
+  bucket 30: 10%
+  bucket 24: 50%
+  Sorting block time: 00:00:22
+Returning block of 21784476 for bucket 28
+Getting block 31 of 31
+  Reserving size (60866454) for bucket 31
+  Calculating Z arrays for bucket 31
+  Entering block accumulator loop for bucket 31:
+  bucket 29: 50%
+  bucket 25: 60%
+  bucket 30: 20%
+  bucket 31: 10%
+  bucket 24: 60%
+  bucket 29: 60%
+  bucket 31: 20%
+  bucket 25: 70%
+  bucket 30: 30%
+  bucket 31: 30%
+  bucket 24: 70%
+  bucket 29: 70%
+  bucket 30: 40%
+  bucket 25: 80%
+  bucket 31: 40%
+  bucket 24: 80%
+  bucket 31: 50%
+  bucket 29: 80%
+  bucket 30: 50%
+  bucket 25: 90%
+  bucket 31: 60%
+  bucket 24: 90%
+  bucket 29: 90%
+  bucket 30: 60%
+  bucket 25: 100%
+  Sorting block of length 58204933 for bucket 25
+  (Using difference cover)
+  bucket 31: 70%
+  bucket 24: 100%
+  Sorting block of length 49371327 for bucket 24
+  (Using difference cover)
+  bucket 31: 80%
+  bucket 29: 100%
+  Sorting block of length 54687970 for bucket 29
+  (Using difference cover)
+  bucket 30: 70%
+  bucket 31: 90%
+  bucket 30: 80%
+  bucket 31: 100%
+  Sorting block of length 58149160 for bucket 31
+  (Using difference cover)
+  bucket 30: 90%
+  bucket 30: 100%
+  Sorting block of length 57482188 for bucket 30
+  (Using difference cover)
+  Sorting block time: 00:01:07
+Returning block of 58744859 for bucket 23
+Getting block 26 of 29
+  Reserving size (60866454) for bucket 26
+  Calculating Z arrays for bucket 26
+  Entering block accumulator loop for bucket 26:
+  bucket 26: 10%
+  bucket 26: 20%
+  bucket 26: 30%
+  bucket 26: 40%
+  bucket 26: 50%
+  bucket 26: 60%
+  bucket 26: 70%
+  bucket 26: 80%
+  bucket 26: 90%
+  bucket 26: 100%
+  Sorting block of length 28147109 for bucket 26
+  (Using difference cover)
+  Sorting block time: 00:00:53
+Returning block of 54687971 for bucket 29
+  Sorting block time: 00:00:56
+Returning block of 49371328 for bucket 24
+Getting block 27 of 29
+  Reserving size (60866454) for bucket 27
+  Calculating Z arrays for bucket 27
+  Entering block accumulator loop for bucket 27:
+  bucket 27: 10%
+  Sorting block time: 00:00:57
+Returning block of 58149161 for bucket 31
+  bucket 27: 20%
+  Sorting block time: 00:00:54
+Returning block of 57482189 for bucket 30
+  Sorting block time: 00:01:07
+Returning block of 58204934 for bucket 25
+  bucket 27: 30%
+Getting block 28 of 29
+  Reserving size (60866454) for bucket 28
+  Calculating Z arrays for bucket 28
+  Entering block accumulator loop for bucket 28:
+  bucket 27: 40%
+  bucket 28: 10%
+  bucket 27: 50%
+  Sorting block time: 00:00:32
+Returning block of 28147110 for bucket 26
+  bucket 28: 20%
+Getting block 29 of 29
+  Reserving size (60866454) for bucket 29
+  Calculating Z arrays for bucket 29
+  Entering block accumulator loop for bucket 29:
+  bucket 27: 60%
+  bucket 29: 10%
+  bucket 28: 30%
+  bucket 29: 20%
+  bucket 27: 70%
+  bucket 28: 40%
+  bucket 29: 30%
+  bucket 27: 80%
+  bucket 29: 40%
+  bucket 28: 50%
+  bucket 29: 50%
+  bucket 27: 90%
+  bucket 28: 60%
+  bucket 29: 60%
+  bucket 27: 100%
+  Sorting block of length 45537306 for bucket 27
+  (Using difference cover)
+  bucket 29: 70%
+  bucket 28: 70%
+  bucket 29: 80%
+  bucket 28: 80%
+Exited Ebwt loop
+fchr[A]: 0
+fchr[C]: 649359874
+fchr[G]: 859561083
+fchr[T]: 859561083
+fchr[$]: 1298484359
+Exiting Ebwt::buildToDisk()
+Returning from initFromVector
+Wrote 437056448 bytes to primary EBWT file: BS_GA.1.bt2.tmp
+Wrote 324621096 bytes to secondary EBWT file: BS_GA.2.bt2.tmp
+Re-opening _in1 and _in2 as input streams
+Returning from Ebwt constructor
+Headers:
+    len: 1298484359
+    bwtLen: 1298484360
+    sz: 324621090
+    bwtSz: 324621090
+    lineRate: 6
+    offRate: 4
+    offMask: 0xfffffff0
+    ftabChars: 10
+    eftabLen: 20
+    eftabSz: 80
+    ftabLen: 1048577
+    ftabSz: 4194308
+    offsLen: 81155273
+    offsSz: 324621092
+    lineSz: 64
+    sideSz: 64
+    sideBwtSz: 48
+    sideBwtLen: 192
+    numSides: 6762940
+    numLines: 6762940
+    ebwtTotLen: 432828160
+    ebwtTotSz: 432828160
+    color: 0
+    reverse: 0
+Total time for call to driver() for forward index: 00:16:02
+Reading reference sizes
+  bucket 29: 90%
+  bucket 28: 90%
+  bucket 29: 100%
+  Sorting block of length 24836635 for bucket 29
+  (Using difference cover)
+  bucket 28: 100%
+  Sorting block of length 59938914 for bucket 28
+  (Using difference cover)
+  Time reading reference sizes: 00:00:06
+Calculating joined length
+Writing header
+Reserving space for joined string
+Joining reference sequences
+  Time to join reference sequences: 00:00:08
+  Time to reverse reference sequence: 00:00:01
+bmax according to bmaxDivN setting: 81155272
+Using parameters --bmax 60866454 --dcv 1024
+  Doing ahead-of-time memory usage test
+  Passed!  Constructing with these parameters: --bmax 60866454 --dcv 1024
+Constructing suffix-array element generator
+Building DifferenceCoverSample
+  Building sPrime
+  Building sPrimeOrder
+  V-Sorting samples
+  Sorting block time: 00:00:29
+Returning block of 24836636 for bucket 29
+  V-Sorting samples time: 00:00:23
+  Allocating rank array
+  Ranking v-sort output
+  Sorting block time: 00:00:51
+Returning block of 45537307 for bucket 27
+  Ranking v-sort output time: 00:00:15
+  Invoking Larsson-Sadakane on ranks
+  Invoking Larsson-Sadakane on ranks time: 00:00:16
+  Sanity-checking and returning
+Building samples
+Reserving space for 44 sample suffixes
+Generating random suffixes
+QSorting 44 sample offsets, eliminating duplicates
+QSorting sample offsets, eliminating duplicates time: 00:00:00
+Multikey QSorting 44 samples
+  (Using difference cover)
+  Multikey QSorting samples time: 00:00:00
+Calculating bucket sizes
+  Sorting block time: 00:01:08
+Returning block of 59938915 for bucket 28
+Exited Ebwt loop
+fchr[A]: 0
+fchr[C]: 439152605
+fchr[G]: 439152605
+fchr[T]: 649359874
+fchr[$]: 1298484359
+Exiting Ebwt::buildToDisk()
+Returning from initFromVector
+Wrote 437056448 bytes to primary EBWT file: BS_CT.1.bt2.tmp
+Wrote 324621096 bytes to secondary EBWT file: BS_CT.2.bt2.tmp
+Re-opening _in1 and _in2 as input streams
+Returning from Ebwt constructor
+Headers:
+    len: 1298484359
+    bwtLen: 1298484360
+    sz: 324621090
+    bwtSz: 324621090
+    lineRate: 6
+    offRate: 4
+    offMask: 0xfffffff0
+    ftabChars: 10
+    eftabLen: 20
+    eftabSz: 80
+    ftabLen: 1048577
+    ftabSz: 4194308
+    offsLen: 81155273
+    offsSz: 324621092
+    lineSz: 64
+    sideSz: 64
+    sideBwtSz: 48
+    sideBwtLen: 192
+    numSides: 6762940
+    numLines: 6762940
+    ebwtTotLen: 432828160
+    ebwtTotSz: 432828160
+    color: 0
+    reverse: 0
+Total time for call to driver() for forward index: 00:17:37
+Reading reference sizes
+Splitting and merging
+  Splitting and merging time: 00:00:00
+Split 7, merged 22; iterating...
+  Time reading reference sizes: 00:00:07
+Calculating joined length
+Writing header
+Reserving space for joined string
+Joining reference sequences
+  Time to join reference sequences: 00:00:07
+  Time to reverse reference sequence: 00:00:01
+bmax according to bmaxDivN setting: 81155272
+Using parameters --bmax 60866454 --dcv 1024
+  Doing ahead-of-time memory usage test
+  Passed!  Constructing with these parameters: --bmax 60866454 --dcv 1024
+Constructing suffix-array element generator
+Building DifferenceCoverSample
+  Building sPrime
+  Building sPrimeOrder
+  V-Sorting samples
+Splitting and merging
+  Splitting and merging time: 00:00:00
+Split 3, merged 4; iterating...
+  V-Sorting samples time: 00:00:25
+  Allocating rank array
+  Ranking v-sort output
+  Ranking v-sort output time: 00:00:15
+  Invoking Larsson-Sadakane on ranks
+Splitting and merging
+  Splitting and merging time: 00:00:00
+Split 1, merged 1; iterating...
+  Invoking Larsson-Sadakane on ranks time: 00:00:17
+  Sanity-checking and returning
+Building samples
+Reserving space for 44 sample suffixes
+Generating random suffixes
+QSorting 44 sample offsets, eliminating duplicates
+QSorting sample offsets, eliminating duplicates time: 00:00:00
+Multikey QSorting 44 samples
+  (Using difference cover)
+  Multikey QSorting samples time: 00:00:00
+Calculating bucket sizes
+Splitting and merging
+  Splitting and merging time: 00:00:00
+Avg bucket size: 4.63744e+07 (target: 60866453)
+Converting suffix-array elements to index image
+Allocating ftab, absorbFtab
+Entering Ebwt loop
+Getting block 1 of 28
+  Reserving size (60866454) for bucket 1
+Getting block 2 of 28
+  Reserving size (60866454) for bucket 2
+Getting block 3 of 28
+  Reserving size (60866454) for bucket 3
+  Calculating Z arrays for bucket 1
+  Entering block accumulator loop for bucket 1:
+  Calculating Z arrays for bucket 2
+  Calculating Z arrays for bucket 3
+  Entering block accumulator loop for bucket 2:
+  Entering block accumulator loop for bucket 3:
+  bucket 1: 10%
+  bucket 2: 10%
+  bucket 3: 10%
+  bucket 1: 20%
+  bucket 2: 20%
+  bucket 3: 20%
+  bucket 1: 30%
+  bucket 2: 30%
+  bucket 3: 30%
+  bucket 1: 40%
+  bucket 2: 40%
+  bucket 3: 40%
+  bucket 1: 50%
+  bucket 2: 50%
+  bucket 1: 60%
+  bucket 3: 50%
+  bucket 2: 60%
+  bucket 1: 70%
+  bucket 3: 60%
+  bucket 2: 70%
+  bucket 1: 80%
+  bucket 3: 70%
+  bucket 2: 80%
+  bucket 1: 90%
+  bucket 3: 80%
+  bucket 2: 90%
+  bucket 1: 100%
+  Sorting block of length 31569752 for bucket 1
+  (Using difference cover)
+Splitting and merging
+  Splitting and merging time: 00:00:00
+Split 8, merged 22; iterating...
+  bucket 3: 90%
+  bucket 2: 100%
+  Sorting block of length 55848706 for bucket 2
+  (Using difference cover)
+  bucket 3: 100%
+  Sorting block of length 58590888 for bucket 3
+  (Using difference cover)
+Splitting and merging
+  Splitting and merging time: 00:00:00
+Split 6, merged 2; iterating...
+  Sorting block time: 00:00:31
+Returning block of 31569753 for bucket 1
+Getting block 4 of 28
+  Reserving size (60866454) for bucket 4
+  Calculating Z arrays for bucket 4
+  Entering block accumulator loop for bucket 4:
+  bucket 4: 10%
+  bucket 4: 20%
+  bucket 4: 30%
+  bucket 4: 40%
+  bucket 4: 50%
+  bucket 4: 60%
+  bucket 4: 70%
+  bucket 4: 80%
+  Sorting block time: 00:00:54
+Returning block of 55848707 for bucket 2
+  bucket 4: 90%
+Getting block 5 of 28
+  Reserving size (60866454) for bucket 5
+  Calculating Z arrays for bucket 5
+  Entering block accumulator loop for bucket 5:
+Splitting and merging
+  Splitting and merging time: 00:00:00
+Split 2, merged 8; iterating...
+  bucket 4: 100%
+  Sorting block of length 37214350 for bucket 4
+  (Using difference cover)
+  bucket 5: 10%
+  Sorting block time: 00:00:57
+Returning block of 58590889 for bucket 3
+  bucket 5: 20%
+Getting block 6 of 28
+  Reserving size (60866454) for bucket 6
+  Calculating Z arrays for bucket 6
+  Entering block accumulator loop for bucket 6:
+  bucket 5: 30%
+  bucket 6: 10%
+  bucket 5: 40%
+  bucket 6: 20%
+  bucket 5: 50%
+  bucket 6: 30%
+  bucket 5: 60%
+  bucket 6: 40%
+  bucket 5: 70%
+  bucket 6: 50%
+  bucket 5: 80%
+  bucket 6: 60%
+  bucket 5: 90%
+  bucket 6: 70%
+  bucket 5: 100%
+  Sorting block of length 36829820 for bucket 5
+  (Using difference cover)
+  bucket 6: 80%
+  bucket 6: 90%
+Splitting and merging
+  Splitting and merging time: 00:00:00
+Avg bucket size: 4.47753e+07 (target: 60866453)
+Converting suffix-array elements to index image
+Allocating ftab, absorbFtab
+Entering Ebwt loop
+Getting block 1 of 29
+  Reserving size (60866454) for bucket 1
+Getting block 2 of 29
+  Reserving size (60866454) for bucket 2
+Getting block 3 of 29
+  Reserving size (60866454) for bucket 3
+  Calculating Z arrays for bucket 1
+  Calculating Z arrays for bucket 3
+  Entering block accumulator loop for bucket 1:
+  Calculating Z arrays for bucket 2
+  Entering block accumulator loop for bucket 3:
+  Entering block accumulator loop for bucket 2:
+  bucket 1: 10%
+  bucket 6: 100%
+  Sorting block of length 25595109 for bucket 6
+  (Using difference cover)
+  bucket 2: 10%
+  bucket 3: 10%
+  bucket 1: 20%
+  bucket 2: 20%
+  bucket 3: 20%
+  bucket 1: 30%
+  bucket 2: 30%
+  bucket 3: 30%
+  bucket 1: 40%
+  bucket 2: 40%
+  bucket 3: 40%
+  bucket 1: 50%
+  bucket 2: 50%
+  bucket 1: 60%
+  bucket 3: 50%
+  Sorting block time: 00:00:38
+Returning block of 37214351 for bucket 4
+Getting block 7 of 28
+  Reserving size (60866454) for bucket 7
+  Calculating Z arrays for bucket 7
+  Entering block accumulator loop for bucket 7:
+  bucket 2: 60%
+  bucket 1: 70%
+  bucket 3: 60%
+  bucket 7: 10%
+  bucket 2: 70%
+  bucket 1: 80%
+  bucket 3: 70%
+  bucket 1: 90%
+  bucket 2: 80%
+  bucket 7: 20%
+  bucket 1: 100%
+  Sorting block of length 39347304 for bucket 1
+  (Using difference cover)
+  bucket 3: 80%
+  bucket 2: 90%
+  bucket 7: 30%
+  bucket 2: 100%
+  Sorting block of length 44158695 for bucket 2
+  (Using difference cover)
+  bucket 3: 90%
+  bucket 7: 40%
+  bucket 3: 100%
+  Sorting block of length 49446823 for bucket 3
+  (Using difference cover)
+  bucket 7: 50%
+  Sorting block time: 00:00:24
+Returning block of 25595110 for bucket 6
+Getting block 8 of 28
+  Reserving size (60866454) for bucket 8
+  Calculating Z arrays for bucket 8
+  Entering block accumulator loop for bucket 8:
+  bucket 7: 60%
+  bucket 8: 10%
+  bucket 7: 70%
+  bucket 8: 20%
+  Sorting block time: 00:00:36
+Returning block of 36829821 for bucket 5
+Getting block 9 of 28
+  Reserving size (60866454) for bucket 9
+  Calculating Z arrays for bucket 9
+  Entering block accumulator loop for bucket 9:
+  bucket 8: 30%
+  bucket 7: 80%
+  bucket 9: 10%
+  bucket 8: 40%
+  bucket 9: 20%
+  bucket 7: 90%
+  bucket 8: 50%
+  bucket 9: 30%
+  bucket 8: 60%
+  bucket 7: 100%
+  Sorting block of length 59503738 for bucket 7
+  (Using difference cover)
+  bucket 9: 40%
+  bucket 8: 70%
+  bucket 9: 50%
+  bucket 8: 80%
+  bucket 9: 60%
+  bucket 8: 90%
+  bucket 9: 70%
+  bucket 8: 100%
+  Sorting block of length 24571200 for bucket 8
+  (Using difference cover)
+  bucket 9: 80%
+  bucket 9: 90%
+  bucket 9: 100%
+  Sorting block of length 58032113 for bucket 9
+  (Using difference cover)
+  Sorting block time: 00:00:43
+Returning block of 39347305 for bucket 1
+Getting block 4 of 29
+  Reserving size (60866454) for bucket 4
+  Calculating Z arrays for bucket 4
+  Entering block accumulator loop for bucket 4:
+  bucket 4: 10%
+  bucket 4: 20%
+  Sorting block time: 00:00:48
+Returning block of 44158696 for bucket 2
+  bucket 4: 30%
+Getting block 5 of 29
+  Reserving size (60866454) for bucket 5
+  Calculating Z arrays for bucket 5
+  Entering block accumulator loop for bucket 5:
+  bucket 4: 40%
+  bucket 5: 10%
+  bucket 4: 50%
+  bucket 5: 20%
+  Sorting block time: 00:00:24
+Returning block of 24571201 for bucket 8
+  bucket 4: 60%
+Getting block 10 of 28
+  Reserving size (60866454) for bucket 10
+  Calculating Z arrays for bucket 10
+  Entering block accumulator loop for bucket 10:
+  Sorting block time: 00:00:54
+Returning block of 49446824 for bucket 3
+Getting block 6 of 29
+  Reserving size (60866454) for bucket 6
+  Calculating Z arrays for bucket 6
+  Entering block accumulator loop for bucket 6:
+  bucket 5: 30%
+  bucket 4: 70%
+  bucket 10: 10%
+  bucket 6: 10%
+  bucket 4: 80%
+  bucket 5: 40%
+  bucket 10: 20%
+  bucket 6: 20%
+  bucket 4: 90%
+  bucket 5: 50%
+  bucket 10: 30%
+  bucket 6: 30%
+  bucket 4: 100%
+  Sorting block of length 59093412 for bucket 4
+  (Using difference cover)
+  bucket 5: 60%
+  bucket 10: 40%
+  bucket 6: 40%
+  bucket 5: 70%
+  bucket 10: 50%
+  bucket 6: 50%
+  bucket 5: 80%
+  bucket 10: 60%
+  bucket 6: 60%
+  bucket 5: 90%
+  bucket 10: 70%
+  bucket 6: 70%
+  bucket 5: 100%
+  Sorting block of length 51410055 for bucket 5
+  (Using difference cover)
+  bucket 10: 80%
+  bucket 6: 80%
+  Sorting block time: 00:00:59
+Returning block of 59503739 for bucket 7
+  bucket 10: 90%
+  bucket 6: 90%
+Getting block 11 of 28
+  Reserving size (60866454) for bucket 11
+  Calculating Z arrays for bucket 11
+  Entering block accumulator loop for bucket 11:
+  bucket 10: 100%
+  Sorting block of length 51614946 for bucket 10
+  (Using difference cover)
+  bucket 6: 100%
+  Sorting block of length 40428623 for bucket 6
+  (Using difference cover)
+  bucket 11: 10%
+  bucket 11: 20%
+  bucket 11: 30%
+  bucket 11: 40%
+  bucket 11: 50%
+  Sorting block time: 00:00:59
+Returning block of 58032114 for bucket 9
+  bucket 11: 60%
+Getting block 12 of 28
+  Reserving size (60866454) for bucket 12
+  Calculating Z arrays for bucket 12
+  Entering block accumulator loop for bucket 12:
+  bucket 11: 70%
+  bucket 12: 10%
+  bucket 11: 80%
+  bucket 12: 20%
+  bucket 11: 90%
+  bucket 12: 30%
+  bucket 11: 100%
+  Sorting block of length 41235716 for bucket 11
+  (Using difference cover)
+  bucket 12: 40%
+  bucket 12: 50%
+  bucket 12: 60%
+  bucket 12: 70%
+  bucket 12: 80%
+  bucket 12: 90%
+  Sorting block time: 00:00:45
+Returning block of 40428624 for bucket 6
+Getting block 7 of 29
+  Reserving size (60866454) for bucket 7
+  Calculating Z arrays for bucket 7
+  Entering block accumulator loop for bucket 7:
+  bucket 12: 100%
+  Sorting block of length 36556143 for bucket 12
+  (Using difference cover)
+  bucket 7: 10%
+  bucket 7: 20%
+  Sorting block time: 00:00:52
+Returning block of 51614947 for bucket 10
+  Sorting block time: 00:01:09
+Returning block of 59093413 for bucket 4
+  Sorting block time: 00:00:59
+Returning block of 51410056 for bucket 5
+Getting block 13 of 28
+  Reserving size (60866454) for bucket 13
+  Calculating Z arrays for bucket 13
+  Entering block accumulator loop for bucket 13:
+  bucket 7: 30%
+Getting block 8 of 29
+  Reserving size (60866454) for bucket 8
+  Calculating Z arrays for bucket 8
+  Entering block accumulator loop for bucket 8:
+Getting block 9 of 29
+  Reserving size (60866454) for bucket 9
+  Calculating Z arrays for bucket 9
+  Entering block accumulator loop for bucket 9:
+  bucket 7: 40%
+  bucket 13: 10%
+  bucket 8: 10%
+  bucket 9: 10%
+  bucket 7: 50%
+  bucket 13: 20%
+  bucket 8: 20%
+  bucket 9: 20%
+  bucket 7: 60%
+  bucket 13: 30%
+  bucket 8: 30%
+  bucket 7: 70%
+  bucket 9: 30%
+  bucket 13: 40%
+  bucket 8: 40%
+  bucket 7: 80%
+  Sorting block time: 00:00:39
+Returning block of 41235717 for bucket 11
+  bucket 9: 40%
+Getting block 14 of 28
+  Reserving size (60866454) for bucket 14
+  Calculating Z arrays for bucket 14
+  Entering block accumulator loop for bucket 14:
+  bucket 13: 50%
+  bucket 8: 50%
+  bucket 7: 90%
+  bucket 14: 10%
+  bucket 9: 50%
+  bucket 8: 60%
+  bucket 13: 60%
+  bucket 7: 100%
+  Sorting block of length 29242245 for bucket 7
+  (Using difference cover)
+  bucket 8: 70%
+  bucket 14: 20%
+  bucket 9: 60%
+  bucket 13: 70%
+  bucket 8: 80%
+  bucket 14: 30%
+  bucket 9: 70%
+  bucket 13: 80%
+  bucket 8: 90%
+  bucket 14: 40%
+  bucket 9: 80%
+  bucket 13: 90%
+  Sorting block time: 00:00:37
+Returning block of 36556144 for bucket 12
+  bucket 8: 100%
+  Sorting block of length 48240934 for bucket 8
+  (Using difference cover)
+Getting block 15 of 28
+  Reserving size (60866454) for bucket 15
+  Calculating Z arrays for bucket 15
+  Entering block accumulator loop for bucket 15:
+  bucket 14: 50%
+  bucket 9: 90%
+  bucket 13: 100%
+  Sorting block of length 48564014 for bucket 13
+  (Using difference cover)
+  bucket 15: 10%
+  bucket 9: 100%
+  Sorting block of length 57329163 for bucket 9
+  (Using difference cover)
+  bucket 14: 60%
+  bucket 15: 20%
+  bucket 14: 70%
+  bucket 14: 80%
+  bucket 15: 30%
+  bucket 14: 90%
+  bucket 15: 40%
+  bucket 14: 100%
+  Sorting block of length 50378153 for bucket 14
+  (Using difference cover)
+  bucket 15: 50%
+  bucket 15: 60%
+  Sorting block time: 00:00:34
+Returning block of 29242246 for bucket 7
+  bucket 15: 70%
+Getting block 10 of 29
+  Reserving size (60866454) for bucket 10
+  Calculating Z arrays for bucket 10
+  Entering block accumulator loop for bucket 10:
+  bucket 15: 80%
+  bucket 10: 10%
+  bucket 10: 20%
+  bucket 15: 90%
+  bucket 10: 30%
+  bucket 15: 100%
+  Sorting block of length 38217854 for bucket 15
+  (Using difference cover)
+  bucket 10: 40%
+  bucket 10: 50%
+  bucket 10: 60%
+  bucket 10: 70%
+  bucket 10: 80%
+  bucket 10: 90%
+  Sorting block time: 00:00:50
+Returning block of 48564015 for bucket 13
+  bucket 10: 100%
+  Sorting block of length 29648559 for bucket 10
+  (Using difference cover)
+Getting block 16 of 28
+  Reserving size (60866454) for bucket 16
+  Calculating Z arrays for bucket 16
+  Entering block accumulator loop for bucket 16:
+  bucket 16: 10%
+  Sorting block time: 00:00:57
+Returning block of 48240935 for bucket 8
+Getting block 11 of 29
+  Reserving size (60866454) for bucket 11
+  Calculating Z arrays for bucket 11
+  Entering block accumulator loop for bucket 11:
+  bucket 16: 20%
+  bucket 11: 10%
+  bucket 16: 30%
+  bucket 11: 20%
+  bucket 16: 40%
+  bucket 11: 30%
+  Sorting block time: 00:00:50
+Returning block of 50378154 for bucket 14
+  bucket 16: 50%
+Getting block 17 of 28
+  Reserving size (60866454) for bucket 17
+  Calculating Z arrays for bucket 17
+  Entering block accumulator loop for bucket 17:
+  bucket 11: 40%
+  bucket 16: 60%
+  bucket 17: 10%
+  bucket 11: 50%
+  Sorting block time: 00:01:09
+Returning block of 57329164 for bucket 9
+  Sorting block time: 00:00:39
+Returning block of 38217855 for bucket 15
+  bucket 16: 70%
+  bucket 11: 60%
+  bucket 17: 20%
+Getting block 12 of 29
+  Reserving size (60866454) for bucket 12
+  Calculating Z arrays for bucket 12
+  Entering block accumulator loop for bucket 12:
+Getting block 18 of 28
+  Reserving size (60866454) for bucket 18
+  Calculating Z arrays for bucket 18
+  Entering block accumulator loop for bucket 18:
+  bucket 16: 80%
+  bucket 11: 70%
+  bucket 12: 10%
+  bucket 18: 10%
+  bucket 17: 30%
+  bucket 11: 80%
+  bucket 16: 90%
+  bucket 12: 20%
+  bucket 18: 20%
+  bucket 17: 40%
+  bucket 11: 90%
+  bucket 16: 100%
+  Sorting block of length 48140106 for bucket 16
+  (Using difference cover)
+  bucket 12: 30%
+  bucket 18: 30%
+  bucket 17: 50%
+  bucket 11: 100%
+  Sorting block of length 57268162 for bucket 11
+  (Using difference cover)
+  bucket 12: 40%
+  bucket 18: 40%
+  bucket 17: 60%
+  bucket 12: 50%
+  bucket 18: 50%
+  Sorting block time: 00:00:38
+Returning block of 29648560 for bucket 10
+Getting block 13 of 29
+  Reserving size (60866454) for bucket 13
+  Calculating Z arrays for bucket 13
+  Entering block accumulator loop for bucket 13:
+  bucket 17: 70%
+  bucket 12: 60%
+  bucket 18: 60%
+  bucket 13: 10%
+  bucket 12: 70%
+  bucket 17: 80%
+  bucket 18: 70%
+  bucket 13: 20%
+  bucket 12: 80%
+  bucket 17: 90%
+  bucket 18: 80%
+  bucket 13: 30%
+  bucket 12: 90%
+  bucket 17: 100%
+  Sorting block of length 31762876 for bucket 17
+  (Using difference cover)
+  bucket 18: 90%
+  bucket 13: 40%
+  bucket 12: 100%
+  Sorting block of length 60005883 for bucket 12
+  (Using difference cover)
+  bucket 18: 100%
+  Sorting block of length 56411180 for bucket 18
+  (Using difference cover)
+  bucket 13: 50%
+  bucket 13: 60%
+  bucket 13: 70%
+  bucket 13: 80%
+  bucket 13: 90%
+  bucket 13: 100%
+  Sorting block of length 58446231 for bucket 13
+  (Using difference cover)
+  Sorting block time: 00:00:47
+Returning block of 48140107 for bucket 16
+  Sorting block time: 00:00:29
+Returning block of 31762877 for bucket 17
+Getting block 19 of 28
+  Reserving size (60866454) for bucket 19
+  Calculating Z arrays for bucket 19
+  Entering block accumulator loop for bucket 19:
+Getting block 20 of 28
+  Reserving size (60866454) for bucket 20
+  Calculating Z arrays for bucket 20
+  Entering block accumulator loop for bucket 20:
+  bucket 19: 10%
+  bucket 20: 10%
+  bucket 19: 20%
+  bucket 20: 20%
+  bucket 19: 30%
+  bucket 20: 30%
+  bucket 19: 40%
+  bucket 20: 40%
+  bucket 19: 50%
+  bucket 20: 50%
+  bucket 19: 60%
+  Sorting block time: 00:01:04
+Returning block of 57268163 for bucket 11
+Getting block 14 of 29
+  Reserving size (60866454) for bucket 14
+  Calculating Z arrays for bucket 14
+  Entering block accumulator loop for bucket 14:
+  bucket 19: 70%
+  bucket 20: 60%
+  bucket 19: 80%
+  bucket 14: 10%
+  bucket 20: 70%
+  bucket 19: 90%
+  bucket 14: 20%
+  bucket 20: 80%
+  bucket 19: 100%
+  Sorting block of length 57997389 for bucket 19
+  (Using difference cover)
+  Sorting block time: 00:00:56
+Returning block of 56411181 for bucket 18
+  bucket 14: 30%
+  bucket 20: 90%
+Getting block 21 of 28
+  Reserving size (60866454) for bucket 21
+  Calculating Z arrays for bucket 21
+  Entering block accumulator loop for bucket 21:
+  bucket 14: 40%
+  bucket 20: 100%
+  Sorting block of length 56988399 for bucket 20
+  (Using difference cover)
+  bucket 21: 10%
+  bucket 14: 50%
+  bucket 21: 20%
+  bucket 14: 60%
+  bucket 21: 30%
+  Sorting block time: 00:01:08
+Returning block of 60005884 for bucket 12
+Getting block 15 of 29
+  Reserving size (60866454) for bucket 15
+  Calculating Z arrays for bucket 15
+  Entering block accumulator loop for bucket 15:
+  bucket 14: 70%
+  bucket 21: 40%
+  bucket 15: 10%
+  bucket 21: 50%
+  bucket 14: 80%
+  bucket 15: 20%
+  bucket 21: 60%
+  bucket 14: 90%
+  bucket 15: 30%
+  bucket 21: 70%
+  bucket 14: 100%
+  Sorting block of length 35223735 for bucket 14
+  (Using difference cover)
+  Sorting block time: 00:01:04
+Returning block of 58446232 for bucket 13
+  bucket 15: 40%
+  bucket 21: 80%
+Getting block 16 of 29
+  Reserving size (60866454) for bucket 16
+  Calculating Z arrays for bucket 16
+  Entering block accumulator loop for bucket 16:
+  bucket 15: 50%
+  bucket 21: 90%
+  bucket 16: 10%
+  bucket 15: 60%
+  bucket 21: 100%
+  Sorting block of length 41544777 for bucket 21
+  (Using difference cover)
+  bucket 16: 20%
+  bucket 15: 70%
+  bucket 16: 30%
+  bucket 15: 80%
+  bucket 16: 40%
+  bucket 15: 90%
+  bucket 16: 50%
+  bucket 15: 100%
+  Sorting block of length 54767759 for bucket 15
+  (Using difference cover)
+  bucket 16: 60%
+  bucket 16: 70%
+  bucket 16: 80%
+  Sorting block time: 00:00:52
+Returning block of 57997390 for bucket 19
+Getting block 22 of 28
+  Reserving size (60866454) for bucket 22
+  Calculating Z arrays for bucket 22
+  Entering block accumulator loop for bucket 22:
+  bucket 16: 90%
+  Sorting block time: 00:00:50
+Returning block of 56988400 for bucket 20
+  bucket 16: 100%
+  Sorting block of length 39427737 for bucket 16
+  (Using difference cover)
+  bucket 22: 10%
+Getting block 23 of 28
+  Reserving size (60866454) for bucket 23
+  Calculating Z arrays for bucket 23
+  Entering block accumulator loop for bucket 23:
+  bucket 22: 20%
+  bucket 23: 10%
+  bucket 22: 30%
+  Sorting block time: 00:00:38
+Returning block of 35223736 for bucket 14
+  bucket 23: 20%
+Getting block 17 of 29
+  Reserving size (60866454) for bucket 17
+  Calculating Z arrays for bucket 17
+  Entering block accumulator loop for bucket 17:
+  bucket 22: 40%
+  bucket 23: 30%
+  bucket 17: 10%
+  Sorting block time: 00:00:35
+Returning block of 41544778 for bucket 21
+Getting block 24 of 28
+  Reserving size (60866454) for bucket 24
+  Calculating Z arrays for bucket 24
+  Entering block accumulator loop for bucket 24:
+  bucket 22: 50%
+  bucket 23: 40%
+  bucket 17: 20%
+  bucket 24: 10%
+  bucket 22: 60%
+  bucket 17: 30%
+  bucket 23: 50%
+  bucket 24: 20%
+  bucket 22: 70%
+  bucket 17: 40%
+  bucket 23: 60%
+  bucket 24: 30%
+  bucket 17: 50%
+  bucket 22: 80%
+  bucket 23: 70%
+  bucket 24: 40%
+  bucket 17: 60%
+  bucket 22: 90%
+  bucket 23: 80%
+  bucket 17: 70%
+  bucket 24: 50%
+  bucket 23: 90%
+  bucket 22: 100%
+  Sorting block of length 52100780 for bucket 22
+  (Using difference cover)
+  bucket 17: 80%
+  bucket 24: 60%
+  bucket 23: 100%
+  Sorting block of length 51903128 for bucket 23
+  (Using difference cover)
+  bucket 17: 90%
+  bucket 24: 70%
+  bucket 24: 80%
+  bucket 17: 100%
+  Sorting block of length 50919982 for bucket 17
+  (Using difference cover)
+  bucket 24: 90%
+  Sorting block time: 00:00:40
+Returning block of 39427738 for bucket 16
+Getting block 18 of 29
+  Reserving size (60866454) for bucket 18
+  Calculating Z arrays for bucket 18
+  Entering block accumulator loop for bucket 18:
+  Sorting block time: 00:00:54
+Returning block of 54767760 for bucket 15
+  bucket 24: 100%
+  Sorting block of length 57284070 for bucket 24
+  (Using difference cover)
+  bucket 18: 10%
+Getting block 19 of 29
+  Reserving size (60866454) for bucket 19
+  Calculating Z arrays for bucket 19
+  Entering block accumulator loop for bucket 19:
+  bucket 18: 20%
+  bucket 19: 10%
+  bucket 18: 30%
+  bucket 19: 20%
+  bucket 18: 40%
+  bucket 19: 30%
+  bucket 18: 50%
+  bucket 19: 40%
+  bucket 18: 60%
+  bucket 19: 50%
+  bucket 18: 70%
+  bucket 19: 60%
+  bucket 18: 80%
+  bucket 19: 70%
+  bucket 18: 90%
+  bucket 19: 80%
+  bucket 18: 100%
+  Sorting block of length 24640401 for bucket 18
+  (Using difference cover)
+  bucket 19: 90%
+  Sorting block time: 00:00:45
+Returning block of 52100781 for bucket 22
+  bucket 19: 100%
+  Sorting block of length 44372285 for bucket 19
+  (Using difference cover)
+Getting block 25 of 28
+  Reserving size (60866454) for bucket 25
+  Calculating Z arrays for bucket 25
+  Entering block accumulator loop for bucket 25:
+  Sorting block time: 00:00:44
+Returning block of 51903129 for bucket 23
+Getting block 26 of 28
+  Reserving size (60866454) for bucket 26
+  Calculating Z arrays for bucket 26
+  Entering block accumulator loop for bucket 26:
+  bucket 25: 10%
+  bucket 26: 10%
+  bucket 25: 20%
+  bucket 26: 20%
+  bucket 25: 30%
+  bucket 26: 30%
+  bucket 25: 40%
+  bucket 26: 40%
+  Sorting block time: 00:00:52
+Returning block of 50919983 for bucket 17
+  bucket 25: 50%
+Getting block 20 of 29
+  Reserving size (60866454) for bucket 20
+  Calculating Z arrays for bucket 20
+  Entering block accumulator loop for bucket 20:
+  bucket 26: 50%
+  bucket 25: 60%
+  Sorting block time: 00:00:50
+Returning block of 57284071 for bucket 24
+  bucket 20: 10%
+Getting block 27 of 28
+  Reserving size (60866454) for bucket 27
+  Calculating Z arrays for bucket 27
+  Entering block accumulator loop for bucket 27:
+  bucket 26: 60%
+  Sorting block time: 00:00:25
+Returning block of 24640402 for bucket 18
+  bucket 25: 70%
+Getting block 21 of 29
+  Reserving size (60866454) for bucket 21
+  Calculating Z arrays for bucket 21
+  Entering block accumulator loop for bucket 21:
+  bucket 20: 20%
+  bucket 27: 10%
+  bucket 26: 70%
+  bucket 25: 80%
+  bucket 21: 10%
+  bucket 20: 30%
+  bucket 27: 20%
+  bucket 26: 80%
+  bucket 25: 90%
+  bucket 21: 20%
+  bucket 20: 40%
+  bucket 27: 30%
+  bucket 26: 90%
+  bucket 25: 100%
+  Sorting block of length 60570402 for bucket 25
+  (Using difference cover)
+  bucket 21: 30%
+  bucket 20: 50%
+  bucket 27: 40%
+  bucket 26: 100%
+  Sorting block of length 52132695 for bucket 26
+  (Using difference cover)
+  bucket 21: 40%
+  bucket 20: 60%
+  bucket 27: 50%
+  bucket 27: 60%
+  bucket 20: 70%
+  bucket 21: 50%
+  bucket 27: 70%
+  bucket 20: 80%
+  bucket 21: 60%
+  bucket 27: 80%
+  bucket 20: 90%
+  bucket 21: 70%
+  Sorting block time: 00:00:45
+Returning block of 44372286 for bucket 19
+  bucket 27: 90%
+Getting block 22 of 29
+  Reserving size (60866454) for bucket 22
+  Calculating Z arrays for bucket 22
+  Entering block accumulator loop for bucket 22:
+  bucket 20: 100%
+  Sorting block of length 45397955 for bucket 20
+  (Using difference cover)
+  bucket 21: 80%
+  bucket 27: 100%
+  Sorting block of length 57108538 for bucket 27
+  (Using difference cover)
+  bucket 22: 10%
+  bucket 21: 90%
+  bucket 22: 20%
+  bucket 21: 100%
+  Sorting block of length 43689072 for bucket 21
+  (Using difference cover)
+  bucket 22: 30%
+  bucket 22: 40%
+  bucket 22: 50%
+  bucket 22: 60%
+  bucket 22: 70%
+  bucket 22: 80%
+  bucket 22: 90%
+  bucket 22: 100%
+  Sorting block of length 52979211 for bucket 22
+  (Using difference cover)
+  Sorting block time: 00:00:46
+Returning block of 52132696 for bucket 26
+Getting block 28 of 28
+  Reserving size (60866454) for bucket 28
+  Calculating Z arrays for bucket 28
+  Entering block accumulator loop for bucket 28:
+  bucket 28: 10%
+  bucket 28: 20%
+  bucket 28: 30%
+  Sorting block time: 00:00:54
+Returning block of 60570403 for bucket 25
+  bucket 28: 40%
+  bucket 28: 50%
+  bucket 28: 60%
+  bucket 28: 70%
+  bucket 28: 80%
+  bucket 28: 90%
+  Sorting block time: 00:00:50
+Returning block of 45397956 for bucket 20
+Getting block 23 of 29
+  Reserving size (60866454) for bucket 23
+  Calculating Z arrays for bucket 23
+  Entering block accumulator loop for bucket 23:
+  bucket 28: 100%
+  Sorting block of length 20217490 for bucket 28
+  (Using difference cover)
+  Sorting block time: 00:00:48
+Returning block of 43689073 for bucket 21
+  bucket 23: 10%
+  Sorting block time: 00:00:53
+Returning block of 57108539 for bucket 27
+Getting block 24 of 29
+  Reserving size (60866454) for bucket 24
+  Calculating Z arrays for bucket 24
+  Entering block accumulator loop for bucket 24:
+  bucket 23: 20%
+  bucket 24: 10%
+  bucket 23: 30%
+  bucket 24: 20%
+  bucket 23: 40%
+  bucket 24: 30%
+  bucket 23: 50%
+  bucket 24: 40%
+  bucket 23: 60%
+  Sorting block time: 00:00:19
+Returning block of 20217491 for bucket 28
+  bucket 24: 50%
+  bucket 23: 70%
+  bucket 24: 60%
+  bucket 23: 80%
+  bucket 24: 70%
+  bucket 23: 90%
+Exited Ebwt loop
+fchr[A]: 0
+fchr[C]: 649359874
+fchr[G]: 859561083
+fchr[T]: 859561083
+fchr[$]: 1298484359
+Exiting Ebwt::buildToDisk()
+Returning from initFromVector
+Wrote 437056448 bytes to primary EBWT file: BS_GA.rev.1.bt2.tmp
+Wrote 324621096 bytes to secondary EBWT file: BS_GA.rev.2.bt2.tmp
+Re-opening _in1 and _in2 as input streams
+Returning from Ebwt constructor
+Headers:
+    len: 1298484359
+    bwtLen: 1298484360
+    sz: 324621090
+    bwtSz: 324621090
+    lineRate: 6
+    offRate: 4
+    offMask: 0xfffffff0
+    ftabChars: 10
+    eftabLen: 20
+    eftabSz: 80
+    ftabLen: 1048577
+    ftabSz: 4194308
+    offsLen: 81155273
+    offsSz: 324621092
+    lineSz: 64
+    sideSz: 64
+    sideBwtSz: 48
+    sideBwtLen: 192
+    numSides: 6762940
+    numLines: 6762940
+    ebwtTotLen: 432828160
+    ebwtTotSz: 432828160
+    color: 0
+    reverse: 1
+Total time for backward call to driver() for mirror index: 00:14:52
+Renaming BS_GA.3.bt2.tmp to BS_GA.3.bt2
+Renaming BS_GA.4.bt2.tmp to BS_GA.4.bt2
+Renaming BS_GA.1.bt2.tmp to BS_GA.1.bt2
+Renaming BS_GA.2.bt2.tmp to BS_GA.2.bt2
+Renaming BS_GA.rev.1.bt2.tmp to BS_GA.rev.1.bt2
+Renaming BS_GA.rev.2.bt2.tmp to BS_GA.rev.2.bt2
+  bucket 24: 80%
+  bucket 23: 100%
+  Sorting block of length 41370692 for bucket 23
+  (Using difference cover)
+  bucket 24: 90%
+  bucket 24: 100%
+  Sorting block of length 58455095 for bucket 24
+  (Using difference cover)
+  Sorting block time: 00:00:57
+Returning block of 52979212 for bucket 22
+Getting block 25 of 29
+  Reserving size (60866454) for bucket 25
+  Calculating Z arrays for bucket 25
+  Entering block accumulator loop for bucket 25:
+  bucket 25: 10%
+  bucket 25: 20%
+  bucket 25: 30%
+  bucket 25: 40%
+  bucket 25: 50%
+  bucket 25: 60%
+  bucket 25: 70%
+  bucket 25: 80%
+  bucket 25: 90%
+  bucket 25: 100%
+  Sorting block of length 48591506 for bucket 25
+  (Using difference cover)
+  Sorting block time: 00:00:42
+Returning block of 41370693 for bucket 23
+Getting block 26 of 29
+  Reserving size (60866454) for bucket 26
+  Calculating Z arrays for bucket 26
+  Entering block accumulator loop for bucket 26:
+  bucket 26: 10%
+  bucket 26: 20%
+  bucket 26: 30%
+  bucket 26: 40%
+  bucket 26: 50%
+  bucket 26: 60%
+  bucket 26: 70%
+  bucket 26: 80%
+  Sorting block time: 00:01:01
+Returning block of 58455096 for bucket 24
+Getting block 27 of 29
+  Reserving size (60866454) for bucket 27
+  Calculating Z arrays for bucket 27
+  Entering block accumulator loop for bucket 27:
+  bucket 26: 90%
+  bucket 27: 10%
+  bucket 26: 100%
+  Sorting block of length 42728337 for bucket 26
+  (Using difference cover)
+  bucket 27: 20%
+  bucket 27: 30%
+  bucket 27: 40%
+  bucket 27: 50%
+  bucket 27: 60%
+  Sorting block time: 00:00:50
+Returning block of 48591507 for bucket 25
+  bucket 27: 70%
+Getting block 28 of 29
+  Reserving size (60866454) for bucket 28
+  Calculating Z arrays for bucket 28
+  Entering block accumulator loop for bucket 28:
+  bucket 27: 80%
+  bucket 28: 10%
+  bucket 27: 90%
+  bucket 28: 20%
+  bucket 27: 100%
+  Sorting block of length 18291487 for bucket 27
+  (Using difference cover)
+  bucket 28: 30%
+  bucket 28: 40%
+  bucket 28: 50%
+  bucket 28: 60%
+  bucket 28: 70%
+  bucket 28: 80%
+  bucket 28: 90%
+  Sorting block time: 00:00:19
+Returning block of 18291488 for bucket 27
+Getting block 29 of 29
+  Reserving size (60866454) for bucket 29
+  Calculating Z arrays for bucket 29
+  Entering block accumulator loop for bucket 29:
+  Sorting block time: 00:00:46
+Returning block of 42728338 for bucket 26
+  bucket 28: 100%
+  Sorting block of length 55118380 for bucket 28
+  (Using difference cover)
+  bucket 29: 10%
+  bucket 29: 20%
+  bucket 29: 30%
+  bucket 29: 40%
+  bucket 29: 50%
+  bucket 29: 60%
+  bucket 29: 70%
+  bucket 29: 80%
+  bucket 29: 90%
+  bucket 29: 100%
+  Sorting block of length 18444608 for bucket 29
+  (Using difference cover)
+  Sorting block time: 00:00:20
+Returning block of 18444609 for bucket 29
+  Sorting block time: 00:00:58
+Returning block of 55118381 for bucket 28
+Exited Ebwt loop
+fchr[A]: 0
+fchr[C]: 439152605
+fchr[G]: 439152605
+fchr[T]: 649359874
+fchr[$]: 1298484359
+Exiting Ebwt::buildToDisk()
+Returning from initFromVector
+Wrote 437056448 bytes to primary EBWT file: BS_CT.rev.1.bt2.tmp
+Wrote 324621096 bytes to secondary EBWT file: BS_CT.rev.2.bt2.tmp
+Re-opening _in1 and _in2 as input streams
+Returning from Ebwt constructor
+Headers:
+    len: 1298484359
+    bwtLen: 1298484360
+    sz: 324621090
+    bwtSz: 324621090
+    lineRate: 6
+    offRate: 4
+    offMask: 0xfffffff0
+    ftabChars: 10
+    eftabLen: 20
+    eftabSz: 80
+    ftabLen: 1048577
+    ftabSz: 4194308
+    offsLen: 81155273
+    offsSz: 324621092
+    lineSz: 64
+    sideSz: 64
+    sideBwtSz: 48
+    sideBwtLen: 192
+    numSides: 6762940
+    numLines: 6762940
+    ebwtTotLen: 432828160
+    ebwtTotSz: 432828160
+    color: 0
+    reverse: 1
+Total time for backward call to driver() for mirror index: 00:16:34
+Renaming BS_CT.3.bt2.tmp to BS_CT.3.bt2
+Renaming BS_CT.4.bt2.tmp to BS_CT.4.bt2
+Renaming BS_CT.1.bt2.tmp to BS_CT.1.bt2
+Renaming BS_CT.2.bt2.tmp to BS_CT.2.bt2
+Renaming BS_CT.rev.1.bt2.tmp to BS_CT.rev.1.bt2
+Renaming BS_CT.rev.2.bt2.tmp to BS_CT.rev.2.bt2
+
+=========================================
+
+Parallel genome indexing complete. Enjoy!
+
+ERROR: Expected exactly one nonempty file; got: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/ref/GCF_036588685.1/genome/Bisulfite_Genome/CT_conversion/BS_CT.1.bt2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/ref/GCF_036588685.1/genome/Bisulfite_Genome/CT_conversion/BS_CT.rev.1.bt2
+FAILED at line 20 (exit 1)

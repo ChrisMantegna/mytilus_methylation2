@@ -60,9 +60,9 @@ raw/
 trimmed/
 align/
 methyl/
-qc/
-refs/
-logs/
+#qc/
+#refs/
+#logs/
 
 # local environments
 env/
@@ -76,7 +76,7 @@ MultiQC.v1.12.dev0_local/
 .Rprofile
 
 # outputs and generated files
-output/
+#output/
 data/
 
 # local notes / temp files

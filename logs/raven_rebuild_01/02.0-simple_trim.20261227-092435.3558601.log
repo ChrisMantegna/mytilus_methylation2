@@ -1,0 +1,1297 @@
+[2026-12-27 09:24:35] 02.0-simple_trim | host raven | run raven_rebuild_01
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 94269102
+total bases: 14234634402
+Q20 bases: 13945190350(97.9666%)
+Q30 bases: 13435440185(94.3856%)
+Q40 bases: 13435440185(94.3856%)
+
+Read2 before filtering:
+total reads: 94269102
+total bases: 14234634402
+Q20 bases: 13935600983(97.8993%)
+Q30 bases: 13467098233(94.608%)
+Q40 bases: 13467098233(94.608%)
+
+Read1 after filtering:
+total reads: 93337782
+total bases: 10276345532
+Q20 bases: 10101457840(98.2982%)
+Q30 bases: 9782084787(95.1903%)
+Q40 bases: 9782084787(95.1903%)
+
+Read2 after filtering:
+total reads: 93337782
+total bases: 10276063852
+Q20 bases: 10124107999(98.5213%)
+Q30 bases: 9843160053(95.7873%)
+Q40 bases: 9843160053(95.7873%)
+
+Filtering result:
+reads passed filter: 186675564
+reads failed due to low quality: 1700564
+reads failed due to too many N: 41142
+reads failed due to too short: 100130
+reads failed due to adapter dimer: 20804
+reads with adapter trimmed: 21868971
+bases trimmed due to adapters: 166544737
+
+Duplication rate: 5.21086%
+
+Insert size peak (evaluated by paired-end reads): 180
+
+JSON report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/69M/69M.fastp.json
+HTML report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/69M/69M.fastp.html
+
+/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/fastp --in1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/69M_1.fastq.gz --in2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/69M_2.fastq.gz --out1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/69M/69M_R1.fastp-trim.fq.gz --out2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/69M/69M_R2.fastp-trim.fq.gz --detect_adapter_for_pe --trim_front1 20 --trim_front2 20 --trim_tail1 20 --trim_tail2 20 --thread 4 --json /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/69M/69M.fastp.json --html /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/69M/69M.fastp.html 
+fastp v1.4.0, time used: 894 seconds
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 94386082
+total bases: 14252298382
+Q20 bases: 13958710305(97.9401%)
+Q30 bases: 13452322189(94.387%)
+Q40 bases: 13452322189(94.387%)
+
+Read2 before filtering:
+total reads: 94386082
+total bases: 14252298382
+Q20 bases: 13929425070(97.7346%)
+Q30 bases: 13426388700(94.2051%)
+Q40 bases: 13426388700(94.2051%)
+
+Read1 after filtering:
+total reads: 93362127
+total bases: 10287607179
+Q20 bases: 10113356224(98.3062%)
+Q30 bases: 9799804301(95.2583%)
+Q40 bases: 9799804301(95.2583%)
+
+Read2 after filtering:
+total reads: 93362127
+total bases: 10287006207
+Q20 bases: 10118719946(98.3641%)
+Q30 bases: 9810912427(95.3719%)
+Q40 bases: 9810912427(95.3719%)
+
+Filtering result:
+reads passed filter: 186724254
+reads failed due to low quality: 1907000
+reads failed due to too many N: 41230
+reads failed due to too short: 82522
+reads failed due to adapter dimer: 17158
+reads with adapter trimmed: 20201441
+bases trimmed due to adapters: 149580430
+
+Duplication rate: 5.86371%
+
+Insert size peak (evaluated by paired-end reads): 182
+
+JSON report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/70M/70M.fastp.json
+HTML report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/70M/70M.fastp.html
+
+/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/fastp --in1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/70M_1.fastq.gz --in2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/70M_2.fastq.gz --out1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/70M/70M_R1.fastp-trim.fq.gz --out2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/70M/70M_R2.fastp-trim.fq.gz --detect_adapter_for_pe --trim_front1 20 --trim_front2 20 --trim_tail1 20 --trim_tail2 20 --thread 4 --json /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/70M/70M.fastp.json --html /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/70M/70M.fastp.html 
+fastp v1.4.0, time used: 936 seconds
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 90830281
+total bases: 13715372431
+Q20 bases: 13444707291(98.0266%)
+Q30 bases: 12977283963(94.6185%)
+Q40 bases: 12977283963(94.6185%)
+
+Read2 before filtering:
+total reads: 90830281
+total bases: 13715372431
+Q20 bases: 13429565816(97.9162%)
+Q30 bases: 12985447752(94.6781%)
+Q40 bases: 12985447752(94.6781%)
+
+Read1 after filtering:
+total reads: 89928908
+total bases: 9920234161
+Q20 bases: 9757598253(98.3606%)
+Q30 bases: 9465633827(95.4174%)
+Q40 bases: 9465633827(95.4174%)
+
+Read2 after filtering:
+total reads: 89928908
+total bases: 9919415431
+Q20 bases: 9770023211(98.4939%)
+Q30 bases: 9498350489(95.7551%)
+Q40 bases: 9498350489(95.7551%)
+
+Filtering result:
+reads passed filter: 179857816
+reads failed due to low quality: 1672470
+reads failed due to too many N: 40930
+reads failed due to too short: 74446
+reads failed due to adapter dimer: 14900
+reads with adapter trimmed: 16325702
+bases trimmed due to adapters: 124127892
+
+Duplication rate: 6.38114%
+
+Insert size peak (evaluated by paired-end reads): 188
+
+JSON report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/71M/71M.fastp.json
+HTML report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/71M/71M.fastp.html
+
+/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/fastp --in1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/71M_1.fastq.gz --in2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/71M_2.fastq.gz --out1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/71M/71M_R1.fastp-trim.fq.gz --out2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/71M/71M_R2.fastp-trim.fq.gz --detect_adapter_for_pe --trim_front1 20 --trim_front2 20 --trim_tail1 20 --trim_tail2 20 --thread 4 --json /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/71M/71M.fastp.json --html /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/71M/71M.fastp.html 
+fastp v1.4.0, time used: 910 seconds
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 92276951
+total bases: 13933819601
+Q20 bases: 13655845311(98.005%)
+Q30 bases: 13178968356(94.5826%)
+Q40 bases: 13178968356(94.5826%)
+
+Read2 before filtering:
+total reads: 92276951
+total bases: 13933819601
+Q20 bases: 13627122408(97.7989%)
+Q30 bases: 13149932549(94.3742%)
+Q40 bases: 13149932549(94.3742%)
+
+Read1 after filtering:
+total reads: 91302602
+total bases: 10073400591
+Q20 bases: 9907097418(98.3491%)
+Q30 bases: 9610713876(95.4068%)
+Q40 bases: 9610713876(95.4068%)
+
+Read2 after filtering:
+total reads: 91302602
+total bases: 10073064807
+Q20 bases: 9911272357(98.3938%)
+Q30 bases: 9618021060(95.4826%)
+Q40 bases: 9618021060(95.4826%)
+
+Filtering result:
+reads passed filter: 182605204
+reads failed due to low quality: 1822962
+reads failed due to too many N: 39832
+reads failed due to too short: 70216
+reads failed due to adapter dimer: 15688
+reads with adapter trimmed: 15797715
+bases trimmed due to adapters: 121155571
+
+Duplication rate: 6.99484%
+
+Insert size peak (evaluated by paired-end reads): 187
+
+JSON report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/72M/72M.fastp.json
+HTML report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/72M/72M.fastp.html
+
+/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/fastp --in1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/72M_1.fastq.gz --in2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/72M_2.fastq.gz --out1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/72M/72M_R1.fastp-trim.fq.gz --out2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/72M/72M_R2.fastp-trim.fq.gz --detect_adapter_for_pe --trim_front1 20 --trim_front2 20 --trim_tail1 20 --trim_tail2 20 --thread 4 --json /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/72M/72M.fastp.json --html /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/72M/72M.fastp.html 
+fastp v1.4.0, time used: 965 seconds
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 98070870
+total bases: 14808701370
+Q20 bases: 14496150612(97.8894%)
+Q30 bases: 13954588483(94.2324%)
+Q40 bases: 13954588483(94.2324%)
+
+Read2 before filtering:
+total reads: 98070870
+total bases: 14808701370
+Q20 bases: 14478880129(97.7728%)
+Q30 bases: 13960643060(94.2732%)
+Q40 bases: 13960643060(94.2732%)
+
+Read1 after filtering:
+total reads: 97072435
+total bases: 10709448987
+Q20 bases: 10519570942(98.227%)
+Q30 bases: 10180238492(95.0585%)
+Q40 bases: 10180238492(95.0585%)
+
+Read2 after filtering:
+total reads: 97072435
+total bases: 10708876243
+Q20 bases: 10532093206(98.3492%)
+Q30 bases: 10209529563(95.3371%)
+Q40 bases: 10209529563(95.3371%)
+
+Filtering result:
+reads passed filter: 194144870
+reads failed due to low quality: 1859590
+reads failed due to too many N: 37976
+reads failed due to too short: 83098
+reads failed due to adapter dimer: 16206
+reads with adapter trimmed: 17450822
+bases trimmed due to adapters: 132952005
+
+Duplication rate: 6.79538%
+
+Insert size peak (evaluated by paired-end reads): 189
+
+JSON report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/78M/78M.fastp.json
+HTML report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/78M/78M.fastp.html
+
+/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/fastp --in1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/78M_1.fastq.gz --in2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/78M_2.fastq.gz --out1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/78M/78M_R1.fastp-trim.fq.gz --out2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/78M/78M_R2.fastp-trim.fq.gz --detect_adapter_for_pe --trim_front1 20 --trim_front2 20 --trim_tail1 20 --trim_tail2 20 --thread 4 --json /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/78M/78M.fastp.json --html /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/78M/78M.fastp.html 
+fastp v1.4.0, time used: 928 seconds
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 89087341
+total bases: 13452188491
+Q20 bases: 13168749520(97.893%)
+Q30 bases: 12664349703(94.1434%)
+Q40 bases: 12664349703(94.1434%)
+
+Read2 before filtering:
+total reads: 89087341
+total bases: 13452188491
+Q20 bases: 13146974661(97.7311%)
+Q30 bases: 12656669920(94.0863%)
+Q40 bases: 12656669920(94.0863%)
+
+Read1 after filtering:
+total reads: 88180007
+total bases: 9723571256
+Q20 bases: 9551391079(98.2292%)
+Q30 bases: 9233483277(94.9598%)
+Q40 bases: 9233483277(94.9598%)
+
+Read2 after filtering:
+total reads: 88180007
+total bases: 9723736446
+Q20 bases: 9559706689(98.3131%)
+Q30 bases: 9255937583(95.1891%)
+Q40 bases: 9255937583(95.1891%)
+
+Filtering result:
+reads passed filter: 176360014
+reads failed due to low quality: 1670954
+reads failed due to too many N: 38792
+reads failed due to too short: 85400
+reads failed due to adapter dimer: 19522
+reads with adapter trimmed: 16369182
+bases trimmed due to adapters: 124914322
+
+Duplication rate: 5.42855%
+
+Insert size peak (evaluated by paired-end reads): 184
+
+JSON report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/79M/79M.fastp.json
+HTML report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/79M/79M.fastp.html
+
+/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/fastp --in1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/79M_1.fastq.gz --in2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/79M_2.fastq.gz --out1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/79M/79M_R1.fastp-trim.fq.gz --out2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/79M/79M_R2.fastp-trim.fq.gz --detect_adapter_for_pe --trim_front1 20 --trim_front2 20 --trim_tail1 20 --trim_tail2 20 --thread 4 --json /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/79M/79M.fastp.json --html /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/79M/79M.fastp.html 
+fastp v1.4.0, time used: 873 seconds
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 92793428
+total bases: 14011807628
+Q20 bases: 13724352626(97.9485%)
+Q30 bases: 13222919820(94.3698%)
+Q40 bases: 13222919820(94.3698%)
+
+Read2 before filtering:
+total reads: 92793428
+total bases: 14011807628
+Q20 bases: 13709510076(97.8426%)
+Q30 bases: 13234026068(94.4491%)
+Q40 bases: 13234026068(94.4491%)
+
+Read1 after filtering:
+total reads: 91839362
+total bases: 10126114318
+Q20 bases: 9953688560(98.2972%)
+Q30 bases: 9640533113(95.2047%)
+Q40 bases: 9640533113(95.2047%)
+
+Read2 after filtering:
+total reads: 91839362
+total bases: 10125928762
+Q20 bases: 9966886103(98.4294%)
+Q30 bases: 9675311598(95.5499%)
+Q40 bases: 9675311598(95.5499%)
+
+Filtering result:
+reads passed filter: 183678724
+reads failed due to low quality: 1764126
+reads failed due to too many N: 40430
+reads failed due to too short: 84994
+reads failed due to adapter dimer: 18582
+reads with adapter trimmed: 17968293
+bases trimmed due to adapters: 133752298
+
+Duplication rate: 6.02887%
+
+Insert size peak (evaluated by paired-end reads): 183
+
+JSON report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/80M/80M.fastp.json
+HTML report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/80M/80M.fastp.html
+
+/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/fastp --in1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/80M_1.fastq.gz --in2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/80M_2.fastq.gz --out1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/80M/80M_R1.fastp-trim.fq.gz --out2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/80M/80M_R2.fastp-trim.fq.gz --detect_adapter_for_pe --trim_front1 20 --trim_front2 20 --trim_tail1 20 --trim_tail2 20 --thread 4 --json /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/80M/80M.fastp.json --html /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/80M/80M.fastp.html 
+fastp v1.4.0, time used: 902 seconds
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 91400337
+total bases: 13801450887
+Q20 bases: 13517248110(97.9408%)
+Q30 bases: 13018496236(94.327%)
+Q40 bases: 13018496236(94.327%)
+
+Read2 before filtering:
+total reads: 91400337
+total bases: 13801450887
+Q20 bases: 13494196985(97.7738%)
+Q30 bases: 13006497300(94.2401%)
+Q40 bases: 13006497300(94.2401%)
+
+Read1 after filtering:
+total reads: 90493067
+total bases: 9984210889
+Q20 bases: 9811147971(98.2666%)
+Q30 bases: 9496713667(95.1173%)
+Q40 bases: 9496713667(95.1173%)
+
+Read2 after filtering:
+total reads: 90493067
+total bases: 9983842517
+Q20 bases: 9820449907(98.3634%)
+Q30 bases: 9521084528(95.3649%)
+Q40 bases: 9521084528(95.3649%)
+
+Filtering result:
+reads passed filter: 180986134
+reads failed due to low quality: 1675690
+reads failed due to too many N: 39540
+reads failed due to too short: 82330
+reads failed due to adapter dimer: 16980
+reads with adapter trimmed: 16234868
+bases trimmed due to adapters: 121045411
+
+Duplication rate: 6.09407%
+
+Insert size peak (evaluated by paired-end reads): 189
+
+JSON report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/81M/81M.fastp.json
+HTML report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/81M/81M.fastp.html
+
+/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/fastp --in1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/81M_1.fastq.gz --in2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/81M_2.fastq.gz --out1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/81M/81M_R1.fastp-trim.fq.gz --out2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/81M/81M_R2.fastp-trim.fq.gz --detect_adapter_for_pe --trim_front1 20 --trim_front2 20 --trim_tail1 20 --trim_tail2 20 --thread 4 --json /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/81M/81M.fastp.json --html /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/81M/81M.fastp.html 
+fastp v1.4.0, time used: 872 seconds
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 93182201
+total bases: 14070512351
+Q20 bases: 13792908878(98.0271%)
+Q30 bases: 13302440306(94.5413%)
+Q40 bases: 13302440306(94.5413%)
+
+Read2 before filtering:
+total reads: 93182201
+total bases: 14070512351
+Q20 bases: 13773476170(97.8889%)
+Q30 bases: 13295711425(94.4934%)
+Q40 bases: 13295711425(94.4934%)
+
+Read1 after filtering:
+total reads: 92324454
+total bases: 10179884296
+Q20 bases: 10010976889(98.3408%)
+Q30 bases: 9702105555(95.3066%)
+Q40 bases: 9702105555(95.3066%)
+
+Read2 after filtering:
+total reads: 92324454
+total bases: 10179554007
+Q20 bases: 10022865505(98.4608%)
+Q30 bases: 9733144361(95.6146%)
+Q40 bases: 9733144361(95.6146%)
+
+Filtering result:
+reads passed filter: 184648908
+reads failed due to low quality: 1582286
+reads failed due to too many N: 41160
+reads failed due to too short: 76398
+reads failed due to adapter dimer: 15650
+reads with adapter trimmed: 19760664
+bases trimmed due to adapters: 134631128
+
+Duplication rate: 5.74397%
+
+Insert size peak (evaluated by paired-end reads): 186
+
+JSON report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/92M/92M.fastp.json
+HTML report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/92M/92M.fastp.html
+
+/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/fastp --in1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/92M_1.fastq.gz --in2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/92M_2.fastq.gz --out1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/92M/92M_R1.fastp-trim.fq.gz --out2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/92M/92M_R2.fastp-trim.fq.gz --detect_adapter_for_pe --trim_front1 20 --trim_front2 20 --trim_tail1 20 --trim_tail2 20 --thread 4 --json /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/92M/92M.fastp.json --html /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/92M/92M.fastp.html 
+fastp v1.4.0, time used: 897 seconds
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 92132115
+total bases: 13911949365
+Q20 bases: 13636052192(98.0168%)
+Q30 bases: 13161157658(94.6033%)
+Q40 bases: 13161157658(94.6033%)
+
+Read2 before filtering:
+total reads: 92132115
+total bases: 13911949365
+Q20 bases: 13618660215(97.8918%)
+Q30 bases: 13157920601(94.58%)
+Q40 bases: 13157920601(94.58%)
+
+Read1 after filtering:
+total reads: 91231817
+total bases: 10056649483
+Q20 bases: 9890301788(98.3459%)
+Q30 bases: 9594033799(95.3999%)
+Q40 bases: 9594033799(95.3999%)
+
+Read2 after filtering:
+total reads: 91231817
+total bases: 10056938906
+Q20 bases: 9902838688(98.4677%)
+Q30 bases: 9622754802(95.6827%)
+Q40 bases: 9622754802(95.6827%)
+
+Filtering result:
+reads passed filter: 182463634
+reads failed due to low quality: 1652222
+reads failed due to too many N: 40380
+reads failed due to too short: 88148
+reads failed due to adapter dimer: 19846
+reads with adapter trimmed: 17531941
+bases trimmed due to adapters: 138188370
+
+Duplication rate: 7.2396%
+
+Insert size peak (evaluated by paired-end reads): 187
+
+JSON report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/93M/93M.fastp.json
+HTML report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/93M/93M.fastp.html
+
+/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/fastp --in1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/93M_1.fastq.gz --in2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/93M_2.fastq.gz --out1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/93M/93M_R1.fastp-trim.fq.gz --out2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/93M/93M_R2.fastp-trim.fq.gz --detect_adapter_for_pe --trim_front1 20 --trim_front2 20 --trim_tail1 20 --trim_tail2 20 --thread 4 --json /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/93M/93M.fastp.json --html /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/93M/93M.fastp.html 
+fastp v1.4.0, time used: 879 seconds
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 95548745
+total bases: 14427860495
+Q20 bases: 14136745429(97.9823%)
+Q30 bases: 13641656758(94.5508%)
+Q40 bases: 13641656758(94.5508%)
+
+Read2 before filtering:
+total reads: 95548745
+total bases: 14427860495
+Q20 bases: 14119988207(97.8661%)
+Q30 bases: 13647382699(94.5905%)
+Q40 bases: 13647382699(94.5905%)
+
+Read1 after filtering:
+total reads: 94545930
+total bases: 10407156492
+Q20 bases: 10234662764(98.3425%)
+Q30 bases: 9927895284(95.3949%)
+Q40 bases: 9927895284(95.3949%)
+
+Read2 after filtering:
+total reads: 94545930
+total bases: 10407203614
+Q20 bases: 10250174598(98.4912%)
+Q30 bases: 9965217548(95.7531%)
+Q40 bases: 9965217548(95.7531%)
+
+Filtering result:
+reads passed filter: 189091860
+reads failed due to low quality: 1821940
+reads failed due to too many N: 40326
+reads failed due to too short: 117622
+reads failed due to adapter dimer: 25742
+reads with adapter trimmed: 20666089
+bases trimmed due to adapters: 174296944
+
+Duplication rate: 6.46046%
+
+Insert size peak (evaluated by paired-end reads): 184
+
+JSON report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/94M/94M.fastp.json
+HTML report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/94M/94M.fastp.html
+
+/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/fastp --in1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/94M_1.fastq.gz --in2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/94M_2.fastq.gz --out1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/94M/94M_R1.fastp-trim.fq.gz --out2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/94M/94M_R2.fastp-trim.fq.gz --detect_adapter_for_pe --trim_front1 20 --trim_front2 20 --trim_tail1 20 --trim_tail2 20 --thread 4 --json /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/94M/94M.fastp.json --html /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/94M/94M.fastp.html 
+fastp v1.4.0, time used: 873 seconds
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 86152958
+total bases: 13009096658
+Q20 bases: 12739160673(97.925%)
+Q30 bases: 12270358637(94.3214%)
+Q40 bases: 12270358637(94.3214%)
+
+Read2 before filtering:
+total reads: 86152958
+total bases: 13009096658
+Q20 bases: 12703763794(97.6529%)
+Q30 bases: 12223781484(93.9633%)
+Q40 bases: 12223781484(93.9633%)
+
+Read1 after filtering:
+total reads: 85284506
+total bases: 9401584789
+Q20 bases: 9237498733(98.2547%)
+Q30 bases: 8943605773(95.1287%)
+Q40 bases: 8943605773(95.1287%)
+
+Read2 after filtering:
+total reads: 85284506
+total bases: 9401434398
+Q20 bases: 9237241970(98.2535%)
+Q30 bases: 8937631506(95.0667%)
+Q40 bases: 8937631506(95.0667%)
+
+Filtering result:
+reads passed filter: 170569012
+reads failed due to low quality: 1605572
+reads failed due to too many N: 31960
+reads failed due to too short: 81864
+reads failed due to adapter dimer: 17508
+reads with adapter trimmed: 16430571
+bases trimmed due to adapters: 129737965
+
+Duplication rate: 6.76945%
+
+Insert size peak (evaluated by paired-end reads): 184
+
+JSON report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/95M/95M.fastp.json
+HTML report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/95M/95M.fastp.html
+
+/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/fastp --in1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/95M_1.fastq.gz --in2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/95M_2.fastq.gz --out1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/95M/95M_R1.fastp-trim.fq.gz --out2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/95M/95M_R2.fastp-trim.fq.gz --detect_adapter_for_pe --trim_front1 20 --trim_front2 20 --trim_tail1 20 --trim_tail2 20 --thread 4 --json /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/95M/95M.fastp.json --html /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/95M/95M.fastp.html 
+fastp v1.4.0, time used: 748 seconds
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 92976446
+total bases: 14039443346
+Q20 bases: 13749507158(97.9348%)
+Q30 bases: 13239362279(94.3012%)
+Q40 bases: 13239362279(94.3012%)
+
+Read2 before filtering:
+total reads: 92976446
+total bases: 14039443346
+Q20 bases: 13727547689(97.7784%)
+Q30 bases: 13232682059(94.2536%)
+Q40 bases: 13232682059(94.2536%)
+
+Read1 after filtering:
+total reads: 92036774
+total bases: 10142152977
+Q20 bases: 9965734553(98.2605%)
+Q30 bases: 9645064759(95.0988%)
+Q40 bases: 9645064759(95.0988%)
+
+Read2 after filtering:
+total reads: 92036774
+total bases: 10142580400
+Q20 bases: 9976941709(98.3669%)
+Q30 bases: 9670974026(95.3502%)
+Q40 bases: 9670974026(95.3502%)
+
+Filtering result:
+reads passed filter: 184073548
+reads failed due to low quality: 1721484
+reads failed due to too many N: 39234
+reads failed due to too short: 96912
+reads failed due to adapter dimer: 21714
+reads with adapter trimmed: 18195277
+bases trimmed due to adapters: 144704214
+
+Duplication rate: 5.53573%
+
+Insert size peak (evaluated by paired-end reads): 187
+
+JSON report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/105M/105M.fastp.json
+HTML report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/105M/105M.fastp.html
+
+/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/fastp --in1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/105M_1.fastq.gz --in2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/105M_2.fastq.gz --out1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/105M/105M_R1.fastp-trim.fq.gz --out2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/105M/105M_R2.fastp-trim.fq.gz --detect_adapter_for_pe --trim_front1 20 --trim_front2 20 --trim_tail1 20 --trim_tail2 20 --thread 4 --json /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/105M/105M.fastp.json --html /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/105M/105M.fastp.html 
+fastp v1.4.0, time used: 737 seconds
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 88285661
+total bases: 13331134811
+Q20 bases: 13060431619(97.9694%)
+Q30 bases: 12598762583(94.5063%)
+Q40 bases: 12598762583(94.5063%)
+
+Read2 before filtering:
+total reads: 88285661
+total bases: 13331134811
+Q20 bases: 13041494074(97.8273%)
+Q30 bases: 12587297889(94.4203%)
+Q40 bases: 12587297889(94.4203%)
+
+Read1 after filtering:
+total reads: 87377166
+total bases: 9638428912
+Q20 bases: 9475384457(98.3084%)
+Q30 bases: 9187997070(95.3267%)
+Q40 bases: 9187997070(95.3267%)
+
+Read2 after filtering:
+total reads: 87377166
+total bases: 9638299672
+Q20 bases: 9482647363(98.3851%)
+Q30 bases: 9201057048(95.4635%)
+Q40 bases: 9201057048(95.4635%)
+
+Filtering result:
+reads passed filter: 174754332
+reads failed due to low quality: 1677424
+reads failed due to too many N: 37120
+reads failed due to too short: 83638
+reads failed due to adapter dimer: 18808
+reads with adapter trimmed: 14645387
+bases trimmed due to adapters: 120030423
+
+Duplication rate: 8.75636%
+
+Insert size peak (evaluated by paired-end reads): 185
+
+JSON report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/106M/106M.fastp.json
+HTML report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/106M/106M.fastp.html
+
+/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/fastp --in1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/106M_1.fastq.gz --in2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/106M_2.fastq.gz --out1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/106M/106M_R1.fastp-trim.fq.gz --out2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/106M/106M_R2.fastp-trim.fq.gz --detect_adapter_for_pe --trim_front1 20 --trim_front2 20 --trim_tail1 20 --trim_tail2 20 --thread 4 --json /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/106M/106M.fastp.json --html /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/106M/106M.fastp.html 
+fastp v1.4.0, time used: 746 seconds
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 94606480
+total bases: 14285578480
+Q20 bases: 13994044252(97.9592%)
+Q30 bases: 13491254963(94.4397%)
+Q40 bases: 13491254963(94.4397%)
+
+Read2 before filtering:
+total reads: 94606480
+total bases: 14285578480
+Q20 bases: 13972738029(97.8101%)
+Q30 bases: 13482687228(94.3797%)
+Q40 bases: 13482687228(94.3797%)
+
+Read1 after filtering:
+total reads: 93623115
+total bases: 10318214639
+Q20 bases: 10143317258(98.305%)
+Q30 bases: 9829668685(95.2652%)
+Q40 bases: 9829668685(95.2652%)
+
+Read2 after filtering:
+total reads: 93623115
+total bases: 10318206030
+Q20 bases: 10153594852(98.4047%)
+Q30 bases: 9852975630(95.4912%)
+Q40 bases: 9852975630(95.4912%)
+
+Filtering result:
+reads passed filter: 187246230
+reads failed due to low quality: 1798012
+reads failed due to too many N: 40330
+reads failed due to too short: 104216
+reads failed due to adapter dimer: 24172
+reads with adapter trimmed: 17864821
+bases trimmed due to adapters: 147493744
+
+Duplication rate: 7.15361%
+
+Insert size peak (evaluated by paired-end reads): 182
+
+JSON report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/107M/107M.fastp.json
+HTML report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/107M/107M.fastp.html
+
+/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/fastp --in1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/107M_1.fastq.gz --in2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/107M_2.fastq.gz --out1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/107M/107M_R1.fastp-trim.fq.gz --out2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/107M/107M_R2.fastp-trim.fq.gz --detect_adapter_for_pe --trim_front1 20 --trim_front2 20 --trim_tail1 20 --trim_tail2 20 --thread 4 --json /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/107M/107M.fastp.json --html /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/107M/107M.fastp.html 
+fastp v1.4.0, time used: 845 seconds
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 93271100
+total bases: 14083936100
+Q20 bases: 13790970810(97.9199%)
+Q30 bases: 13272715295(94.2401%)
+Q40 bases: 13272715295(94.2401%)
+
+Read2 before filtering:
+total reads: 93271100
+total bases: 14083936100
+Q20 bases: 13770243973(97.7727%)
+Q30 bases: 13268515380(94.2103%)
+Q40 bases: 13268515380(94.2103%)
+
+Read1 after filtering:
+total reads: 92332874
+total bases: 10184995989
+Q20 bases: 10006664311(98.2491%)
+Q30 bases: 9680326908(95.045%)
+Q40 bases: 9680326908(95.045%)
+
+Read2 after filtering:
+total reads: 92332874
+total bases: 10185065754
+Q20 bases: 10015686080(98.337%)
+Q30 bases: 9703548547(95.2723%)
+Q40 bases: 9703548547(95.2723%)
+
+Filtering result:
+reads passed filter: 184665748
+reads failed due to low quality: 1730600
+reads failed due to too many N: 40258
+reads failed due to too short: 85560
+reads failed due to adapter dimer: 20034
+reads with adapter trimmed: 15361577
+bases trimmed due to adapters: 124752544
+
+Duplication rate: 6.77576%
+
+Insert size peak (evaluated by paired-end reads): 187
+
+JSON report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/109M/109M.fastp.json
+HTML report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/109M/109M.fastp.html
+
+/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/fastp --in1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/109M_1.fastq.gz --in2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/109M_2.fastq.gz --out1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/109M/109M_R1.fastp-trim.fq.gz --out2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/109M/109M_R2.fastp-trim.fq.gz --detect_adapter_for_pe --trim_front1 20 --trim_front2 20 --trim_tail1 20 --trim_tail2 20 --thread 4 --json /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/109M/109M.fastp.json --html /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/109M/109M.fastp.html 
+fastp v1.4.0, time used: 920 seconds
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 108112211
+total bases: 16324943861
+Q20 bases: 15992519062(97.9637%)
+Q30 bases: 15409212899(94.3906%)
+Q40 bases: 15409212899(94.3906%)
+
+Read2 before filtering:
+total reads: 108112211
+total bases: 16324943861
+Q20 bases: 15968049015(97.8138%)
+Q30 bases: 15414643502(94.4239%)
+Q40 bases: 15414643502(94.4239%)
+
+Read1 after filtering:
+total reads: 107002180
+total bases: 11768308211
+Q20 bases: 11569144617(98.3076%)
+Q30 bases: 11205686082(95.2192%)
+Q40 bases: 11205686082(95.2192%)
+
+Read2 after filtering:
+total reads: 107002180
+total bases: 11768593387
+Q20 bases: 11589244409(98.476%)
+Q30 bases: 11257842173(95.66%)
+Q40 bases: 11257842173(95.66%)
+
+Filtering result:
+reads passed filter: 214004360
+reads failed due to low quality: 2010686
+reads failed due to too many N: 47616
+reads failed due to too short: 130718
+reads failed due to adapter dimer: 31042
+reads with adapter trimmed: 26602817
+bases trimmed due to adapters: 215960159
+
+Duplication rate: 6.62322%
+
+Insert size peak (evaluated by paired-end reads): 179
+
+JSON report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/239M/239M.fastp.json
+HTML report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/239M/239M.fastp.html
+
+/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/fastp --in1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/239M_1.fastq.gz --in2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/239M_2.fastq.gz --out1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/239M/239M_R1.fastp-trim.fq.gz --out2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/239M/239M_R2.fastp-trim.fq.gz --detect_adapter_for_pe --trim_front1 20 --trim_front2 20 --trim_tail1 20 --trim_tail2 20 --thread 4 --json /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/239M/239M.fastp.json --html /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/239M/239M.fastp.html 
+fastp v1.4.0, time used: 1015 seconds
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 88519096
+total bases: 13366383496
+Q20 bases: 13095619683(97.9743%)
+Q30 bases: 12624534079(94.4499%)
+Q40 bases: 12624534079(94.4499%)
+
+Read2 before filtering:
+total reads: 88519096
+total bases: 13366383496
+Q20 bases: 13066766072(97.7584%)
+Q30 bases: 12602849410(94.2877%)
+Q40 bases: 12602849410(94.2877%)
+
+Read1 after filtering:
+total reads: 87596519
+total bases: 9648436405
+Q20 bases: 9487098083(98.3278%)
+Q30 bases: 9193808238(95.2881%)
+Q40 bases: 9193808238(95.2881%)
+
+Read2 after filtering:
+total reads: 87596519
+total bases: 9647668383
+Q20 bases: 9493610687(98.4032%)
+Q30 bases: 9211679571(95.4809%)
+Q40 bases: 9211679571(95.4809%)
+
+Filtering result:
+reads passed filter: 175193038
+reads failed due to low quality: 1712576
+reads failed due to too many N: 39634
+reads failed due to too short: 77138
+reads failed due to adapter dimer: 15806
+reads with adapter trimmed: 20453572
+bases trimmed due to adapters: 148291987
+
+Duplication rate: 5.3394%
+
+Insert size peak (evaluated by paired-end reads): 180
+
+JSON report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/240M/240M.fastp.json
+HTML report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/240M/240M.fastp.html
+
+/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/fastp --in1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/240M_1.fastq.gz --in2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/240M_2.fastq.gz --out1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/240M/240M_R1.fastp-trim.fq.gz --out2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/240M/240M_R2.fastp-trim.fq.gz --detect_adapter_for_pe --trim_front1 20 --trim_front2 20 --trim_tail1 20 --trim_tail2 20 --thread 4 --json /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/240M/240M.fastp.json --html /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/240M/240M.fastp.html 
+fastp v1.4.0, time used: 966 seconds
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 87063380
+total bases: 13146570380
+Q20 bases: 12885318541(98.0128%)
+Q30 bases: 12423030271(94.4964%)
+Q40 bases: 12423030271(94.4964%)
+
+Read2 before filtering:
+total reads: 87063380
+total bases: 13146570380
+Q20 bases: 12869362708(97.8914%)
+Q30 bases: 12426463213(94.5225%)
+Q40 bases: 12426463213(94.5225%)
+
+Read1 after filtering:
+total reads: 86236174
+total bases: 9505768729
+Q20 bases: 9347702156(98.3372%)
+Q30 bases: 9056467355(95.2734%)
+Q40 bases: 9056467355(95.2734%)
+
+Read2 after filtering:
+total reads: 86236174
+total bases: 9505475938
+Q20 bases: 9360285522(98.4726%)
+Q30 bases: 9090448547(95.6338%)
+Q40 bases: 9090448547(95.6338%)
+
+Filtering result:
+reads passed filter: 172472348
+reads failed due to low quality: 1527394
+reads failed due to too many N: 38988
+reads failed due to too short: 73086
+reads failed due to adapter dimer: 14944
+reads with adapter trimmed: 18427347
+bases trimmed due to adapters: 131200294
+
+Duplication rate: 5.22629%
+
+Insert size peak (evaluated by paired-end reads): 185
+
+JSON report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/241M/241M.fastp.json
+HTML report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/241M/241M.fastp.html
+
+/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/fastp --in1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/241M_1.fastq.gz --in2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/241M_2.fastq.gz --out1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/241M/241M_R1.fastp-trim.fq.gz --out2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/241M/241M_R2.fastp-trim.fq.gz --detect_adapter_for_pe --trim_front1 20 --trim_front2 20 --trim_tail1 20 --trim_tail2 20 --thread 4 --json /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/241M/241M.fastp.json --html /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/241M/241M.fastp.html 
+fastp v1.4.0, time used: 662 seconds
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 86793768
+total bases: 13105858968
+Q20 bases: 12849507751(98.044%)
+Q30 bases: 12406397188(94.663%)
+Q40 bases: 12406397188(94.663%)
+
+Read2 before filtering:
+total reads: 86793768
+total bases: 13105858968
+Q20 bases: 12837094923(97.9493%)
+Q30 bases: 12424825118(94.8036%)
+Q40 bases: 12424825118(94.8036%)
+
+Read1 after filtering:
+total reads: 85929143
+total bases: 9461168909
+Q20 bases: 9308716622(98.3887%)
+Q30 bases: 9032428127(95.4684%)
+Q40 bases: 9032428127(95.4684%)
+
+Read2 after filtering:
+total reads: 85929143
+total bases: 9460277829
+Q20 bases: 9326598315(98.5869%)
+Q30 bases: 9079375015(95.9737%)
+Q40 bases: 9079375015(95.9737%)
+
+Filtering result:
+reads passed filter: 171858286
+reads failed due to low quality: 1613298
+reads failed due to too many N: 40256
+reads failed due to too short: 63992
+reads failed due to adapter dimer: 11704
+reads with adapter trimmed: 26059803
+bases trimmed due to adapters: 153739443
+
+Duplication rate: 4.31072%
+
+Insert size peak (evaluated by paired-end reads): 170
+
+JSON report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/242M/242M.fastp.json
+HTML report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/242M/242M.fastp.html
+
+/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/fastp --in1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/242M_1.fastq.gz --in2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/242M_2.fastq.gz --out1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/242M/242M_R1.fastp-trim.fq.gz --out2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/242M/242M_R2.fastp-trim.fq.gz --detect_adapter_for_pe --trim_front1 20 --trim_front2 20 --trim_tail1 20 --trim_tail2 20 --thread 4 --json /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/242M/242M.fastp.json --html /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/242M/242M.fastp.html 
+fastp v1.4.0, time used: 633 seconds
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 97006834
+total bases: 14648031934
+Q20 bases: 14350135333(97.9663%)
+Q30 bases: 13824470100(94.3777%)
+Q40 bases: 13824470100(94.3777%)
+
+Read2 before filtering:
+total reads: 97006834
+total bases: 14648031934
+Q20 bases: 14339851118(97.8961%)
+Q30 bases: 13856677869(94.5975%)
+Q40 bases: 13856677869(94.5975%)
+
+Read1 after filtering:
+total reads: 96022305
+total bases: 10574511356
+Q20 bases: 10395611938(98.3082%)
+Q30 bases: 10064570054(95.1776%)
+Q40 bases: 10064570054(95.1776%)
+
+Read2 after filtering:
+total reads: 96022305
+total bases: 10574250138
+Q20 bases: 10419196817(98.5337%)
+Q30 bases: 10131226331(95.8104%)
+Q40 bases: 10131226331(95.8104%)
+
+Filtering result:
+reads passed filter: 192044610
+reads failed due to low quality: 1798164
+reads failed due to too many N: 40840
+reads failed due to too short: 105358
+reads failed due to adapter dimer: 24696
+reads with adapter trimmed: 21355670
+bases trimmed due to adapters: 167818926
+
+Duplication rate: 5.61092%
+
+Insert size peak (evaluated by paired-end reads): 181
+
+JSON report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/269M/269M.fastp.json
+HTML report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/269M/269M.fastp.html
+
+/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/fastp --in1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/269M_1.fastq.gz --in2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/269M_2.fastq.gz --out1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/269M/269M_R1.fastp-trim.fq.gz --out2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/269M/269M_R2.fastp-trim.fq.gz --detect_adapter_for_pe --trim_front1 20 --trim_front2 20 --trim_tail1 20 --trim_tail2 20 --thread 4 --json /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/269M/269M.fastp.json --html /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/269M/269M.fastp.html 
+fastp v1.4.0, time used: 749 seconds
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 100010641
+total bases: 15101606791
+Q20 bases: 14799560524(97.9999%)
+Q30 bases: 14273365377(94.5155%)
+Q40 bases: 14273365377(94.5155%)
+
+Read2 before filtering:
+total reads: 100010641
+total bases: 15101606791
+Q20 bases: 14780827020(97.8759%)
+Q30 bases: 14284150597(94.587%)
+Q40 bases: 14284150597(94.587%)
+
+Read1 after filtering:
+total reads: 98969356
+total bases: 10890874989
+Q20 bases: 10712458452(98.3618%)
+Q30 bases: 10385118296(95.3561%)
+Q40 bases: 10385118296(95.3561%)
+
+Read2 after filtering:
+total reads: 98969356
+total bases: 10890792367
+Q20 bases: 10730863910(98.5315%)
+Q30 bases: 10436316559(95.827%)
+Q40 bases: 10436316559(95.827%)
+
+Filtering result:
+reads passed filter: 197938712
+reads failed due to low quality: 1894894
+reads failed due to too many N: 40844
+reads failed due to too short: 119026
+reads failed due to adapter dimer: 27806
+reads with adapter trimmed: 23377102
+bases trimmed due to adapters: 188622195
+
+Duplication rate: 6.07215%
+
+Insert size peak (evaluated by paired-end reads): 179
+
+JSON report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/270M/270M.fastp.json
+HTML report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/270M/270M.fastp.html
+
+/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/fastp --in1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/270M_1.fastq.gz --in2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/270M_2.fastq.gz --out1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/270M/270M_R1.fastp-trim.fq.gz --out2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/270M/270M_R2.fastp-trim.fq.gz --detect_adapter_for_pe --trim_front1 20 --trim_front2 20 --trim_tail1 20 --trim_tail2 20 --thread 4 --json /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/270M/270M.fastp.json --html /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/270M/270M.fastp.html 
+fastp v1.4.0, time used: 769 seconds
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 91576586
+total bases: 13828064486
+Q20 bases: 13540317436(97.9191%)
+Q30 bases: 13039859074(94.3%)
+Q40 bases: 13039859074(94.3%)
+
+Read2 before filtering:
+total reads: 91576586
+total bases: 13828064486
+Q20 bases: 13503303421(97.6514%)
+Q30 bases: 12995571908(93.9797%)
+Q40 bases: 12995571908(93.9797%)
+
+Read1 after filtering:
+total reads: 90550934
+total bases: 9969502929
+Q20 bases: 9799653032(98.2963%)
+Q30 bases: 9490343968(95.1938%)
+Q40 bases: 9490343968(95.1938%)
+
+Read2 after filtering:
+total reads: 90550934
+total bases: 9970239175
+Q20 bases: 9800613085(98.2987%)
+Q30 bases: 9490322712(95.1865%)
+Q40 bases: 9490322712(95.1865%)
+
+Filtering result:
+reads passed filter: 181101868
+reads failed due to low quality: 1885066
+reads failed due to too many N: 39502
+reads failed due to too short: 100360
+reads failed due to adapter dimer: 26376
+reads with adapter trimmed: 19645472
+bases trimmed due to adapters: 157626934
+
+Duplication rate: 6.41735%
+
+Insert size peak (evaluated by paired-end reads): 182
+
+JSON report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/271M/271M.fastp.json
+HTML report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/271M/271M.fastp.html
+
+/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/fastp --in1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/271M_1.fastq.gz --in2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/271M_2.fastq.gz --out1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/271M/271M_R1.fastp-trim.fq.gz --out2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/271M/271M_R2.fastp-trim.fq.gz --detect_adapter_for_pe --trim_front1 20 --trim_front2 20 --trim_tail1 20 --trim_tail2 20 --thread 4 --json /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/271M/271M.fastp.json --html /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/271M/271M.fastp.html 
+fastp v1.4.0, time used: 719 seconds
+Detecting adapter sequence for read1...
+>Illumina TruSeq Adapter Read 1
+AGATCGGAAGAGCACACGTCTGAACTCCAGTCA
+
+Detecting adapter sequence for read2...
+>Illumina TruSeq Adapter Read 2
+AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT
+
+Read1 before filtering:
+total reads: 90421884
+total bases: 13653704484
+Q20 bases: 13366736310(97.8982%)
+Q30 bases: 12854514586(94.1467%)
+Q40 bases: 12854514586(94.1467%)
+
+Read2 before filtering:
+total reads: 90421884
+total bases: 13653704484
+Q20 bases: 13344441984(97.735%)
+Q30 bases: 12849027242(94.1065%)
+Q40 bases: 12849027242(94.1065%)
+
+Read1 after filtering:
+total reads: 89524068
+total bases: 9862220010
+Q20 bases: 9687183367(98.2252%)
+Q30 bases: 9364030344(94.9485%)
+Q40 bases: 9364030344(94.9485%)
+
+Read2 after filtering:
+total reads: 89524068
+total bases: 9862755460
+Q20 bases: 9697616079(98.3256%)
+Q30 bases: 9392478645(95.2318%)
+Q40 bases: 9392478645(95.2318%)
+
+Filtering result:
+reads passed filter: 179048136
+reads failed due to low quality: 1639264
+reads failed due to too many N: 39104
+reads failed due to too short: 94242
+reads failed due to adapter dimer: 23022
+reads with adapter trimmed: 18639344
+bases trimmed due to adapters: 144337402
+
+Duplication rate: 5.97335%
+
+Insert size peak (evaluated by paired-end reads): 182
+
+JSON report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/272M/272M.fastp.json
+HTML report: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/272M/272M.fastp.html
+
+/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/fastp --in1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/272M_1.fastq.gz --in2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/raw/272M_2.fastq.gz --out1 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/272M/272M_R1.fastp-trim.fq.gz --out2 /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/272M/272M_R2.fastp-trim.fq.gz --detect_adapter_for_pe --trim_front1 20 --trim_front2 20 --trim_tail1 20 --trim_tail2 20 --thread 4 --json /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/272M/272M.fastp.json --html /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/272M/272M.fastp.html 
+fastp v1.4.0, time used: 715 seconds

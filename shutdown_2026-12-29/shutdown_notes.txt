@@ -1,0 +1,8 @@
+Tue Dec 29 06:17:46 AM PST 2026
+raven
+/home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2
+Intentional interruption of Bismark alignment.
+Script: code/03.2-my_env_bismark_only.sh
+Process group: 4025075
+Reason: Project backup and relocation.
+Interrupted alignment requires restart and validation.

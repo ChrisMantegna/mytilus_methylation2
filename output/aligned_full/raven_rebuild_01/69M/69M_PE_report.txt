@@ -1,0 +1,40 @@
+Bismark report for: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/69M/69M_R1.fastp-trim.fq.gz and /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/69M/69M_R2.fastp-trim.fq.gz (version: v0.25.1)
+Bismark was run with Bowtie 2 against the bisulfite genome of /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/ref/GCF_036588685.1/genome/ with the specified options: -q --score-min L,0,-0.6 --ignore-quals --no-mixed --no-discordant --dovetail --maxins 500
+Option '--non_directional' specified: alignments to all strands were being performed (OT, OB, CTOT, CTOB)
+
+Final Alignment report
+======================
+Sequence pairs analysed in total:	93337782
+Number of paired-end alignments with a unique best hit:	45997351
+Mapping efficiency:	49.3% 
+Sequence pairs with no alignments under any condition:	27996937
+Sequence pairs did not map uniquely:	19343494
+Sequence pairs which were discarded because genomic sequence could not be extracted:	39
+
+Number of sequence pairs with unique best (first) alignment came from the bowtie output:
+CT/GA/CT:	22995843	((converted) top strand)
+GA/CT/CT:	15396	(complementary to (converted) top strand)
+GA/CT/GA:	13151	(complementary to (converted) bottom strand)
+CT/GA/GA:	22972922	((converted) bottom strand)
+
+Final Cytosine Methylation Report
+=================================
+Total number of C's analysed:	1648343286
+
+Total methylated C's in CpG context:	24775229
+Total methylated C's in CHG context:	2024093
+Total methylated C's in CHH context:	10652309
+Total methylated C's in Unknown context:	150171
+
+Total unmethylated C's in CpG context:	179461017
+Total unmethylated C's in CHG context:	267817587
+Total unmethylated C's in CHH context:	1163613051
+Total unmethylated C's in Unknown context:	4506680
+
+C methylated in CpG context:	12.1%
+C methylated in CHG context:	0.8%
+C methylated in CHH context:	0.9%
+C methylated in Unknown context (CN or CHN):	3.2%
+
+
+Bismark completed in 0d 17h 49m 50s

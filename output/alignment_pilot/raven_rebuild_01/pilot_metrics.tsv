@@ -1,0 +1,37 @@
+sample_id	score_min	metric	value
+69M	L,0,-0.6	Sequence pairs analysed in total	1000000
+69M	L,0,-0.6	Number of paired-end alignments with a unique best hit	494781
+69M	L,0,-0.6	Mapping efficiency	49.5% 
+69M	L,0,-0.6	C methylated in CpG context	12.0%
+69M	L,0,-0.6	C methylated in CHG context	0.7%
+69M	L,0,-0.6	C methylated in CHH context	0.9%
+69M	L,0,-0.8	Sequence pairs analysed in total	1000000
+69M	L,0,-0.8	Number of paired-end alignments with a unique best hit	544154
+69M	L,0,-0.8	Mapping efficiency	54.4% 
+69M	L,0,-0.8	C methylated in CpG context	11.9%
+69M	L,0,-0.8	C methylated in CHG context	0.8%
+69M	L,0,-0.8	C methylated in CHH context	0.9%
+69M	L,0,-1.0	Sequence pairs analysed in total	1000000
+69M	L,0,-1.0	Number of paired-end alignments with a unique best hit	580496
+69M	L,0,-1.0	Mapping efficiency	58.0% 
+69M	L,0,-1.0	C methylated in CpG context	11.8%
+69M	L,0,-1.0	C methylated in CHG context	0.8%
+69M	L,0,-1.0	C methylated in CHH context	1.0%
+272M	L,0,-0.6	Sequence pairs analysed in total	1000000
+272M	L,0,-0.6	Number of paired-end alignments with a unique best hit	504139
+272M	L,0,-0.6	Mapping efficiency	50.4% 
+272M	L,0,-0.6	C methylated in CpG context	11.6%
+272M	L,0,-0.6	C methylated in CHG context	0.7%
+272M	L,0,-0.6	C methylated in CHH context	0.9%
+272M	L,0,-0.8	Sequence pairs analysed in total	1000000
+272M	L,0,-0.8	Number of paired-end alignments with a unique best hit	555317
+272M	L,0,-0.8	Mapping efficiency	55.5% 
+272M	L,0,-0.8	C methylated in CpG context	11.4%
+272M	L,0,-0.8	C methylated in CHG context	0.8%
+272M	L,0,-0.8	C methylated in CHH context	0.9%
+272M	L,0,-1.0	Sequence pairs analysed in total	1000000
+272M	L,0,-1.0	Number of paired-end alignments with a unique best hit	593078
+272M	L,0,-1.0	Mapping efficiency	59.3% 
+272M	L,0,-1.0	C methylated in CpG context	11.3%
+272M	L,0,-1.0	C methylated in CHG context	0.8%
+272M	L,0,-1.0	C methylated in CHH context	1.0%

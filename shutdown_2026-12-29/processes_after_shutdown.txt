@@ -1,0 +1,5 @@
+    PID    PPID    PGID STAT     ELAPSED %CPU %MEM COMMAND
+3556199    3351 3556199 Sl    1-20:59:36  5.6  0.1 /usr/lib/rstudio-server/bin/rsession -u cnmntgna --session-use-secure-cookies 0 --session-root-path / --session-same-site 0 --session-use-file-storage 1 --launcher-token B87A3966
+3556347 3556199 3556347 Ss+   1-20:59:30  0.0  0.0  \_ bash -l
+ 697118 3556199  697118 Ss         10:36  0.0  0.0  \_ bash -l
+ 702883  697118  702883 R+         00:00  200  0.0      \_ ps -ww -u cnmntgna -o pid,ppid,pgid,stat,etime,%cpu,%mem,args --forest

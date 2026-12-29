@@ -1,0 +1,136 @@
+[2026-12-26 17:07:34] 00.3-project_setup | host raven | run raven_rebuild_01
+=== Raven capacity ===
+Sat Dec 26 05:07:34 PM PST 2026
+raven
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd1       7.3T  4.1T  2.9T  59% /home/shared/8TB_HDD_02
+Filesystem     Inodes IUsed IFree IUse% Mounted on
+/dev/sdd1        233M  1.8M  232M    1% /home/shared/8TB_HDD_02
+               total        used        free      shared  buff/cache   available
+Mem:           247Gi        29Gi       1.8Gi        35Mi       218Gi       218Gi
+Swap:           99Gi       4.3Gi        95Gi
+48
+ 17:07:34 up 33 days, 21:50,  5 users,  load average: 16.49, 16.94, 16.54
+=== Top current CPU users (snapshot; no processes changed) ===
+USER         PID %CPU %MEM COMMAND
+sr320    3062910  699  2.9 bwa-mem2.avx512
+sr320    3069200  697  2.9 bwa-mem2.avx512
+cnmntgna 3078617  100  0.0 gzip
+graceac9 3374793 80.8  0.1 rsession
+mdailey2 2735958 43.7  0.1 rsession
+cnmntgna 3078649  8.3  0.0 bash
+sr320    3062912  8.0  1.2 samtools
+mewing0  2835687  7.7  0.1 rsession
+sr320    2380014  7.4  0.2 java
+sr320    3069202  7.1  1.2 samtools
+root         314  6.6  0.0 kcompactd0
+cnmntgna 3021359  4.4  0.0 rsession
+patlew   4086453  4.0  0.1 rsession
+sr320    3069201  2.3  0.0 samtools
+sr320    3062911  2.2  0.0 samtools
+=== Tools on PATH ===
+git                              /usr/bin/git
+curl                             /usr/bin/curl
+fastqc                           /home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/fastqc
+multiqc                          /home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/multiqc
+fastp                            /home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/fastp
+bismark                          /home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/bismark
+bismark_genome_preparation       /home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/bismark_genome_preparation
+bowtie2                          /home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/bowtie2
+bowtie2-inspect                  /home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/bowtie2-inspect
+deduplicate_bismark              /home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/deduplicate_bismark
+bismark_methylation_extractor    /home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/bismark_methylation_extractor
+samtools                         /home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/samtools
+Rscript                          /usr/bin/Rscript
+rsync                            /usr/bin/rsync
+/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/fastqc	/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/fastqc
+FastQC v0.13.0
+/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/multiqc	/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/multiqc
+multiqc, version 1.35
+/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/fastp	/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/fastp
+fastp 1.4.0
+/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/bismark	/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/bismark
+
+
+          Bismark - Bisulfite Mapper and Methylation Caller.
+
+                       Bismark Version: v0.25.1
+        Copyright 2010-25 Felix Krueger, Altos Bioinformatics  
+                https://github.com/FelixKrueger/Bismark
+
+
+/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/bismark_genome_preparation	/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/bismark_genome_preparation
+
+          Bismark - Bisulfite Mapper and Methylation Caller.
+
+          Bismark Genome Preparation Version: v0.25.1
+        Copyright 2010-25, Felix Krueger, Altos Bioinformatics
+              
+               https://github.com/FelixKrueger/Bismark
+			  
+
+/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/bowtie2	/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/bowtie2
+/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/bowtie2-align-s-v256 version 2.5.5
+64-bit
+Built on runnervmwhx2h
+Sun Oct 25 13:37:24 UTC 2026
+Compiler: gcc version 14.4.0 (conda-forge gcc 14.4.0-7) 
+Options: -O3 -funroll-loops -g3 -fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/include -fdebug-prefix-map=/opt/conda/conda-bld/bowtie2_1792934982853/work=/usr/local/src/conda/bowtie2-2.5.5 -fdebug-prefix-map=/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs=/usr/local/src/conda-prefix -O3 -march=x86-64-v3 -mtune=znver3 -faligned-new -DSSE_AVX2 -DPOPCNT_CAPABILITY
+Sizeof {int, long, long long, void*, size_t, off_t}: {4, 8, 8, 8, 8, 8}
+/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/bowtie2-inspect	/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/bowtie2-inspect
+/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/bowtie2-inspect-s version 2.5.5
+64-bit
+Built on runnervmwhx2h
+Sun Oct 25 13:40:49 UTC 2026
+Compiler: gcc version 14.4.0 (conda-forge gcc 14.4.0-7) 
+Options: -O3 -funroll-loops -g3 -fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/include -fdebug-prefix-map=/opt/conda/conda-bld/bowtie2_1792934982853/work=/usr/local/src/conda/bowtie2-2.5.5 -fdebug-prefix-map=/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs=/usr/local/src/conda-prefix -O3
+Sizeof {int, long, long long, void*, size_t, off_t}: {4, 8, 8, 8, 8, 8}
+/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/deduplicate_bismark	/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/deduplicate_bismark
+
+                  Bismark Deduplication Module
+
+	      Deduplicator Version: v0.25.1
+      Copyright 2010-25 Felix Krueger, Altos Bioinformatics  
+           https://github.com/FelixKrueger/Bismark
+	  
+	  
+//home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/bismark_methylation_extractor	//home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/bismark_methylation_extractor
+
+
+                           Bismark Methylation Extractor
+
+                         Bismark Extractor Version: v0.25.1
+              Copyright 2010-22 Felix Krueger, Altos Bioinformatics
+                     https://github.com/FelixKrueger/Bismark
+
+
+/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/samtools	/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/samtools
+samtools 1.25
+Using htslib 1.25
+Copyright (C) 2026 Genome Research Ltd.
+
+Samtools compilation details:
+    Features:       build=configure curses=yes 
+    CC:             x86_64-conda-linux-gnu-cc -std=gnu23
+    CPPFLAGS:       -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/include
+    CFLAGS:         -Wall -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/include -fdebug-prefix-map=/opt/conda/conda-bld/samtools_1793107535567/work=/usr/local/src/conda/samtools-1.25 -fdebug-prefix-map=/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs=/usr/local/src/conda-prefix
+    LDFLAGS:        -Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,--allow-shlib-undefined -Wl,-rpath,/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/lib -Wl,-rpath-link,/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/lib -L/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/lib
+    HTSDIR:         
+    LIBS:           
+    CURSES_LIB:     -ltinfow -lncursesw
+
+HTSlib compilation details:
+    Features:       build=configure libcurl=yes S3=yes GCS=yes libdeflate=yes lzma=yes bzip2=yes plugins=yes plugin-path=/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/libexec/htslib htscodecs=1.6.7
+    CC:             x86_64-conda-linux-gnu-cc -std=gnu23
+    CPPFLAGS:       -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/include
+    CFLAGS:         -Wall -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/include -fdebug-prefix-map=/opt/conda/conda-bld/htslib_1793104724132/work=/usr/local/src/conda/htslib-1.25 -fdebug-prefix-map=/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs=/usr/local/src/conda-prefix -fvisibility=hidden
+    LDFLAGS:        -Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,--allow-shlib-undefined -Wl,-rpath,/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/lib -Wl,-rpath-link,/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/lib -L/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/lib -fvisibility=hidden -rdynamic
+
+HTSlib URL scheme handlers present:
+    built-in:	 file, preload, data
+    Google Cloud Storage:	 gs+http, gs+https, gs
+    libcurl:	 gophers, smtp, wss, rtsp, tftp, mqtts, pop3, imaps, pop3s, ws, ftps, ftp, gopher, imap, http, https, sftp, smtps, scp, dict, mqtt, telnet
+    Amazon S3:	 s3+https, s3, s3+http
+    crypt4gh-needed:	 crypt4gh
+    mem:	 mem
+[2026-12-26 17:07:43] Directories ready. Complete and verify metadata/sample_manifest.tsv before downloading.

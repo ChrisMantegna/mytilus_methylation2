@@ -1,0 +1,40 @@
+Bismark report for: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/272M/272M_R1.fastp-trim.fq.gz and /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/272M/272M_R2.fastp-trim.fq.gz (version: v0.25.1)
+Bismark was run with Bowtie 2 against the bisulfite genome of /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/ref/GCF_036588685.1/genome/ with the specified options: -q --score-min L,0,-0.8 --ignore-quals --no-mixed --no-discordant --dovetail --maxins 500
+Option '--non_directional' specified: alignments to all strands were being performed (OT, OB, CTOT, CTOB)
+
+Final Alignment report
+======================
+Sequence pairs analysed in total:	1000000
+Number of paired-end alignments with a unique best hit:	555317
+Mapping efficiency:	55.5% 
+Sequence pairs with no alignments under any condition:	272679
+Sequence pairs did not map uniquely:	172004
+Sequence pairs which were discarded because genomic sequence could not be extracted:	0
+
+Number of sequence pairs with unique best (first) alignment came from the bowtie output:
+CT/GA/CT:	277816	((converted) top strand)
+GA/CT/CT:	194	(complementary to (converted) top strand)
+GA/CT/GA:	170	(complementary to (converted) bottom strand)
+CT/GA/GA:	277137	((converted) bottom strand)
+
+Final Cytosine Methylation Report
+=================================
+Total number of C's analysed:	18938567
+
+Total methylated C's in CpG context:	249194
+Total methylated C's in CHG context:	22872
+Total methylated C's in CHH context:	126271
+Total methylated C's in Unknown context:	2128
+
+Total unmethylated C's in CpG context:	1932439
+Total unmethylated C's in CHG context:	3011421
+Total unmethylated C's in CHH context:	13596370
+Total unmethylated C's in Unknown context:	75188
+
+C methylated in CpG context:	11.4%
+C methylated in CHG context:	0.8%
+C methylated in CHH context:	0.9%
+C methylated in Unknown context (CN or CHN):	2.8%
+
+
+Bismark completed in 0d 0h 10m 54s

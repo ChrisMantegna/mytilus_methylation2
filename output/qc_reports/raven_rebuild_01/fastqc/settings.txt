@@ -1,0 +1,2 @@
+fastqc=FastQC v0.13.0
+raw_manifest=9fc4993e0f01f2f15c3a49a23e9f172d3dffba83bb0dd56b1e98fed04ba3d4bd

@@ -1,0 +1,9 @@
+reference_sha=3f59882f0c4768619d78eed08f1b1f4cf77b9ffba3e7dae31e275802481eb8d6
+bowtie2=/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/bowtie2-align-s-v256 version 2.5.5
+64-bit
+Built on runnervmwhx2h
+Sun Oct 25 13:37:24 UTC 2026
+Compiler: gcc version 14.4.0 (conda-forge gcc 14.4.0-7) 
+Options: -O3 -funroll-loops -g3 -fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/include -fdebug-prefix-map=/opt/conda/conda-bld/bowtie2_1792934982853/work=/usr/local/src/conda/bowtie2-2.5.5 -fdebug-prefix-map=/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs=/usr/local/src/conda-prefix -O3 -march=x86-64-v3 -mtune=znver3 -faligned-new -DSSE_AVX2 -DPOPCNT_CAPABILITY
+Sizeof {int, long, long long, void*, size_t, off_t}: {4, 8, 8, 8, 8, 8}
+bismark_prep=/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/bismark_genome_preparation

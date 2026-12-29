@@ -1,0 +1,4 @@
+654c43df2da4cf51b9010f9bd954e2935864b5b7929daeeac8be22669362aa4f  /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/ref/GCF_036588685.1/ref.zip
+3f59882f0c4768619d78eed08f1b1f4cf77b9ffba3e7dae31e275802481eb8d6  /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/ref/GCF_036588685.1/genome/genome.fa
+bfe92e090924503514e41d8b04004caf6bdd3ddff93b379f118439d5d2d6ee6e  /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/ref/GCF_036588685.1/unpacked/ncbi_dataset/data/GCF_036588685.1/sequence_report.jsonl
+38ebc146436b48c5129f6880352079617a5f98dbe285272b79299a749240873d  /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/ref/GCF_036588685.1/unpacked/ncbi_dataset/data/GCF_036588685.1/genomic.gff

@@ -1,0 +1,12 @@
+direction=non_directional
+pairs=1000000
+max_insert=500
+trim=cd43ec2451f61ee719615ea06c9608c30f5bbae6790447d5730304547a4760aa
+reference=3f59882f0c4768619d78eed08f1b1f4cf77b9ffba3e7dae31e275802481eb8d6
+bismark=
+
+          Bismark - Bisulfite Mapper and Methylation Caller.
+
+                       Bismark Version: v0.25.1
+        Copyright 2010-25 Felix Krueger, Altos Bioinformatics  
+                https://github.com/FelixKrueger/Bismark

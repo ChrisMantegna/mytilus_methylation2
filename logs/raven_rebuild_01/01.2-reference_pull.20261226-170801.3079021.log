@@ -1,0 +1,3 @@
+[2026-12-26 17:08:01] 01.2-reference_pull | host raven | run raven_rebuild_01
+No errors detected in compressed data of /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/ref/GCF_036588685.1/ref.zip.
+[2026-12-26 17:08:40] Reference archive downloaded; run verification next.

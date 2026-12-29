@@ -1,0 +1,4 @@
+Bismark report for: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/70M/70M_R1.fastp-trim.fq.gz and /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/70M/70M_R2.fastp-trim.fq.gz (version: v0.25.1)
+Bismark was run with Bowtie 2 against the bisulfite genome of /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/ref/GCF_036588685.1/genome/ with the specified options: -q --score-min L,0,-0.6 --ignore-quals --no-mixed --no-discordant --dovetail --maxins 500
+Option '--non_directional' specified: alignments to all strands were being performed (OT, OB, CTOT, CTOB)
+

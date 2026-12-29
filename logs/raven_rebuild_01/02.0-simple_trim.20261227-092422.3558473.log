@@ -1,0 +1,2 @@
+[2026-12-27 09:24:22] 02.0-simple_trim | host raven | run raven_rebuild_01
+ERROR: Review raw QC, document trim choices and set TRIM_APPROVED=YES

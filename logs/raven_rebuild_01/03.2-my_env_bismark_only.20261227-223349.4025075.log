@@ -1,0 +1,1507 @@
+[2026-12-27 22:33:49] 03.2-my_env_bismark_only | host raven | run raven_rebuild_01
+Bowtie 2 seems to be working fine (tested command '/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/bowtie2 --version' [2.5.5])
+Output format is BAM (default)
+Alignments will be written out in BAM format. Samtools path provided as: '/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/samtools'
+Reference genome folder provided is /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/ref/GCF_036588685.1/genome/	(absolute path is '/home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/ref/GCF_036588685.1/genome/)'
+FastQ format assumed (by default)
+
+Input files to be analysed (in current folder '/home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2'):
+/home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/69M/69M_R1.fastp-trim.fq.gz
+/home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/69M/69M_R2.fastp-trim.fq.gz
+Library was specified to be not strand-specific (non-directional), therefore alignments to all four possible bisulfite strands (OT, CTOT, OB and CTOB) will be reported
+Output will be written into the directory: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/output/aligned_full/raven_rebuild_01/69M/
+Summary of all aligner options:	-q --score-min L,0,-0.6 --ignore-quals --no-mixed --no-discordant --dovetail --maxins 500
+Current working directory is: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2
+
+Now reading in and storing sequence information of the genome specified in: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/ref/GCF_036588685.1/genome/
+
+chr NC_086373.1 (113486924 bp)
+chr NC_086374.1 (103707636 bp)
+chr NC_086375.1 (94312406 bp)
+chr NC_086376.1 (96324366 bp)
+chr NC_086377.1 (88129055 bp)
+chr NC_086378.1 (91445414 bp)
+chr NC_086379.1 (85406108 bp)
+chr NC_086380.1 (80675551 bp)
+chr NC_086381.1 (82295107 bp)
+chr NC_086382.1 (78455819 bp)
+chr NC_086383.1 (71253669 bp)
+chr NC_086384.1 (60198110 bp)
+chr NC_086385.1 (63222996 bp)
+chr NC_086386.1 (81773519 bp)
+chr NW_026963290.1 (8139973 bp)
+chr NW_026963291.1 (22515 bp)
+chr NW_026963292.1 (5553665 bp)
+chr NW_026963293.1 (500000 bp)
+chr NW_026963294.1 (5965364 bp)
+chr NW_026963295.1 (6074899 bp)
+chr NW_026963296.1 (3628579 bp)
+chr NW_026963297.1 (3444836 bp)
+chr NW_026963298.1 (2989614 bp)
+chr NW_026963299.1 (250000 bp)
+chr NW_026963300.1 (356632 bp)
+chr NW_026963301.1 (4334515 bp)
+chr NW_026963302.1 (4076163 bp)
+chr NW_026963303.1 (250000 bp)
+chr NW_026963304.1 (4603332 bp)
+chr NW_026963305.1 (1250000 bp)
+chr NW_026963306.1 (121029 bp)
+chr NW_026963307.1 (125000 bp)
+chr NW_026963308.1 (418548 bp)
+chr NW_026963309.1 (710015 bp)
+chr NW_026963310.1 (3670610 bp)
+chr NW_026963311.1 (1420456 bp)
+chr NW_026963312.1 (1013396 bp)
+chr NW_026963313.1 (825963 bp)
+chr NW_026963314.1 (2737876 bp)
+chr NW_026963315.1 (4066460 bp)
+chr NW_026963316.1 (450949 bp)
+chr NW_026963317.1 (4467411 bp)
+chr NW_026963318.1 (3454087 bp)
+chr NW_026963319.1 (250000 bp)
+chr NW_026963320.1 (175774 bp)
+chr NW_026963321.1 (741490 bp)
+chr NW_026963322.1 (899002 bp)
+chr NW_026963323.1 (961498 bp)
+chr NW_026963324.1 (293216 bp)
+chr NW_026963325.1 (26743 bp)
+chr NW_026963326.1 (30845 bp)
+chr NW_026963327.1 (35643 bp)
+chr NW_026963328.1 (31473 bp)
+chr NW_026963329.1 (267817 bp)
+chr NW_026963330.1 (38397 bp)
+chr NW_026963331.1 (73781 bp)
+chr NW_026963332.1 (1260917 bp)
+chr NW_026963333.1 (250000 bp)
+chr NW_026963334.1 (25388 bp)
+chr NW_026963335.1 (565390 bp)
+chr NW_026963336.1 (26109 bp)
+chr NW_026963337.1 (659095 bp)
+chr NW_026963338.1 (357655 bp)
+chr NW_026963339.1 (277346 bp)
+chr NW_026963340.1 (4220937 bp)
+chr NW_026963341.1 (122847 bp)
+chr NW_026963342.1 (58283 bp)
+chr NW_026963343.1 (556242 bp)
+chr NW_026963344.1 (203489 bp)
+chr NW_026963345.1 (224476 bp)
+chr NW_026963346.1 (651063 bp)
+chr NW_026963347.1 (1227606 bp)
+chr NW_026963348.1 (21803 bp)
+chr NW_026963349.1 (40271 bp)
+chr NW_026963350.1 (1415666 bp)
+chr NW_026963351.1 (17622 bp)
+chr NW_026963352.1 (337009 bp)
+chr NW_026963353.1 (20381 bp)
+chr NW_026963354.1 (394918 bp)
+chr NW_026963355.1 (24539 bp)
+chr NW_026963356.1 (34117 bp)
+chr NW_026963357.1 (666514 bp)
+chr NW_026963358.1 (27938 bp)
+chr NW_026963359.1 (23142 bp)
+chr NW_026963360.1 (21876 bp)
+chr NW_026963361.1 (21893 bp)
+chr NW_026963362.1 (29136 bp)
+chr NW_026963363.1 (419011 bp)
+chr NW_026963364.1 (60149 bp)
+chr NW_026963365.1 (61440 bp)
+chr NW_026963366.1 (26902 bp)
+chr NW_026963367.1 (51097 bp)
+chr NW_026963368.1 (77113 bp)
+chr NW_026963369.1 (121069 bp)
+chr NW_026963370.1 (866335 bp)
+chr NW_026963371.1 (332943 bp)
+chr NW_026963372.1 (501245 bp)
+chr NW_026963373.1 (41944 bp)
+chr NW_026963374.1 (73985 bp)
+chr NW_026963375.1 (53741 bp)
+chr NW_026963376.1 (53927 bp)
+chr NW_026963377.1 (15328 bp)
+chr NW_026963378.1 (612846 bp)
+chr NW_026963379.1 (30276 bp)
+chr NW_026963380.1 (20427 bp)
+chr NW_026963381.1 (25540 bp)
+chr NW_026963382.1 (58265 bp)
+chr NW_026963383.1 (25711 bp)
+chr NW_026963384.1 (18896 bp)
+chr NW_026963385.1 (34901 bp)
+chr NW_026963386.1 (25234 bp)
+chr NW_026963387.1 (66105 bp)
+chr NW_026963388.1 (30312 bp)
+chr NW_026963389.1 (32428 bp)
+chr NW_026963390.1 (25381 bp)
+chr NW_026963391.1 (26017 bp)
+chr NW_026963392.1 (25685 bp)
+chr NW_026963393.1 (19274 bp)
+chr NW_026963394.1 (27950 bp)
+chr NW_026963395.1 (45255 bp)
+chr NW_026963396.1 (63704 bp)
+chr NW_026963397.1 (22806 bp)
+chr NW_026963398.1 (24645 bp)
+chr NW_026963399.1 (50812 bp)
+chr NW_026963400.1 (70378 bp)
+chr NW_026963401.1 (21165 bp)
+chr NW_026963402.1 (95337 bp)
+chr NW_026963403.1 (32744 bp)
+chr NW_026963404.1 (32390 bp)
+chr NW_026963405.1 (20760 bp)
+chr NW_026963406.1 (17091 bp)
+chr NW_026963407.1 (25441 bp)
+chr NW_026963408.1 (32110 bp)
+chr NW_026963409.1 (25245 bp)
+chr NW_026963410.1 (26685 bp)
+chr NW_026963411.1 (26243 bp)
+chr NW_026963412.1 (23891 bp)
+chr NW_026963413.1 (32257 bp)
+chr NW_026963414.1 (35770 bp)
+chr NW_026963415.1 (28815 bp)
+chr NW_026963416.1 (33904 bp)
+chr NW_026963417.1 (59749 bp)
+chr NW_026963418.1 (81418 bp)
+chr NW_026963419.1 (107657 bp)
+chr NW_026963420.1 (30761 bp)
+chr NW_026963421.1 (23947 bp)
+chr NW_026963422.1 (18164 bp)
+chr NW_026963423.1 (25693 bp)
+chr NW_026963424.1 (91214 bp)
+chr NW_026963425.1 (28588 bp)
+chr NW_026963426.1 (22706 bp)
+chr NW_026963427.1 (31282 bp)
+chr NW_026963428.1 (29918 bp)
+chr NW_026963429.1 (18537 bp)
+chr NW_026963430.1 (19656 bp)
+chr NW_026963431.1 (24459 bp)
+chr NW_026963432.1 (22327 bp)
+chr NW_026963433.1 (105369 bp)
+chr NW_026963434.1 (26908 bp)
+chr NW_026963435.1 (28497 bp)
+chr NW_026963436.1 (36282 bp)
+chr NW_026963437.1 (23739 bp)
+chr NW_026963438.1 (24630 bp)
+chr NW_026963439.1 (34452 bp)
+chr NW_026963440.1 (33196 bp)
+chr NW_026963441.1 (21370 bp)
+chr NW_026963442.1 (20837 bp)
+chr NW_026963443.1 (56464 bp)
+chr NW_026963444.1 (22596 bp)
+chr NW_026963445.1 (89992 bp)
+chr NW_026963446.1 (20471 bp)
+chr NW_026963447.1 (25005 bp)
+chr NW_026963448.1 (22800 bp)
+chr NW_026963449.1 (48946 bp)
+chr NW_026963450.1 (23621 bp)
+chr NW_026963451.1 (69983 bp)
+chr NW_026963452.1 (26246 bp)
+chr NW_026963453.1 (73232 bp)
+chr NW_026963454.1 (23625 bp)
+chr NW_026963455.1 (21431 bp)
+chr NW_026963456.1 (20408 bp)
+chr NW_026963457.1 (23150 bp)
+chr NW_026963458.1 (20814 bp)
+chr NW_026963459.1 (33799 bp)
+chr NW_026963460.1 (22951 bp)
+chr NW_026963461.1 (39207 bp)
+chr NW_026963462.1 (16320 bp)
+chr NW_026963463.1 (19723 bp)
+chr NW_026963464.1 (19884 bp)
+chr NW_026963465.1 (17047 bp)
+chr NW_026963466.1 (28987 bp)
+chr NW_026963467.1 (26703 bp)
+chr NW_026963468.1 (27006 bp)
+chr NW_026963469.1 (21377 bp)
+chr NW_026963470.1 (31960 bp)
+chr NW_026963471.1 (89899 bp)
+chr NW_026963472.1 (52362 bp)
+chr NW_026963473.1 (46928 bp)
+chr NW_026963474.1 (24695 bp)
+chr NW_026963475.1 (38188 bp)
+chr NW_026963476.1 (22631 bp)
+chr NW_026963477.1 (17795 bp)
+chr NW_026963478.1 (20901 bp)
+chr NW_026963479.1 (26325 bp)
+chr NW_026963480.1 (22825 bp)
+chr NW_026963481.1 (23040 bp)
+chr NW_026963482.1 (21352 bp)
+chr NW_026963483.1 (19517 bp)
+chr NW_026963484.1 (43699 bp)
+chr NW_026963485.1 (14016 bp)
+chr NW_026963486.1 (13954 bp)
+chr NW_026963487.1 (25855 bp)
+chr NW_026963488.1 (21550 bp)
+chr NW_026963489.1 (33800 bp)
+chr NW_026963490.1 (20306 bp)
+chr NW_026963491.1 (32733 bp)
+chr NW_026963492.1 (41996 bp)
+chr NW_026963493.1 (27834 bp)
+chr NW_026963494.1 (23165 bp)
+chr NW_026963495.1 (21648 bp)
+chr NW_026963496.1 (27514 bp)
+chr NW_026963497.1 (22988 bp)
+chr NW_026963498.1 (27759 bp)
+chr NW_026963499.1 (31922 bp)
+chr NW_026963500.1 (55274 bp)
+chr NW_026963501.1 (19548 bp)
+chr NW_026963502.1 (19545 bp)
+chr NW_026963503.1 (31769 bp)
+chr NW_026963504.1 (20921 bp)
+chr NW_026963505.1 (26440 bp)
+chr NW_026963506.1 (36130 bp)
+chr NW_026963507.1 (50233 bp)
+chr NW_026963508.1 (37121 bp)
+chr NW_026963509.1 (15802 bp)
+chr NW_026963510.1 (21446 bp)
+chr NW_026963511.1 (16917 bp)
+chr NW_026963512.1 (24391 bp)
+chr NW_026963513.1 (19462 bp)
+chr NW_026963514.1 (24066 bp)
+chr NW_026963515.1 (17459 bp)
+chr NW_026963516.1 (18652 bp)
+chr NW_026963517.1 (8618 bp)
+chr NW_026963518.1 (20873 bp)
+chr NW_026963519.1 (32632 bp)
+chr NW_026963520.1 (36645 bp)
+chr NW_026963521.1 (23952 bp)
+chr NW_026963522.1 (22556 bp)
+chr NW_026963523.1 (15718 bp)
+chr NW_026963524.1 (50340 bp)
+chr NW_026963525.1 (23212 bp)
+chr NW_026963526.1 (18080 bp)
+chr NW_026963527.1 (24976 bp)
+chr NW_026963528.1 (20932 bp)
+chr NW_026963529.1 (20070 bp)
+chr NW_026963530.1 (43040 bp)
+chr NW_026963531.1 (22373 bp)
+chr NW_026963532.1 (21610 bp)
+chr NW_026963533.1 (25225 bp)
+chr NW_026963534.1 (22597 bp)
+chr NW_026963535.1 (18239 bp)
+chr NW_026963536.1 (19511 bp)
+chr NW_026963537.1 (25744 bp)
+chr NW_026963538.1 (33248 bp)
+chr NW_026963539.1 (16194 bp)
+chr NW_026963540.1 (29982 bp)
+chr NW_026963541.1 (38121 bp)
+chr NW_026963542.1 (23886 bp)
+chr NW_026963543.1 (22120 bp)
+chr NW_026963544.1 (40706 bp)
+chr NW_026963545.1 (22511 bp)
+chr NW_026963546.1 (29792 bp)
+chr NW_026963547.1 (15422 bp)
+chr NW_026963548.1 (28602 bp)
+chr NW_026963549.1 (29363 bp)
+chr NW_026963550.1 (42899 bp)
+chr NW_026963551.1 (28569 bp)
+chr NW_026963552.1 (47249 bp)
+chr NW_026963553.1 (40295 bp)
+chr NW_026963554.1 (23298 bp)
+chr NW_026963555.1 (17778 bp)
+chr NW_026963556.1 (40663 bp)
+chr NW_026963557.1 (19240 bp)
+chr NW_026963558.1 (53464 bp)
+chr NW_026963559.1 (20496 bp)
+chr NW_026963560.1 (18775 bp)
+chr NW_026963561.1 (22720 bp)
+chr NW_026963562.1 (29987 bp)
+chr NW_026963563.1 (17061 bp)
+chr NW_026963564.1 (19136 bp)
+chr NW_026963565.1 (18594 bp)
+chr NW_026963566.1 (21889 bp)
+chr NW_026963567.1 (42002 bp)
+chr NW_026963568.1 (28438 bp)
+chr NW_026963569.1 (27574 bp)
+chr NW_026963570.1 (26209 bp)
+chr NW_026963571.1 (32307 bp)
+chr NW_026963572.1 (23566 bp)
+chr NW_026963573.1 (20539 bp)
+chr NW_026963574.1 (19425 bp)
+chr NW_026963575.1 (32111 bp)
+chr NW_026963576.1 (34506 bp)
+chr NW_026963577.1 (20176 bp)
+chr NW_026963578.1 (24377 bp)
+chr NW_026963579.1 (55969 bp)
+chr NW_026963580.1 (27671 bp)
+chr NW_026963581.1 (24138 bp)
+chr NW_026963582.1 (97536 bp)
+chr NW_026963583.1 (63607 bp)
+chr NW_026963584.1 (34460 bp)
+chr NW_026963585.1 (49376 bp)
+chr NW_026963586.1 (27685 bp)
+chr NW_026963587.1 (24514 bp)
+chr NW_026963588.1 (48354 bp)
+chr NW_026963589.1 (26316 bp)
+chr NW_026963590.1 (22686 bp)
+chr NW_026963591.1 (23266 bp)
+chr NW_026963592.1 (19131 bp)
+chr NW_026963593.1 (17046 bp)
+chr NW_026963594.1 (23204 bp)
+chr NW_026963595.1 (23624 bp)
+chr NW_026963596.1 (19410 bp)
+chr NW_026963597.1 (4560 bp)
+chr NW_026963598.1 (29441 bp)
+chr NW_026963599.1 (40152 bp)
+chr NW_026963600.1 (21122 bp)
+chr NW_026963601.1 (36140 bp)
+chr NW_026963602.1 (18515 bp)
+chr NW_026963603.1 (20142 bp)
+chr NW_026963604.1 (25383 bp)
+chr NW_026963605.1 (28494 bp)
+chr NW_026963606.1 (18177 bp)
+chr NW_026963607.1 (18627 bp)
+chr NW_026963608.1 (22139 bp)
+chr NW_026963609.1 (25457 bp)
+chr NW_026963610.1 (20696 bp)
+chr NW_026963611.1 (20121 bp)
+chr NW_026963612.1 (23855 bp)
+chr NW_026963613.1 (19683 bp)
+chr NW_026963614.1 (17735 bp)
+chr NW_026963615.1 (24639 bp)
+chr NW_026963616.1 (36520 bp)
+chr NW_026963617.1 (29370 bp)
+chr NW_026963618.1 (25732 bp)
+chr NW_026963619.1 (23735 bp)
+chr NW_026963620.1 (21397 bp)
+chr NW_026963621.1 (21572 bp)
+chr NW_026963622.1 (25321 bp)
+chr NW_026963623.1 (18363 bp)
+chr NW_026963624.1 (20416 bp)
+chr NW_026963625.1 (20064 bp)
+chr NW_026963626.1 (37124 bp)
+chr NW_026963627.1 (23433 bp)
+chr NW_026963628.1 (24267 bp)
+chr NW_026963629.1 (25181 bp)
+chr NW_026963630.1 (20211 bp)
+chr NW_026963631.1 (26376 bp)
+chr NW_026963632.1 (20626 bp)
+chr NW_026963633.1 (32619 bp)
+chr NW_026963634.1 (21163 bp)
+chr NW_026963635.1 (18606 bp)
+chr NW_026963636.1 (18842 bp)
+chr NW_026963637.1 (25787 bp)
+chr NW_026963638.1 (21305 bp)
+chr NW_026963639.1 (24239 bp)
+chr NW_026963640.1 (24465 bp)
+chr NW_026963641.1 (26936 bp)
+chr NW_026963642.1 (22173 bp)
+chr NW_026963643.1 (33930 bp)
+chr NW_026963644.1 (30601 bp)
+chr NW_026963645.1 (27131 bp)
+chr NW_026963646.1 (21725 bp)
+chr NW_026963647.1 (17559 bp)
+chr NW_026963648.1 (26423 bp)
+chr NW_026963649.1 (23991 bp)
+chr NW_026963650.1 (21075 bp)
+chr NW_026963651.1 (37035 bp)
+chr NW_026963652.1 (20328 bp)
+chr NW_026963653.1 (17920 bp)
+chr NW_026963654.1 (25257 bp)
+chr NW_026963655.1 (21611 bp)
+chr NW_026963656.1 (31880 bp)
+chr NW_026963657.1 (17971 bp)
+chr NW_026963658.1 (17181 bp)
+chr NW_026963659.1 (21841 bp)
+chr NW_026963660.1 (48676 bp)
+chr NW_026963661.1 (19775 bp)
+chr NW_026963662.1 (35568 bp)
+chr NW_026963663.1 (21947 bp)
+chr NW_026963664.1 (24250 bp)
+chr NW_026963665.1 (21491 bp)
+chr NW_026963666.1 (22260 bp)
+chr NW_026963667.1 (28403 bp)
+chr NW_026963668.1 (19543 bp)
+chr NW_026963669.1 (59060 bp)
+chr NW_026963670.1 (23088 bp)
+chr NW_026963671.1 (25210 bp)
+chr NW_026963672.1 (29503 bp)
+chr NW_026963673.1 (26257 bp)
+chr NW_026963674.1 (22982 bp)
+chr NW_026963675.1 (20127 bp)
+chr NW_026963676.1 (21567 bp)
+chr NW_026963677.1 (25240 bp)
+chr NW_026963678.1 (25959 bp)
+chr NW_026963679.1 (23464 bp)
+chr NW_026963680.1 (23133 bp)
+chr NW_026963681.1 (22873 bp)
+chr NW_026963682.1 (27482 bp)
+chr NW_026963683.1 (23835 bp)
+chr NW_026963684.1 (18595 bp)
+chr NW_026963685.1 (25677 bp)
+chr NW_026963686.1 (25352 bp)
+chr NW_026963687.1 (26654 bp)
+chr NW_026963688.1 (16682 bp)
+chr NW_026963689.1 (43634 bp)
+chr NW_026963690.1 (20473 bp)
+chr NW_026963691.1 (24782 bp)
+chr NW_026963692.1 (27429 bp)
+chr NW_026963693.1 (22023 bp)
+chr NW_026963694.1 (22432 bp)
+chr NW_026963695.1 (27801 bp)
+chr NW_026963696.1 (89040 bp)
+chr NW_026963697.1 (29127 bp)
+chr NW_026963698.1 (22758 bp)
+chr NW_026963699.1 (21265 bp)
+chr NW_026963700.1 (32610 bp)
+chr NW_026963701.1 (40879 bp)
+chr NW_026963702.1 (25242 bp)
+chr NW_026963703.1 (27008 bp)
+chr NW_026963704.1 (21375 bp)
+chr NW_026963705.1 (33180 bp)
+chr NW_026963706.1 (26193 bp)
+chr NW_026963707.1 (21669 bp)
+chr NW_026963708.1 (25618 bp)
+chr NW_026963709.1 (25056 bp)
+chr NW_026963710.1 (22608 bp)
+chr NW_026963711.1 (23115 bp)
+chr NW_026963712.1 (22043 bp)
+chr NW_026963713.1 (25891 bp)
+chr NW_026963714.1 (24871 bp)
+chr NW_026963715.1 (22811 bp)
+chr NW_026963716.1 (38945 bp)
+chr NW_026963717.1 (35514 bp)
+chr NW_026963718.1 (21356 bp)
+chr NW_026963719.1 (28341 bp)
+chr NW_026963720.1 (20602 bp)
+chr NW_026963721.1 (20995 bp)
+chr NW_026963722.1 (21623 bp)
+chr NW_026963723.1 (22869 bp)
+chr NW_026963724.1 (22118 bp)
+chr NW_026963725.1 (27787 bp)
+chr NW_026963726.1 (28118 bp)
+chr NW_026963727.1 (22374 bp)
+chr NW_026963728.1 (26688 bp)
+chr NW_026963729.1 (18680 bp)
+chr NW_026963730.1 (26877 bp)
+chr NW_026963731.1 (22152 bp)
+chr NW_026963732.1 (21122 bp)
+chr NW_026963733.1 (30669 bp)
+chr NW_026963734.1 (21233 bp)
+chr NW_026963735.1 (20919 bp)
+chr NW_026963736.1 (26026 bp)
+chr NW_026963737.1 (15473 bp)
+chr NW_026963738.1 (23824 bp)
+chr NW_026963739.1 (19804 bp)
+chr NW_026963740.1 (17713 bp)
+chr NW_026963741.1 (20707 bp)
+chr NW_026963742.1 (18963 bp)
+chr NW_026963743.1 (21370 bp)
+chr NW_026963744.1 (22821 bp)
+chr NW_026963745.1 (20669 bp)
+chr NW_026963746.1 (25286 bp)
+chr NW_026963747.1 (21276 bp)
+chr NW_026963748.1 (22489 bp)
+chr NW_026963749.1 (18369 bp)
+chr NW_026963750.1 (22802 bp)
+chr NW_026963751.1 (24575 bp)
+chr NW_026963752.1 (23655 bp)
+chr NW_026963753.1 (26162 bp)
+chr NW_026963754.1 (23060 bp)
+chr NW_026963755.1 (23954 bp)
+chr NW_026963756.1 (21792 bp)
+chr NW_026963757.1 (32711 bp)
+chr NW_026963758.1 (26150 bp)
+chr NW_026963759.1 (24511 bp)
+chr NW_026963760.1 (21863 bp)
+chr NW_026963761.1 (29603 bp)
+chr NW_026963762.1 (14940 bp)
+chr NW_026963763.1 (20415 bp)
+chr NW_026963764.1 (28644 bp)
+chr NW_026963765.1 (26859 bp)
+chr NW_026963766.1 (21572 bp)
+chr NW_026963767.1 (11867 bp)
+chr NW_026963768.1 (22422 bp)
+chr NW_026963769.1 (19132 bp)
+chr NW_026963770.1 (17338 bp)
+chr NW_026963771.1 (24159 bp)
+chr NW_026963772.1 (22295 bp)
+chr NW_026963773.1 (15046 bp)
+chr NW_026963774.1 (18598 bp)
+chr NW_026963775.1 (22167 bp)
+chr NW_026963776.1 (16973 bp)
+chr NW_026963777.1 (18602 bp)
+chr NW_026963778.1 (24241 bp)
+chr NW_026963779.1 (27924 bp)
+chr NW_026963780.1 (25424 bp)
+chr NW_026963781.1 (28413 bp)
+chr NW_026963782.1 (20838 bp)
+chr NW_026963783.1 (22467 bp)
+chr NW_026963784.1 (25012 bp)
+chr NW_026963785.1 (13181 bp)
+chr NW_026963786.1 (18105 bp)
+chr NW_026963787.1 (18769 bp)
+chr NW_026963788.1 (21775 bp)
+chr NW_026963789.1 (26327 bp)
+chr NW_026963790.1 (14514 bp)
+chr NW_026963791.1 (20050 bp)
+chr NW_026963792.1 (18784 bp)
+chr NW_026963793.1 (20749 bp)
+chr NW_026963794.1 (13251 bp)
+chr NW_026963795.1 (20766 bp)
+chr NW_026963796.1 (23492 bp)
+chr NW_026963797.1 (20235 bp)
+chr NW_026963798.1 (13457 bp)
+chr NW_026963799.1 (17957 bp)
+chr NW_026963800.1 (22384 bp)
+chr NW_026963801.1 (31865 bp)
+chr NW_026963802.1 (24022 bp)
+chr NW_026963803.1 (26219 bp)
+chr NW_026963804.1 (24043 bp)
+chr NW_026963805.1 (28961 bp)
+chr NW_026963806.1 (14045 bp)
+chr NW_026963807.1 (15082 bp)
+chr NW_026963808.1 (24314 bp)
+chr NW_026963809.1 (20441 bp)
+chr NW_026963810.1 (10923 bp)
+chr NW_026963811.1 (26407 bp)
+chr NW_026963812.1 (14166 bp)
+chr NW_026963813.1 (10138 bp)
+chr NW_026963814.1 (8703 bp)
+chr NW_026963815.1 (16400 bp)
+chr NC_007687.1 (18652 bp)
+
+Single-core mode: setting pid to 1
+
+Paired-end alignments will be performed
+=======================================
+
+The provided filenames for paired-end alignments are /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/69M/69M_R1.fastp-trim.fq.gz and /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/69M/69M_R2.fastp-trim.fq.gz
+Input files are in FastQ format
+Writing a C -> T converted version of the input file 69M_R1.fastp-trim.fq.gz to 69M_R1.fastp-trim.fq.gz_C_to_T.fastq
+Writing a G -> A converted version of the input file 69M_R1.fastp-trim.fq.gz to 69M_R1.fastp-trim.fq.gz_G_to_A.fastq
+
+Created C -> T as well as G -> A converted versions of the FastQ file 69M_R1.fastp-trim.fq.gz (93337782 sequences in total)
+
+Writing a C -> T converted version of the input file 69M_R2.fastp-trim.fq.gz to 69M_R2.fastp-trim.fq.gz_C_to_T.fastq
+Writing a G -> A converted version of the input file 69M_R2.fastp-trim.fq.gz to 69M_R2.fastp-trim.fq.gz_G_to_A.fastq
+
+Created C -> T as well as G -> A converted versions of the FastQ file 69M_R2.fastp-trim.fq.gz (93337782 sequences in total)
+
+Input files are 69M_R1.fastp-trim.fq.gz_C_to_T.fastq and 69M_R1.fastp-trim.fq.gz_G_to_A.fastq and 69M_R2.fastp-trim.fq.gz_C_to_T.fastq and 69M_R2.fastp-trim.fq.gz_G_to_A.fastq (FastQ)
+Now running 4 individual instances of Bowtie 2 against the bisulfite genome of /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/ref/GCF_036588685.1/genome/ with the specified options: -q --score-min L,0,-0.6 --ignore-quals --no-mixed --no-discordant --dovetail --maxins 500
+
+Now starting a Bowtie 2 paired-end alignment for CTread1GAread2CTgenome (reading in sequences from 69M_R1.fastp-trim.fq.gz_C_to_T.fastq and 69M_R2.fastp-trim.fq.gz_G_to_A.fastq, with the options: -q --score-min L,0,-0.6 --ignore-quals --no-mixed --no-discordant --dovetail --maxins 500 --norc))
+Found first alignment:
+LH00469:254:22HGFVLT4:2:1101:3646:1014_1:N:0:GTGAAGTG+GAGCAATC/1	99	NC_086373.1_CT_converted	93602713	37	111M	=	93602717	115	TTTGTAGTTGAGTAATTTGTGATAAAATTATGTTATATTTGAGAAAATTATTAAAAAGATTTTATTTATATATTTTGTTGTTATATTGGGATAATTGTAATTGTAGTTATG	IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII9IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII	AS:i:0	XS:i:-52	XN:i:0	XM:i:0	XO:i:0	XG:i:0	NM:i:0	MD:Z:111	YS:i:0	YT:Z:CP
+LH00469:254:22HGFVLT4:2:1101:3646:1014_2:N:0:GTGAAGTG+GAGCAATC/2	147	NC_086373.1_CT_converted	93602717	37	111M	=	93602713	-115	TAGTTGAGTAATTTGTGATAAAATTATGTTATATTTGAGAAAATTATTAAAAAGATTTTATTTATATATTTTGTTGTTATATTGGGATAATTGTAATTGTAGTTATGATTA	IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII	AS:i:0	XS:i:-52	XN:i:0	XM:i:0	XO:i:0	XG:i:0	NM:i:0	MD:Z:111	YS:i:0	YT:Z:CP
+Now starting a Bowtie 2 paired-end alignment for GAread1CTread2GAgenome (reading in sequences from 69M_R1.fastp-trim.fq.gz_G_to_A.fastq and 69M_R2.fastp-trim.fq.gz_C_to_T.fastq, with the options: -q --score-min L,0,-0.6 --ignore-quals --no-mixed --no-discordant --dovetail --maxins 500 --norc))
+Found first alignment:
+LH00469:254:22HGFVLT4:2:1101:3646:1014_1:N:0:GTGAAGTG+GAGCAATC/1	77	*	0	0	*	*	0	0	TTTATAATTAAATAATTTATAATAAAATTATATTATATTTAAAAAAATTATTAAAAAAATTTTATTTATATATTTTATTATTATATTAAAATAATTATAATTATAATTATA	IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII9IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII	YT:Z:UP
+LH00469:254:22HGFVLT4:2:1101:3646:1014_2:N:0:GTGAAGTG+GAGCAATC/2	141	*	0	0	*	*	0	0	TAATTATAATTATAATTATAATTATTTTAATATAATAATAAAATATATAAATAAAATTTTTTTAATAATTTTTTTAAATATAATATAATTTTATTATAAATTATTTAATTA	IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII	YT:Z:UP
+Now starting a Bowtie 2 paired-end alignment for GAread1CTread2CTgenome (reading in sequences from 69M_R1.fastp-trim.fq.gz_G_to_A.fastq and 69M_R2.fastp-trim.fq.gz_C_to_T.fastq, with the options: -q --score-min L,0,-0.6 --ignore-quals --no-mixed --no-discordant --dovetail --maxins 500 --nofw))
+Found first alignment:
+LH00469:254:22HGFVLT4:2:1101:3646:1014_1:N:0:GTGAAGTG+GAGCAATC/1	77	*	0	0	*	*	0	0	TTTATAATTAAATAATTTATAATAAAATTATATTATATTTAAAAAAATTATTAAAAAAATTTTATTTATATATTTTATTATTATATTAAAATAATTATAATTATAATTATA	IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII9IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII	YT:Z:UP
+LH00469:254:22HGFVLT4:2:1101:3646:1014_2:N:0:GTGAAGTG+GAGCAATC/2	141	*	0	0	*	*	0	0	TAATTATAATTATAATTATAATTATTTTAATATAATAATAAAATATATAAATAAAATTTTTTTAATAATTTTTTTAAATATAATATAATTTTATTATAAATTATTTAATTA	IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII	YT:Z:UP
+Now starting a Bowtie 2 paired-end alignment for CTread1GAread2GAgenome (reading in sequences from 69M_R1.fastp-trim.fq.gz_C_to_T.fastq and 69M_R2.fastp-trim.fq.gz_G_to_A.fastq, with the options: -q --score-min L,0,-0.6 --ignore-quals --no-mixed --no-discordant --dovetail --maxins 500 --nofw))
+Found first alignment:
+LH00469:254:22HGFVLT4:2:1101:3646:1014_1:N:0:GTGAAGTG+GAGCAATC/1	83	NC_086383.1_GA_converted	50490644	0	111M	=	50490640	-115	CATAACTACAATTACAATTATCCCAATATAACAACAAAATATATAAATAAAATCTTTTTAATAATTTTCTCAAATATAACATAATTTTATCACAAATTACTCAACTACAAA	IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII9IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII	AS:i:-42	XS:i:-56	XN:i:0	XM:i:7	XO:i:0	XG:i:0	NM:i:7	MD:Z:37C1A17A0C3C20T9T17	YS:i:-42	YT:Z:CP
+LH00469:254:22HGFVLT4:2:1101:3646:1014_2:N:0:GTGAAGTG+GAGCAATC/2	163	NC_086383.1_GA_converted	50490640	0	111M	=	50490644	115	TAATCATAACTACAATTACAATTATCCCAATATAACAACAAAATATATAAATAAAATCTTTTTAATAATTTTCTCAAATATAACATAATTTTATCACAAATTACTCAACTA	IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII	AS:i:-42	XS:i:-56	XN:i:0	XM:i:7	XO:i:0	XG:i:0	NM:i:7	MD:Z:41C1A17A0C3C20T9T13	YS:i:-42	YT:Z:CP
+
+>>> Writing bisulfite mapping results to 69M_pe.bam <<<
+
+
+Reading in the sequence files /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/69M/69M_R1.fastp-trim.fq.gz and /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/69M/69M_R2.fastp-trim.fq.gz
+Processed 1000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:1112:48364:24911_1:N:0:GTGAAGTG+GAGCAATC	NW_026963404.1	1
+Processed 2000000 sequence pairs so far
+Processed 3000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:1131:45329:24645_1:N:0:GTGAAGTG+GAGCAATC	NW_026963794.1	13149
+Processed 4000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:1142:32535:2415_1:N:0:GTGAAGTG+GAGCAATC	NW_026963443.1	56369
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:1142:32511:2429_1:N:0:GTGACGTG+GAGCAATC	NW_026963443.1	56369
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:1147:9562:18958_1:N:0:GTGAAGTG+GAGCAATC	NW_026963377.1	1
+Processed 5000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:1155:26167:5651_1:N:0:GTGAAGTG+GAGCAATC	NW_026963308.1	2
+Processed 6000000 sequence pairs so far
+Processed 7000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:1171:31435:4152_1:N:0:GTGAAGTG+GAGCAATC	NW_026963688.1	3
+Processed 8000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:1181:17969:13901_1:N:0:GTGAAGTG+GAGCAATC	NW_026963325.1	1
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:1181:42303:27531_1:N:0:GTGAAGTG+GAGCAATC	NW_026963319.1	249895
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:1183:3994:12234_1:N:0:GTGAAGTG+GAGCAATC	NW_026963404.1	1
+Processed 9000000 sequence pairs so far
+Processed 10000000 sequence pairs so far
+Processed 11000000 sequence pairs so far
+Processed 12000000 sequence pairs so far
+Processed 13000000 sequence pairs so far
+Processed 14000000 sequence pairs so far
+Processed 15000000 sequence pairs so far
+Processed 16000000 sequence pairs so far
+Processed 17000000 sequence pairs so far
+Processed 18000000 sequence pairs so far
+Processed 19000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:1291:5273:24085_1:N:0:GTGAAGTG+GAGCCATC	NW_026963443.1	1
+Processed 20000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:1304:48331:3872_1:N:0:GTGAAGTG+GAGCAATC	NW_026963415.1	1
+Processed 21000000 sequence pairs so far
+Processed 22000000 sequence pairs so far
+Processed 23000000 sequence pairs so far
+Processed 24000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:1349:1696:16240_1:N:0:GTGAAGTG+GAGCAATC	NW_026963677.1	25130
+Processed 25000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:1358:35376:17837_1:N:0:GTGAAGTG+GAGCAATC	NW_026963762.1	2
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:1358:35400:17851_1:N:0:GTGAAGTG+GAGCAATC	NW_026963762.1	2
+Processed 26000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:1365:45855:10035_1:N:0:GTGAAGTG+GAGCAATC	NW_026963430.1	1
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:1367:30520:28119_1:N:0:GTGAAGTG+GAGCAATC	NW_026963785.1	13080
+Processed 27000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:1377:16294:2065_1:N:0:GCGAAGTG+GAGCAATC	NW_026963341.1	1
+Processed 28000000 sequence pairs so far
+Processed 29000000 sequence pairs so far
+Processed 30000000 sequence pairs so far
+Processed 31000000 sequence pairs so far
+Processed 32000000 sequence pairs so far
+Processed 33000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:1442:18374:28357_1:N:0:GTGAAGTG+GAGCAATC	NW_026963415.1	1
+Processed 34000000 sequence pairs so far
+Processed 35000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:1454:46689:17837_1:N:0:GTGAAGTG+GAGCAATC	NW_026963677.1	25129
+Processed 36000000 sequence pairs so far
+Processed 37000000 sequence pairs so far
+Processed 38000000 sequence pairs so far
+Processed 39000000 sequence pairs so far
+Processed 40000000 sequence pairs so far
+Processed 41000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:2121:17201:14475_1:N:0:GTGAAGTG+GAGCAATC	NW_026963415.1	1
+Processed 42000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:2137:6236:5833_1:N:0:GTGAAGTG+GAGCAATC	NW_026963688.1	2
+Processed 43000000 sequence pairs so far
+Processed 44000000 sequence pairs so far
+Processed 45000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:2166:24556:21774_1:N:0:GTGAAGTG+GAGCAATC	NW_026963688.1	3
+Processed 46000000 sequence pairs so far
+Processed 47000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:2180:38791:13299_1:N:0:GTGAAGTG+GAGCAATC	NW_026963459.1	1
+Processed 48000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:2196:44399:6169_1:N:0:GTGAAGTG+GAGCAATC	NW_026963680.1	1
+Processed 49000000 sequence pairs so far
+Processed 50000000 sequence pairs so far
+Processed 51000000 sequence pairs so far
+Processed 52000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:2238:38038:1154_1:N:0:GTGAAGTG+GAGCAATC	NW_026963679.1	2
+Processed 53000000 sequence pairs so far
+Processed 54000000 sequence pairs so far
+Processed 55000000 sequence pairs so far
+Processed 56000000 sequence pairs so far
+Processed 57000000 sequence pairs so far
+Processed 58000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:2310:9675:26186_1:N:0:GTGAAGTG+GAGCAATC	NW_026963308.1	1
+Processed 59000000 sequence pairs so far
+Processed 60000000 sequence pairs so far
+Processed 61000000 sequence pairs so far
+Processed 62000000 sequence pairs so far
+Processed 63000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:2369:45669:20107_1:N:0:GTGAAGTG+GAGCAATC	NW_026963688.1	2
+Processed 64000000 sequence pairs so far
+Processed 65000000 sequence pairs so far
+Processed 66000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:2398:35295:25402_1:N:0:GTGAAGTG+GAGCAATC	NW_026963415.1	1
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:2409:17120:3802_1:N:0:GTGAAGTG+GAGCAATC	NW_026963688.1	1
+Processed 67000000 sequence pairs so far
+Processed 68000000 sequence pairs so far
+Processed 69000000 sequence pairs so far
+Processed 70000000 sequence pairs so far
+Processed 71000000 sequence pairs so far
+Processed 72000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:2472:28716:19224_1:N:0:GTGAAGTG+GAGCAATC	NW_026963808.1	24226
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:2479:41744:6841_1:N:0:GTGAAGTG+GAGCAATC	NW_026963319.1	249902
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:2479:41761:6841_1:N:0:GTGAAGTG+GAGCAATC	NW_026963319.1	249902
+Processed 73000000 sequence pairs so far
+Processed 74000000 sequence pairs so far
+Processed 75000000 sequence pairs so far
+Processed 76000000 sequence pairs so far
+Processed 77000000 sequence pairs so far
+Processed 78000000 sequence pairs so far
+Processed 79000000 sequence pairs so far
+Processed 80000000 sequence pairs so far
+Processed 81000000 sequence pairs so far
+Processed 82000000 sequence pairs so far
+Processed 83000000 sequence pairs so far
+Processed 84000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00586:122:22HTFTLT4:7:2106:6616:28175_1:N:0:ATGAAGTG+GAGCAATC	NW_026963443.1	56363
+Processed 85000000 sequence pairs so far
+Processed 86000000 sequence pairs so far
+Processed 87000000 sequence pairs so far
+Processed 88000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00586:122:22HTFTLT4:7:2294:47822:6827_1:N:0:GTGAAGTG+GAGCAATC	NW_026963384.1	1
+Processed 89000000 sequence pairs so far
+Processed 90000000 sequence pairs so far
+Processed 91000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00586:122:22HTFTLT4:7:2406:23432:9825_1:N:0:GTGAAGTG+GAGCAATC	NW_026963415.1	1
+Chromosomal sequence could not be extracted for	LH00586:122:22HTFTLT4:7:2409:44787:28021_1:N:0:GTGAAGTG+GAGCAATC	NW_026963415.1	1
+Chromosomal sequence could not be extracted for	LH00586:122:22HTFTLT4:7:2415:46308:2863_1:N:0:GTGAAGTG+GAGCAATC	NW_026963440.1	1
+Processed 92000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00586:122:22HTFTLT4:7:2449:42837:26886_1:N:0:GTGAAGTG+GAGCAATC	NW_026963308.1	2
+Processed 93000000 sequence pairs so far
+93337782 reads; of these:
+  93337782 (100.00%) were paired; of these:
+    92982326 (99.62%) aligned concordantly 0 times
+    130526 (0.14%) aligned concordantly exactly 1 time
+    224930 (0.24%) aligned concordantly >1 times
+0.38% overall alignment rate
+93337782 reads; of these:
+  93337782 (100.00%) were paired; of these:
+    92987446 (99.62%) aligned concordantly 0 times
+    127940 (0.14%) aligned concordantly exactly 1 time
+    222396 (0.24%) aligned concordantly >1 times
+0.38% overall alignment rate
+93337782 reads; of these:
+  93337782 (100.00%) were paired; of these:
+    44295026 (47.46%) aligned concordantly 0 times
+    15937683 (17.08%) aligned concordantly exactly 1 time
+    33105073 (35.47%) aligned concordantly >1 times
+52.54% overall alignment rate
+93337782 reads; of these:
+  93337782 (100.00%) were paired; of these:
+    44300426 (47.46%) aligned concordantly 0 times
+    15940263 (17.08%) aligned concordantly exactly 1 time
+    33097093 (35.46%) aligned concordantly >1 times
+52.54% overall alignment rate
+Processed 93337782 sequences in total
+
+
+Successfully deleted the temporary files 69M_R1.fastp-trim.fq.gz_C_to_T.fastq, 69M_R1.fastp-trim.fq.gz_G_to_A.fastq, 69M_R2.fastp-trim.fq.gz_C_to_T.fastq and 69M_R2.fastp-trim.fq.gz_G_to_A.fastq
+
+Final Alignment report
+======================
+Sequence pairs analysed in total:	93337782
+Number of paired-end alignments with a unique best hit:	45997351
+Mapping efficiency:	49.3%
+
+Sequence pairs with no alignments under any condition:	27996937
+Sequence pairs did not map uniquely:	19343494
+Sequence pairs which were discarded because genomic sequence could not be extracted:	39
+
+Number of sequence pairs with unique best (first) alignment came from the bowtie output:
+CT/GA/CT:	22995843	((converted) top strand)
+GA/CT/CT:	15396	(complementary to (converted) top strand)
+GA/CT/GA:	13151	(complementary to (converted) bottom strand)
+CT/GA/GA:	22972922	((converted) bottom strand)
+
+Final Cytosine Methylation Report
+=================================
+Total number of C's analysed:	1648343286
+
+Total methylated C's in CpG context:	24775229
+Total methylated C's in CHG context:	2024093
+Total methylated C's in CHH context:	10652309
+Total methylated C's in Unknown context:	150171
+
+Total unmethylated C's in CpG context:	179461017
+Total unmethylated C's in CHG context:	267817587
+Total unmethylated C's in CHH context:	1163613051
+Total unmethylated C's in Unknown context:	4506680
+
+C methylated in CpG context:	12.1%
+C methylated in CHG context:	0.8%
+C methylated in CHH context:	0.9%
+C methylated in Unknown context (CN or CHN):	3.2%
+
+
+Bismark completed in 0d 17h 49m 50s
+
+====================
+Bismark run complete
+====================
+
+Bowtie 2 seems to be working fine (tested command '/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/bowtie2 --version' [2.5.5])
+Output format is BAM (default)
+Alignments will be written out in BAM format. Samtools path provided as: '/home/shared/8TB_HDD_02/cnmntgna/miniconda3/envs/mytilus_wgbs/bin/samtools'
+Reference genome folder provided is /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/ref/GCF_036588685.1/genome/	(absolute path is '/home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/ref/GCF_036588685.1/genome/)'
+FastQ format assumed (by default)
+
+Input files to be analysed (in current folder '/home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2'):
+/home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/70M/70M_R1.fastp-trim.fq.gz
+/home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/70M/70M_R2.fastp-trim.fq.gz
+Library was specified to be not strand-specific (non-directional), therefore alignments to all four possible bisulfite strands (OT, CTOT, OB and CTOB) will be reported
+Output will be written into the directory: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/output/aligned_full/raven_rebuild_01/70M/
+Summary of all aligner options:	-q --score-min L,0,-0.6 --ignore-quals --no-mixed --no-discordant --dovetail --maxins 500
+Current working directory is: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2
+
+Now reading in and storing sequence information of the genome specified in: /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/ref/GCF_036588685.1/genome/
+
+chr NC_086373.1 (113486924 bp)
+chr NC_086374.1 (103707636 bp)
+chr NC_086375.1 (94312406 bp)
+chr NC_086376.1 (96324366 bp)
+chr NC_086377.1 (88129055 bp)
+chr NC_086378.1 (91445414 bp)
+chr NC_086379.1 (85406108 bp)
+chr NC_086380.1 (80675551 bp)
+chr NC_086381.1 (82295107 bp)
+chr NC_086382.1 (78455819 bp)
+chr NC_086383.1 (71253669 bp)
+chr NC_086384.1 (60198110 bp)
+chr NC_086385.1 (63222996 bp)
+chr NC_086386.1 (81773519 bp)
+chr NW_026963290.1 (8139973 bp)
+chr NW_026963291.1 (22515 bp)
+chr NW_026963292.1 (5553665 bp)
+chr NW_026963293.1 (500000 bp)
+chr NW_026963294.1 (5965364 bp)
+chr NW_026963295.1 (6074899 bp)
+chr NW_026963296.1 (3628579 bp)
+chr NW_026963297.1 (3444836 bp)
+chr NW_026963298.1 (2989614 bp)
+chr NW_026963299.1 (250000 bp)
+chr NW_026963300.1 (356632 bp)
+chr NW_026963301.1 (4334515 bp)
+chr NW_026963302.1 (4076163 bp)
+chr NW_026963303.1 (250000 bp)
+chr NW_026963304.1 (4603332 bp)
+chr NW_026963305.1 (1250000 bp)
+chr NW_026963306.1 (121029 bp)
+chr NW_026963307.1 (125000 bp)
+chr NW_026963308.1 (418548 bp)
+chr NW_026963309.1 (710015 bp)
+chr NW_026963310.1 (3670610 bp)
+chr NW_026963311.1 (1420456 bp)
+chr NW_026963312.1 (1013396 bp)
+chr NW_026963313.1 (825963 bp)
+chr NW_026963314.1 (2737876 bp)
+chr NW_026963315.1 (4066460 bp)
+chr NW_026963316.1 (450949 bp)
+chr NW_026963317.1 (4467411 bp)
+chr NW_026963318.1 (3454087 bp)
+chr NW_026963319.1 (250000 bp)
+chr NW_026963320.1 (175774 bp)
+chr NW_026963321.1 (741490 bp)
+chr NW_026963322.1 (899002 bp)
+chr NW_026963323.1 (961498 bp)
+chr NW_026963324.1 (293216 bp)
+chr NW_026963325.1 (26743 bp)
+chr NW_026963326.1 (30845 bp)
+chr NW_026963327.1 (35643 bp)
+chr NW_026963328.1 (31473 bp)
+chr NW_026963329.1 (267817 bp)
+chr NW_026963330.1 (38397 bp)
+chr NW_026963331.1 (73781 bp)
+chr NW_026963332.1 (1260917 bp)
+chr NW_026963333.1 (250000 bp)
+chr NW_026963334.1 (25388 bp)
+chr NW_026963335.1 (565390 bp)
+chr NW_026963336.1 (26109 bp)
+chr NW_026963337.1 (659095 bp)
+chr NW_026963338.1 (357655 bp)
+chr NW_026963339.1 (277346 bp)
+chr NW_026963340.1 (4220937 bp)
+chr NW_026963341.1 (122847 bp)
+chr NW_026963342.1 (58283 bp)
+chr NW_026963343.1 (556242 bp)
+chr NW_026963344.1 (203489 bp)
+chr NW_026963345.1 (224476 bp)
+chr NW_026963346.1 (651063 bp)
+chr NW_026963347.1 (1227606 bp)
+chr NW_026963348.1 (21803 bp)
+chr NW_026963349.1 (40271 bp)
+chr NW_026963350.1 (1415666 bp)
+chr NW_026963351.1 (17622 bp)
+chr NW_026963352.1 (337009 bp)
+chr NW_026963353.1 (20381 bp)
+chr NW_026963354.1 (394918 bp)
+chr NW_026963355.1 (24539 bp)
+chr NW_026963356.1 (34117 bp)
+chr NW_026963357.1 (666514 bp)
+chr NW_026963358.1 (27938 bp)
+chr NW_026963359.1 (23142 bp)
+chr NW_026963360.1 (21876 bp)
+chr NW_026963361.1 (21893 bp)
+chr NW_026963362.1 (29136 bp)
+chr NW_026963363.1 (419011 bp)
+chr NW_026963364.1 (60149 bp)
+chr NW_026963365.1 (61440 bp)
+chr NW_026963366.1 (26902 bp)
+chr NW_026963367.1 (51097 bp)
+chr NW_026963368.1 (77113 bp)
+chr NW_026963369.1 (121069 bp)
+chr NW_026963370.1 (866335 bp)
+chr NW_026963371.1 (332943 bp)
+chr NW_026963372.1 (501245 bp)
+chr NW_026963373.1 (41944 bp)
+chr NW_026963374.1 (73985 bp)
+chr NW_026963375.1 (53741 bp)
+chr NW_026963376.1 (53927 bp)
+chr NW_026963377.1 (15328 bp)
+chr NW_026963378.1 (612846 bp)
+chr NW_026963379.1 (30276 bp)
+chr NW_026963380.1 (20427 bp)
+chr NW_026963381.1 (25540 bp)
+chr NW_026963382.1 (58265 bp)
+chr NW_026963383.1 (25711 bp)
+chr NW_026963384.1 (18896 bp)
+chr NW_026963385.1 (34901 bp)
+chr NW_026963386.1 (25234 bp)
+chr NW_026963387.1 (66105 bp)
+chr NW_026963388.1 (30312 bp)
+chr NW_026963389.1 (32428 bp)
+chr NW_026963390.1 (25381 bp)
+chr NW_026963391.1 (26017 bp)
+chr NW_026963392.1 (25685 bp)
+chr NW_026963393.1 (19274 bp)
+chr NW_026963394.1 (27950 bp)
+chr NW_026963395.1 (45255 bp)
+chr NW_026963396.1 (63704 bp)
+chr NW_026963397.1 (22806 bp)
+chr NW_026963398.1 (24645 bp)
+chr NW_026963399.1 (50812 bp)
+chr NW_026963400.1 (70378 bp)
+chr NW_026963401.1 (21165 bp)
+chr NW_026963402.1 (95337 bp)
+chr NW_026963403.1 (32744 bp)
+chr NW_026963404.1 (32390 bp)
+chr NW_026963405.1 (20760 bp)
+chr NW_026963406.1 (17091 bp)
+chr NW_026963407.1 (25441 bp)
+chr NW_026963408.1 (32110 bp)
+chr NW_026963409.1 (25245 bp)
+chr NW_026963410.1 (26685 bp)
+chr NW_026963411.1 (26243 bp)
+chr NW_026963412.1 (23891 bp)
+chr NW_026963413.1 (32257 bp)
+chr NW_026963414.1 (35770 bp)
+chr NW_026963415.1 (28815 bp)
+chr NW_026963416.1 (33904 bp)
+chr NW_026963417.1 (59749 bp)
+chr NW_026963418.1 (81418 bp)
+chr NW_026963419.1 (107657 bp)
+chr NW_026963420.1 (30761 bp)
+chr NW_026963421.1 (23947 bp)
+chr NW_026963422.1 (18164 bp)
+chr NW_026963423.1 (25693 bp)
+chr NW_026963424.1 (91214 bp)
+chr NW_026963425.1 (28588 bp)
+chr NW_026963426.1 (22706 bp)
+chr NW_026963427.1 (31282 bp)
+chr NW_026963428.1 (29918 bp)
+chr NW_026963429.1 (18537 bp)
+chr NW_026963430.1 (19656 bp)
+chr NW_026963431.1 (24459 bp)
+chr NW_026963432.1 (22327 bp)
+chr NW_026963433.1 (105369 bp)
+chr NW_026963434.1 (26908 bp)
+chr NW_026963435.1 (28497 bp)
+chr NW_026963436.1 (36282 bp)
+chr NW_026963437.1 (23739 bp)
+chr NW_026963438.1 (24630 bp)
+chr NW_026963439.1 (34452 bp)
+chr NW_026963440.1 (33196 bp)
+chr NW_026963441.1 (21370 bp)
+chr NW_026963442.1 (20837 bp)
+chr NW_026963443.1 (56464 bp)
+chr NW_026963444.1 (22596 bp)
+chr NW_026963445.1 (89992 bp)
+chr NW_026963446.1 (20471 bp)
+chr NW_026963447.1 (25005 bp)
+chr NW_026963448.1 (22800 bp)
+chr NW_026963449.1 (48946 bp)
+chr NW_026963450.1 (23621 bp)
+chr NW_026963451.1 (69983 bp)
+chr NW_026963452.1 (26246 bp)
+chr NW_026963453.1 (73232 bp)
+chr NW_026963454.1 (23625 bp)
+chr NW_026963455.1 (21431 bp)
+chr NW_026963456.1 (20408 bp)
+chr NW_026963457.1 (23150 bp)
+chr NW_026963458.1 (20814 bp)
+chr NW_026963459.1 (33799 bp)
+chr NW_026963460.1 (22951 bp)
+chr NW_026963461.1 (39207 bp)
+chr NW_026963462.1 (16320 bp)
+chr NW_026963463.1 (19723 bp)
+chr NW_026963464.1 (19884 bp)
+chr NW_026963465.1 (17047 bp)
+chr NW_026963466.1 (28987 bp)
+chr NW_026963467.1 (26703 bp)
+chr NW_026963468.1 (27006 bp)
+chr NW_026963469.1 (21377 bp)
+chr NW_026963470.1 (31960 bp)
+chr NW_026963471.1 (89899 bp)
+chr NW_026963472.1 (52362 bp)
+chr NW_026963473.1 (46928 bp)
+chr NW_026963474.1 (24695 bp)
+chr NW_026963475.1 (38188 bp)
+chr NW_026963476.1 (22631 bp)
+chr NW_026963477.1 (17795 bp)
+chr NW_026963478.1 (20901 bp)
+chr NW_026963479.1 (26325 bp)
+chr NW_026963480.1 (22825 bp)
+chr NW_026963481.1 (23040 bp)
+chr NW_026963482.1 (21352 bp)
+chr NW_026963483.1 (19517 bp)
+chr NW_026963484.1 (43699 bp)
+chr NW_026963485.1 (14016 bp)
+chr NW_026963486.1 (13954 bp)
+chr NW_026963487.1 (25855 bp)
+chr NW_026963488.1 (21550 bp)
+chr NW_026963489.1 (33800 bp)
+chr NW_026963490.1 (20306 bp)
+chr NW_026963491.1 (32733 bp)
+chr NW_026963492.1 (41996 bp)
+chr NW_026963493.1 (27834 bp)
+chr NW_026963494.1 (23165 bp)
+chr NW_026963495.1 (21648 bp)
+chr NW_026963496.1 (27514 bp)
+chr NW_026963497.1 (22988 bp)
+chr NW_026963498.1 (27759 bp)
+chr NW_026963499.1 (31922 bp)
+chr NW_026963500.1 (55274 bp)
+chr NW_026963501.1 (19548 bp)
+chr NW_026963502.1 (19545 bp)
+chr NW_026963503.1 (31769 bp)
+chr NW_026963504.1 (20921 bp)
+chr NW_026963505.1 (26440 bp)
+chr NW_026963506.1 (36130 bp)
+chr NW_026963507.1 (50233 bp)
+chr NW_026963508.1 (37121 bp)
+chr NW_026963509.1 (15802 bp)
+chr NW_026963510.1 (21446 bp)
+chr NW_026963511.1 (16917 bp)
+chr NW_026963512.1 (24391 bp)
+chr NW_026963513.1 (19462 bp)
+chr NW_026963514.1 (24066 bp)
+chr NW_026963515.1 (17459 bp)
+chr NW_026963516.1 (18652 bp)
+chr NW_026963517.1 (8618 bp)
+chr NW_026963518.1 (20873 bp)
+chr NW_026963519.1 (32632 bp)
+chr NW_026963520.1 (36645 bp)
+chr NW_026963521.1 (23952 bp)
+chr NW_026963522.1 (22556 bp)
+chr NW_026963523.1 (15718 bp)
+chr NW_026963524.1 (50340 bp)
+chr NW_026963525.1 (23212 bp)
+chr NW_026963526.1 (18080 bp)
+chr NW_026963527.1 (24976 bp)
+chr NW_026963528.1 (20932 bp)
+chr NW_026963529.1 (20070 bp)
+chr NW_026963530.1 (43040 bp)
+chr NW_026963531.1 (22373 bp)
+chr NW_026963532.1 (21610 bp)
+chr NW_026963533.1 (25225 bp)
+chr NW_026963534.1 (22597 bp)
+chr NW_026963535.1 (18239 bp)
+chr NW_026963536.1 (19511 bp)
+chr NW_026963537.1 (25744 bp)
+chr NW_026963538.1 (33248 bp)
+chr NW_026963539.1 (16194 bp)
+chr NW_026963540.1 (29982 bp)
+chr NW_026963541.1 (38121 bp)
+chr NW_026963542.1 (23886 bp)
+chr NW_026963543.1 (22120 bp)
+chr NW_026963544.1 (40706 bp)
+chr NW_026963545.1 (22511 bp)
+chr NW_026963546.1 (29792 bp)
+chr NW_026963547.1 (15422 bp)
+chr NW_026963548.1 (28602 bp)
+chr NW_026963549.1 (29363 bp)
+chr NW_026963550.1 (42899 bp)
+chr NW_026963551.1 (28569 bp)
+chr NW_026963552.1 (47249 bp)
+chr NW_026963553.1 (40295 bp)
+chr NW_026963554.1 (23298 bp)
+chr NW_026963555.1 (17778 bp)
+chr NW_026963556.1 (40663 bp)
+chr NW_026963557.1 (19240 bp)
+chr NW_026963558.1 (53464 bp)
+chr NW_026963559.1 (20496 bp)
+chr NW_026963560.1 (18775 bp)
+chr NW_026963561.1 (22720 bp)
+chr NW_026963562.1 (29987 bp)
+chr NW_026963563.1 (17061 bp)
+chr NW_026963564.1 (19136 bp)
+chr NW_026963565.1 (18594 bp)
+chr NW_026963566.1 (21889 bp)
+chr NW_026963567.1 (42002 bp)
+chr NW_026963568.1 (28438 bp)
+chr NW_026963569.1 (27574 bp)
+chr NW_026963570.1 (26209 bp)
+chr NW_026963571.1 (32307 bp)
+chr NW_026963572.1 (23566 bp)
+chr NW_026963573.1 (20539 bp)
+chr NW_026963574.1 (19425 bp)
+chr NW_026963575.1 (32111 bp)
+chr NW_026963576.1 (34506 bp)
+chr NW_026963577.1 (20176 bp)
+chr NW_026963578.1 (24377 bp)
+chr NW_026963579.1 (55969 bp)
+chr NW_026963580.1 (27671 bp)
+chr NW_026963581.1 (24138 bp)
+chr NW_026963582.1 (97536 bp)
+chr NW_026963583.1 (63607 bp)
+chr NW_026963584.1 (34460 bp)
+chr NW_026963585.1 (49376 bp)
+chr NW_026963586.1 (27685 bp)
+chr NW_026963587.1 (24514 bp)
+chr NW_026963588.1 (48354 bp)
+chr NW_026963589.1 (26316 bp)
+chr NW_026963590.1 (22686 bp)
+chr NW_026963591.1 (23266 bp)
+chr NW_026963592.1 (19131 bp)
+chr NW_026963593.1 (17046 bp)
+chr NW_026963594.1 (23204 bp)
+chr NW_026963595.1 (23624 bp)
+chr NW_026963596.1 (19410 bp)
+chr NW_026963597.1 (4560 bp)
+chr NW_026963598.1 (29441 bp)
+chr NW_026963599.1 (40152 bp)
+chr NW_026963600.1 (21122 bp)
+chr NW_026963601.1 (36140 bp)
+chr NW_026963602.1 (18515 bp)
+chr NW_026963603.1 (20142 bp)
+chr NW_026963604.1 (25383 bp)
+chr NW_026963605.1 (28494 bp)
+chr NW_026963606.1 (18177 bp)
+chr NW_026963607.1 (18627 bp)
+chr NW_026963608.1 (22139 bp)
+chr NW_026963609.1 (25457 bp)
+chr NW_026963610.1 (20696 bp)
+chr NW_026963611.1 (20121 bp)
+chr NW_026963612.1 (23855 bp)
+chr NW_026963613.1 (19683 bp)
+chr NW_026963614.1 (17735 bp)
+chr NW_026963615.1 (24639 bp)
+chr NW_026963616.1 (36520 bp)
+chr NW_026963617.1 (29370 bp)
+chr NW_026963618.1 (25732 bp)
+chr NW_026963619.1 (23735 bp)
+chr NW_026963620.1 (21397 bp)
+chr NW_026963621.1 (21572 bp)
+chr NW_026963622.1 (25321 bp)
+chr NW_026963623.1 (18363 bp)
+chr NW_026963624.1 (20416 bp)
+chr NW_026963625.1 (20064 bp)
+chr NW_026963626.1 (37124 bp)
+chr NW_026963627.1 (23433 bp)
+chr NW_026963628.1 (24267 bp)
+chr NW_026963629.1 (25181 bp)
+chr NW_026963630.1 (20211 bp)
+chr NW_026963631.1 (26376 bp)
+chr NW_026963632.1 (20626 bp)
+chr NW_026963633.1 (32619 bp)
+chr NW_026963634.1 (21163 bp)
+chr NW_026963635.1 (18606 bp)
+chr NW_026963636.1 (18842 bp)
+chr NW_026963637.1 (25787 bp)
+chr NW_026963638.1 (21305 bp)
+chr NW_026963639.1 (24239 bp)
+chr NW_026963640.1 (24465 bp)
+chr NW_026963641.1 (26936 bp)
+chr NW_026963642.1 (22173 bp)
+chr NW_026963643.1 (33930 bp)
+chr NW_026963644.1 (30601 bp)
+chr NW_026963645.1 (27131 bp)
+chr NW_026963646.1 (21725 bp)
+chr NW_026963647.1 (17559 bp)
+chr NW_026963648.1 (26423 bp)
+chr NW_026963649.1 (23991 bp)
+chr NW_026963650.1 (21075 bp)
+chr NW_026963651.1 (37035 bp)
+chr NW_026963652.1 (20328 bp)
+chr NW_026963653.1 (17920 bp)
+chr NW_026963654.1 (25257 bp)
+chr NW_026963655.1 (21611 bp)
+chr NW_026963656.1 (31880 bp)
+chr NW_026963657.1 (17971 bp)
+chr NW_026963658.1 (17181 bp)
+chr NW_026963659.1 (21841 bp)
+chr NW_026963660.1 (48676 bp)
+chr NW_026963661.1 (19775 bp)
+chr NW_026963662.1 (35568 bp)
+chr NW_026963663.1 (21947 bp)
+chr NW_026963664.1 (24250 bp)
+chr NW_026963665.1 (21491 bp)
+chr NW_026963666.1 (22260 bp)
+chr NW_026963667.1 (28403 bp)
+chr NW_026963668.1 (19543 bp)
+chr NW_026963669.1 (59060 bp)
+chr NW_026963670.1 (23088 bp)
+chr NW_026963671.1 (25210 bp)
+chr NW_026963672.1 (29503 bp)
+chr NW_026963673.1 (26257 bp)
+chr NW_026963674.1 (22982 bp)
+chr NW_026963675.1 (20127 bp)
+chr NW_026963676.1 (21567 bp)
+chr NW_026963677.1 (25240 bp)
+chr NW_026963678.1 (25959 bp)
+chr NW_026963679.1 (23464 bp)
+chr NW_026963680.1 (23133 bp)
+chr NW_026963681.1 (22873 bp)
+chr NW_026963682.1 (27482 bp)
+chr NW_026963683.1 (23835 bp)
+chr NW_026963684.1 (18595 bp)
+chr NW_026963685.1 (25677 bp)
+chr NW_026963686.1 (25352 bp)
+chr NW_026963687.1 (26654 bp)
+chr NW_026963688.1 (16682 bp)
+chr NW_026963689.1 (43634 bp)
+chr NW_026963690.1 (20473 bp)
+chr NW_026963691.1 (24782 bp)
+chr NW_026963692.1 (27429 bp)
+chr NW_026963693.1 (22023 bp)
+chr NW_026963694.1 (22432 bp)
+chr NW_026963695.1 (27801 bp)
+chr NW_026963696.1 (89040 bp)
+chr NW_026963697.1 (29127 bp)
+chr NW_026963698.1 (22758 bp)
+chr NW_026963699.1 (21265 bp)
+chr NW_026963700.1 (32610 bp)
+chr NW_026963701.1 (40879 bp)
+chr NW_026963702.1 (25242 bp)
+chr NW_026963703.1 (27008 bp)
+chr NW_026963704.1 (21375 bp)
+chr NW_026963705.1 (33180 bp)
+chr NW_026963706.1 (26193 bp)
+chr NW_026963707.1 (21669 bp)
+chr NW_026963708.1 (25618 bp)
+chr NW_026963709.1 (25056 bp)
+chr NW_026963710.1 (22608 bp)
+chr NW_026963711.1 (23115 bp)
+chr NW_026963712.1 (22043 bp)
+chr NW_026963713.1 (25891 bp)
+chr NW_026963714.1 (24871 bp)
+chr NW_026963715.1 (22811 bp)
+chr NW_026963716.1 (38945 bp)
+chr NW_026963717.1 (35514 bp)
+chr NW_026963718.1 (21356 bp)
+chr NW_026963719.1 (28341 bp)
+chr NW_026963720.1 (20602 bp)
+chr NW_026963721.1 (20995 bp)
+chr NW_026963722.1 (21623 bp)
+chr NW_026963723.1 (22869 bp)
+chr NW_026963724.1 (22118 bp)
+chr NW_026963725.1 (27787 bp)
+chr NW_026963726.1 (28118 bp)
+chr NW_026963727.1 (22374 bp)
+chr NW_026963728.1 (26688 bp)
+chr NW_026963729.1 (18680 bp)
+chr NW_026963730.1 (26877 bp)
+chr NW_026963731.1 (22152 bp)
+chr NW_026963732.1 (21122 bp)
+chr NW_026963733.1 (30669 bp)
+chr NW_026963734.1 (21233 bp)
+chr NW_026963735.1 (20919 bp)
+chr NW_026963736.1 (26026 bp)
+chr NW_026963737.1 (15473 bp)
+chr NW_026963738.1 (23824 bp)
+chr NW_026963739.1 (19804 bp)
+chr NW_026963740.1 (17713 bp)
+chr NW_026963741.1 (20707 bp)
+chr NW_026963742.1 (18963 bp)
+chr NW_026963743.1 (21370 bp)
+chr NW_026963744.1 (22821 bp)
+chr NW_026963745.1 (20669 bp)
+chr NW_026963746.1 (25286 bp)
+chr NW_026963747.1 (21276 bp)
+chr NW_026963748.1 (22489 bp)
+chr NW_026963749.1 (18369 bp)
+chr NW_026963750.1 (22802 bp)
+chr NW_026963751.1 (24575 bp)
+chr NW_026963752.1 (23655 bp)
+chr NW_026963753.1 (26162 bp)
+chr NW_026963754.1 (23060 bp)
+chr NW_026963755.1 (23954 bp)
+chr NW_026963756.1 (21792 bp)
+chr NW_026963757.1 (32711 bp)
+chr NW_026963758.1 (26150 bp)
+chr NW_026963759.1 (24511 bp)
+chr NW_026963760.1 (21863 bp)
+chr NW_026963761.1 (29603 bp)
+chr NW_026963762.1 (14940 bp)
+chr NW_026963763.1 (20415 bp)
+chr NW_026963764.1 (28644 bp)
+chr NW_026963765.1 (26859 bp)
+chr NW_026963766.1 (21572 bp)
+chr NW_026963767.1 (11867 bp)
+chr NW_026963768.1 (22422 bp)
+chr NW_026963769.1 (19132 bp)
+chr NW_026963770.1 (17338 bp)
+chr NW_026963771.1 (24159 bp)
+chr NW_026963772.1 (22295 bp)
+chr NW_026963773.1 (15046 bp)
+chr NW_026963774.1 (18598 bp)
+chr NW_026963775.1 (22167 bp)
+chr NW_026963776.1 (16973 bp)
+chr NW_026963777.1 (18602 bp)
+chr NW_026963778.1 (24241 bp)
+chr NW_026963779.1 (27924 bp)
+chr NW_026963780.1 (25424 bp)
+chr NW_026963781.1 (28413 bp)
+chr NW_026963782.1 (20838 bp)
+chr NW_026963783.1 (22467 bp)
+chr NW_026963784.1 (25012 bp)
+chr NW_026963785.1 (13181 bp)
+chr NW_026963786.1 (18105 bp)
+chr NW_026963787.1 (18769 bp)
+chr NW_026963788.1 (21775 bp)
+chr NW_026963789.1 (26327 bp)
+chr NW_026963790.1 (14514 bp)
+chr NW_026963791.1 (20050 bp)
+chr NW_026963792.1 (18784 bp)
+chr NW_026963793.1 (20749 bp)
+chr NW_026963794.1 (13251 bp)
+chr NW_026963795.1 (20766 bp)
+chr NW_026963796.1 (23492 bp)
+chr NW_026963797.1 (20235 bp)
+chr NW_026963798.1 (13457 bp)
+chr NW_026963799.1 (17957 bp)
+chr NW_026963800.1 (22384 bp)
+chr NW_026963801.1 (31865 bp)
+chr NW_026963802.1 (24022 bp)
+chr NW_026963803.1 (26219 bp)
+chr NW_026963804.1 (24043 bp)
+chr NW_026963805.1 (28961 bp)
+chr NW_026963806.1 (14045 bp)
+chr NW_026963807.1 (15082 bp)
+chr NW_026963808.1 (24314 bp)
+chr NW_026963809.1 (20441 bp)
+chr NW_026963810.1 (10923 bp)
+chr NW_026963811.1 (26407 bp)
+chr NW_026963812.1 (14166 bp)
+chr NW_026963813.1 (10138 bp)
+chr NW_026963814.1 (8703 bp)
+chr NW_026963815.1 (16400 bp)
+chr NC_007687.1 (18652 bp)
+
+Single-core mode: setting pid to 1
+
+Paired-end alignments will be performed
+=======================================
+
+The provided filenames for paired-end alignments are /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/70M/70M_R1.fastp-trim.fq.gz and /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/70M/70M_R2.fastp-trim.fq.gz
+Input files are in FastQ format
+Writing a C -> T converted version of the input file 70M_R1.fastp-trim.fq.gz to 70M_R1.fastp-trim.fq.gz_C_to_T.fastq
+Writing a G -> A converted version of the input file 70M_R1.fastp-trim.fq.gz to 70M_R1.fastp-trim.fq.gz_G_to_A.fastq
+
+Created C -> T as well as G -> A converted versions of the FastQ file 70M_R1.fastp-trim.fq.gz (93362127 sequences in total)
+
+Writing a C -> T converted version of the input file 70M_R2.fastp-trim.fq.gz to 70M_R2.fastp-trim.fq.gz_C_to_T.fastq
+Writing a G -> A converted version of the input file 70M_R2.fastp-trim.fq.gz to 70M_R2.fastp-trim.fq.gz_G_to_A.fastq
+
+Created C -> T as well as G -> A converted versions of the FastQ file 70M_R2.fastp-trim.fq.gz (93362127 sequences in total)
+
+Input files are 70M_R1.fastp-trim.fq.gz_C_to_T.fastq and 70M_R1.fastp-trim.fq.gz_G_to_A.fastq and 70M_R2.fastp-trim.fq.gz_C_to_T.fastq and 70M_R2.fastp-trim.fq.gz_G_to_A.fastq (FastQ)
+Now running 4 individual instances of Bowtie 2 against the bisulfite genome of /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/ref/GCF_036588685.1/genome/ with the specified options: -q --score-min L,0,-0.6 --ignore-quals --no-mixed --no-discordant --dovetail --maxins 500
+
+Now starting a Bowtie 2 paired-end alignment for CTread1GAread2CTgenome (reading in sequences from 70M_R1.fastp-trim.fq.gz_C_to_T.fastq and 70M_R2.fastp-trim.fq.gz_G_to_A.fastq, with the options: -q --score-min L,0,-0.6 --ignore-quals --no-mixed --no-discordant --dovetail --maxins 500 --norc))
+Found first alignment:
+LH00469:254:22HGFVLT4:2:1101:2400:1014_1:N:0:CATGGCTA+CACACATC/1	77	*	0	0	*	*	0	0	ATAAGGATTGTTATGAAATAGTTAAAAGTATTTAAAGTGGTGTATTATATTAGTTAGTTTATTAATTAATTGATGTATTTATTTGAAAGTAAAATTAATGATTGGAATTTT	-II9IIIIIIIIIIIIIIIIIII-IIIIIIIIIIIIIIIIIIIIIII-IIIII9I9IIIIIIIIIIIIIII-I9III--I-IIII9I9I-IIII9I9IIII9-9IIIIIII	YT:Z:UP
+LH00469:254:22HGFVLT4:2:1101:2400:1014_2:N:0:CATGGCTA+CACACATC/2	141	*	0	0	*	*	0	0	CATAAATTTTATTCAATAATCTAACATAAAAATAACCATTAAAAATATATCTTCTCTAATAAACAAAATTCCAATCATTAATTTTACTTTCAAATATATACATCAATTAAT	IIIIIIIIIIIIIIIIIIIIII9IIIIIIIIIII9IIIIIIIIIIIII9I9IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII99IIIIIIIIIIIIIIIII	YT:Z:UP
+Now starting a Bowtie 2 paired-end alignment for GAread1CTread2GAgenome (reading in sequences from 70M_R1.fastp-trim.fq.gz_G_to_A.fastq and 70M_R2.fastp-trim.fq.gz_C_to_T.fastq, with the options: -q --score-min L,0,-0.6 --ignore-quals --no-mixed --no-discordant --dovetail --maxins 500 --norc))
+Found first alignment:
+LH00469:254:22HGFVLT4:2:1101:2400:1014_1:N:0:CATGGCTA+CACACATC/1	77	*	0	0	*	*	0	0	ATAAAAATTATTATAAAATAATTAAAAATATTTAAAATAATATATTATATTAATTAATTTATTAATTAATTAATATACCTATTTAAAAATAAAATTAATAATTAAAATTTT	-II9IIIIIIIIIIIIIIIIIII-IIIIIIIIIIIIIIIIIIIIIII-IIIII9I9IIIIIIIIIIIIIII-I9III--I-IIII9I9I-IIII9I9IIII9-9IIIIIII	YT:Z:UP
+LH00469:254:22HGFVLT4:2:1101:2400:1014_2:N:0:CATGGCTA+CACACATC/2	141	*	0	0	*	*	0	0	TATAAATTTTATTTAATAATTTAATATAAAAATAATTATTAAAAATATATTTTTTTTAATAAATAAAATTTTAATTATTAATTTTATTTTTAAATATATATATTAATTAAT	IIIIIIIIIIIIIIIIIIIIII9IIIIIIIIIII9IIIIIIIIIIIII9I9IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII99IIIIIIIIIIIIIIIII	YT:Z:UP
+Now starting a Bowtie 2 paired-end alignment for GAread1CTread2CTgenome (reading in sequences from 70M_R1.fastp-trim.fq.gz_G_to_A.fastq and 70M_R2.fastp-trim.fq.gz_C_to_T.fastq, with the options: -q --score-min L,0,-0.6 --ignore-quals --no-mixed --no-discordant --dovetail --maxins 500 --nofw))
+Found first alignment:
+LH00469:254:22HGFVLT4:2:1101:2400:1014_1:N:0:CATGGCTA+CACACATC/1	77	*	0	0	*	*	0	0	ATAAAAATTATTATAAAATAATTAAAAATATTTAAAATAATATATTATATTAATTAATTTATTAATTAATTAATATACCTATTTAAAAATAAAATTAATAATTAAAATTTT	-II9IIIIIIIIIIIIIIIIIII-IIIIIIIIIIIIIIIIIIIIIII-IIIII9I9IIIIIIIIIIIIIII-I9III--I-IIII9I9I-IIII9I9IIII9-9IIIIIII	YT:Z:UP
+LH00469:254:22HGFVLT4:2:1101:2400:1014_2:N:0:CATGGCTA+CACACATC/2	141	*	0	0	*	*	0	0	TATAAATTTTATTTAATAATTTAATATAAAAATAATTATTAAAAATATATTTTTTTTAATAAATAAAATTTTAATTATTAATTTTATTTTTAAATATATATATTAATTAAT	IIIIIIIIIIIIIIIIIIIIII9IIIIIIIIIII9IIIIIIIIIIIII9I9IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII99IIIIIIIIIIIIIIIII	YT:Z:UP
+Now starting a Bowtie 2 paired-end alignment for CTread1GAread2GAgenome (reading in sequences from 70M_R1.fastp-trim.fq.gz_C_to_T.fastq and 70M_R2.fastp-trim.fq.gz_G_to_A.fastq, with the options: -q --score-min L,0,-0.6 --ignore-quals --no-mixed --no-discordant --dovetail --maxins 500 --nofw))
+Found first alignment:
+LH00469:254:22HGFVLT4:2:1101:2400:1014_1:N:0:CATGGCTA+CACACATC/1	77	*	0	0	*	*	0	0	ATAAGGATTGTTATGAAATAGTTAAAAGTATTTAAAGTGGTGTATTATATTAGTTAGTTTATTAATTAATTGATGTATTTATTTGAAAGTAAAATTAATGATTGGAATTTT	-II9IIIIIIIIIIIIIIIIIII-IIIIIIIIIIIIIIIIIIIIIII-IIIII9I9IIIIIIIIIIIIIII-I9III--I-IIII9I9I-IIII9I9IIII9-9IIIIIII	YT:Z:UP
+LH00469:254:22HGFVLT4:2:1101:2400:1014_2:N:0:CATGGCTA+CACACATC/2	141	*	0	0	*	*	0	0	CATAAATTTTATTCAATAATCTAACATAAAAATAACCATTAAAAATATATCTTCTCTAATAAACAAAATTCCAATCATTAATTTTACTTTCAAATATATACATCAATTAAT	IIIIIIIIIIIIIIIIIIIIII9IIIIIIIIIII9IIIIIIIIIIIII9I9IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII99IIIIIIIIIIIIIIIII	YT:Z:UP
+
+>>> Writing bisulfite mapping results to 70M_pe.bam <<<
+
+
+Reading in the sequence files /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/70M/70M_R1.fastp-trim.fq.gz and /home/shared/8TB_HDD_02/cnmntgna/mytilus_methylation2/data/trimmed/fastp/raven_rebuild_01/70M/70M_R2.fastp-trim.fq.gz
+Processed 1000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:1111:13899:16997_1:N:0:CATGGCTA+CACACATC	NW_026963415.1	1
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:1111:13915:16997_1:N:0:CATGGCTA+CACACATC	NW_026963415.1	1
+Processed 2000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:1127:15307:14223_1:N:0:CATGGCTA+CACACATC	NW_026963309.1	1
+Processed 3000000 sequence pairs so far
+Processed 4000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:1138:28845:20401_1:N:0:CATGGCTA+CACACATC	NW_026963415.1	1
+Processed 5000000 sequence pairs so far
+Processed 6000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:1161:5969:27727_1:N:0:CATGGCTA+CACACATC	NW_026963808.1	24236
+Processed 7000000 sequence pairs so far
+Processed 8000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:1176:42044:4418_1:N:0:CATGGCTA+CACACATC	NW_026963684.1	18489
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:1177:15752:13621_1:N:0:CATGGCTA+CACACATC	NW_026963443.1	1
+Processed 9000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:1188:36234:11114_1:N:0:CATGGCTA+CACACATC	NW_026963443.1	56358
+Processed 10000000 sequence pairs so far
+Processed 11000000 sequence pairs so far
+Processed 12000000 sequence pairs so far
+Processed 13000000 sequence pairs so far
+Processed 14000000 sequence pairs so far
+Processed 15000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:1244:41728:21157_1:N:0:CATGGCTA+CACACATC	NW_026963443.1	2
+Processed 16000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:1255:26814:15456_1:N:0:CATGGCTA+CACACATC	NW_026963415.1	2
+Processed 17000000 sequence pairs so far
+Processed 18000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:1271:38556:24967_1:N:0:CATGGCTA+CACACATC	NW_026963793.1	2
+Processed 19000000 sequence pairs so far
+Processed 20000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:1295:13511:12430_1:N:0:CATGGCTA+CACACATC	NW_026963415.1	2
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:1297:51504:10315_1:N:0:CATGGCTA+CACACATC	NW_026963785.1	1
+Processed 21000000 sequence pairs so far
+Processed 22000000 sequence pairs so far
+Processed 23000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:1318:27712:6225_1:N:0:CATGGCTA+CACACATC	NW_026963740.1	1
+Processed 24000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:1329:42408:25388_1:N:0:CATGGCTA+CACACATC	NW_026963443.1	1
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:1329:25722:27012_1:N:0:CATGGCTA+CACACATC	NW_026963443.1	56361
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:1329:25714:27026_1:N:0:CATGGCTA+CACACATC	NW_026963443.1	56361
+Processed 25000000 sequence pairs so far
+Processed 26000000 sequence pairs so far
+Processed 27000000 sequence pairs so far
+Processed 28000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:1369:43436:6155_1:N:0:CATGGCTA+CACACATC	NW_026963404.1	3
+Processed 29000000 sequence pairs so far
+Processed 30000000 sequence pairs so far
+Processed 31000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:1398:36177:4404_1:N:0:CATGGCTA+CACACATC	NW_026963443.1	56357
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:1403:24718:14153_1:N:0:CATGGCTA+CACACATC	NW_026963673.1	26154
+Processed 32000000 sequence pairs so far
+Processed 33000000 sequence pairs so far
+Processed 34000000 sequence pairs so far
+Processed 35000000 sequence pairs so far
+Processed 36000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:1444:7320:12108_1:N:0:CATGGCTA+CACACATC	NW_026963443.1	56358
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:1444:7336:12108_1:N:0:CATGGCTA+CACACATC	NW_026963443.1	56358
+Processed 37000000 sequence pairs so far
+Processed 38000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:1462:16578:1798_1:N:0:CATGGCTA+CACACATC	NW_026963747.1	21179
+Processed 39000000 sequence pairs so far
+Processed 40000000 sequence pairs so far
+Processed 41000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:1498:2716:6407_1:N:0:CATGGCTA+CACACATC	NW_026963415.1	2
+Processed 42000000 sequence pairs so far
+Processed 43000000 sequence pairs so far
+Processed 44000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:2127:26337:14854_1:N:0:CATGGCTA+CACACATC	NW_026963415.1	2
+Processed 45000000 sequence pairs so far
+Processed 46000000 sequence pairs so far
+Processed 47000000 sequence pairs so far
+Processed 48000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:2164:19321:24673_1:N:0:CATGGCTA+CACACATC	NW_026963298.1	2989527
+Processed 49000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:2173:40377:16689_1:N:0:CATGGCTA+CACACATC	NW_026963443.1	1
+Processed 50000000 sequence pairs so far
+Processed 51000000 sequence pairs so far
+Processed 52000000 sequence pairs so far
+Processed 53000000 sequence pairs so far
+Processed 54000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:2222:22501:21521_1:N:0:CATGGCTA+CACACATC	NW_026963772.1	22185
+Processed 55000000 sequence pairs so far
+Processed 56000000 sequence pairs so far
+Processed 57000000 sequence pairs so far
+Processed 58000000 sequence pairs so far
+Processed 59000000 sequence pairs so far
+Processed 60000000 sequence pairs so far
+Processed 61000000 sequence pairs so far
+Processed 62000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:2314:4658:11814_1:N:0:CATGGCTA+CACACATC	NW_026963415.1	1
+Processed 63000000 sequence pairs so far
+Processed 64000000 sequence pairs so far
+Processed 65000000 sequence pairs so far
+Processed 66000000 sequence pairs so far
+Processed 67000000 sequence pairs so far
+Processed 68000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:2364:39867:20429_1:N:0:CATGGCTA+CACACATC	NW_026963443.1	56354
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:2364:39883:20429_1:N:0:CATGGCTA+CACACATC	NW_026963443.1	56354
+Processed 69000000 sequence pairs so far
+Processed 70000000 sequence pairs so far
+Processed 71000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:2404:37019:11632_1:N:0:CATGGCTA+CACACATC	NW_026963319.1	249901
+Processed 72000000 sequence pairs so far
+Chromosomal sequence could not be extracted for	LH00469:254:22HGFVLT4:2:2416:51237:12374_1:N:0:CATGGCTA+CACACATC	NW_026963795.1	1
