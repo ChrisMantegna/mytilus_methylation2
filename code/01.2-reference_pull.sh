@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # 01.2 | Fetch the pinned NCBI archive; keep annotation separate from index folder.
 source "$(dirname "${BASH_SOURCE[0]}")/00.1-common.sh"
-start 01.2-reference_pull
+require_compute; start 01.2-reference_pull
+mkdir -p "$REF_QC"
 require_tool curl; require_tool unzip; space_check "$REF_DIR"
 url="https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/$ASSEMBLY/download?include_annotation_type=GENOME_FASTA&include_annotation_type=GENOME_GFF&include_annotation_type=RNA_FASTA&include_annotation_type=CDS_FASTA&include_annotation_type=PROT_FASTA&include_annotation_type=SEQUENCE_REPORT&hydrated=FULLY_HYDRATED"
 zip="$REF_DIR/ref.zip"

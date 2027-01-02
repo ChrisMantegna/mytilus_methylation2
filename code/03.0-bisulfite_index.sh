@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
 # 03.0 | Prepare Bismark indexes and compare CT/GA index names to FASTA.
 source "$(dirname "${BASH_SOURCE[0]}")/00.1-common.sh"
-start 03.0-bisulfite_index
+require_compute; start 03.0-bisulfite_index
 require_tool "$BISMARK_PREP_BIN"; require_tool "$BOWTIE2_BIN"; require_tool "$BOWTIE2_INSPECT_BIN"
 require_file "$REF_QC/reference.PASS"
 [[ "$(cat "$REF_QC/reference.PASS")" == "$(file_sha "$GENOME_FASTA")" ]] || die "Reference changed after verification"
 space_check "$GENOME_DIR"
-lock_settings "$REF_QC/index" "reference_sha=$(file_sha "$GENOME_FASTA")" "bowtie2=$(version "$BOWTIE2_BIN")" "bismark_prep=$BISMARK_PREP_BIN"
+lock_settings "$REF_QC/index" "reference_sha=$(file_sha "$GENOME_FASTA")" "bowtie2=$(version "$BOWTIE2_BIN")" "container=$(container_id)"
 if [[ "${1:-}" != "--verify-only" && ! -s "$REF_QC/index/PASS" ]]; then
     if [[ -d "$GENOME_DIR/Bisulfite_Genome" ]]; then
         mv "$GENOME_DIR/Bisulfite_Genome" "$GENOME_DIR/Bisulfite_Genome.incomplete.$(date +%s).$$"

@@ -1,0 +1,41 @@
+#!/bin/bash
+#SBATCH --ntasks=1
+set -euo pipefail
+[[ -n "${SLURM_JOB_ID:-}" ]] || { echo "Submit via sbatch"; exit 1; }
+cd "$1"; stage="$2"; shift 2
+source code/00.0-config.sh
+[[ -s "$CONTAINER" && -s "$CONTAINER_RECORD" ]] || { echo "Build container first"; exit 1; }
+umask 077
+mode=full
+[[ "$stage" != smoke ]] || mode=smoke
+# Separate task-local temporary directories inside shared working storage.
+tmp="$WORK_ROOT/runs/$RUN_ID/$mode/tmp/${SLURM_JOB_ID}_${SLURM_ARRAY_TASK_ID:-0}"
+mkdir -p "$tmp"
+# Jobs can be restarted; never remove temporary files belonging to another task.
+run() {
+    apptainer exec --cleanenv \
+        --bind "$PROJECT_DIR:$PROJECT_DIR,$WORK_ROOT:$WORK_ROOT" \
+        --pwd "$PROJECT_DIR" --env "WGBS_IN_ALLOCATION=1,WGBS_MODE=$mode,WGBS_TMP=$tmp" \
+        "$CONTAINER" bash "$@"
+}
+case "$stage" in
+    environment)
+        run code/00.5-software_environment_record.sh
+        ;;
+    reference)
+        run code/01.2-reference_pull.sh
+        run code/01.3-reference_verify.sh
+        ;;
+    index)
+        run code/03.0-bisulfite_index.sh "$@"
+        ;;
+    smoke)
+        # Only this run uses provisional approval overrides, never production outputs.
+        for step in raw raw-summary trim trim-qc trim-summary align align-summary dedup mbias mbias-summary extract extract-summary; do
+            run code/10-stage.sh "$step" 0
+        done
+        ;;
+    *)
+        run code/10-stage.sh "$stage" "${SLURM_ARRAY_TASK_ID:-0}"
+        ;;
+esac

@@ -1,0 +1,23 @@
+#!/bin/bash
+#SBATCH --job-name=wgbs-build
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=4
+#SBATCH --mem=24G
+#SBATCH --time=02:00:00
+set -euo pipefail
+cd "$1"
+source code/00.0-config.sh
+mkdir -p "$WORK_ROOT/containers"
+[[ ! -e "$CONTAINER" ]] || { echo "Container already exists; do not overwrite a used image."; exit 1; }
+tmp="$(mktemp -d /tmp/wgbs-build.XXXXXX)"
+trap 'rm -rf "$tmp"' EXIT
+export APPTAINER_TMPDIR="$tmp"
+export APPTAINER_CACHEDIR="$tmp/cache"
+apptainer build "$tmp/wgbs.sif" containers/wgbs.def
+apptainer exec --cleanenv "$tmp/wgbs.sif" bash -c 'for t in fastqc fastp multiqc bismark bismark_genome_preparation bowtie2 bowtie2-inspect samtools deduplicate_bismark bismark_methylation_extractor python3 curl unzip; do command -v "$t" || exit 1; done; bismark --version'
+apptainer exec --cleanenv "$tmp/wgbs.sif" cat /opt/wgbs-conda-explicit.txt > "$WORK_ROOT/containers/conda-explicit.txt"
+cp "$tmp/wgbs.sif" "$CONTAINER.part"
+sha256sum "$CONTAINER.part" | awk '{print $1}' > "$CONTAINER_RECORD.part"
+mv "$CONTAINER.part" "$CONTAINER"
+mv "$CONTAINER_RECORD.part" "$CONTAINER_RECORD"
+chmod a-w "$CONTAINER" "$CONTAINER_RECORD"

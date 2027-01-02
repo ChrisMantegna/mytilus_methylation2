@@ -32,11 +32,13 @@ lock_settings() {
     mkdir -p "$folder"
     local proposed
     proposed="$(printf '%s\n' "$@")"
-    if [[ -e "$folder/settings.txt" ]]; then
-        [[ "$(cat "$folder/settings.txt")" == "$proposed" ]] || die "Settings changed in $folder. Use a new RUN_ID."
-    else
-        printf '%s\n' "$proposed" > "$folder/settings.txt"
-    fi
+    local tmp
+    tmp="$(mktemp "$folder/.settings.XXXXXX")"
+    printf '%s\n' "$proposed" > "$tmp"
+    # Atomic hardlink: concurrent array tasks cannot write a partial settings file.
+    if ln "$tmp" "$folder/settings.txt" 2>/dev/null; then :; fi
+    rm -f "$tmp"
+    [[ -s "$folder/settings.txt" && "$(cat "$folder/settings.txt")" == "$proposed" ]] || die "Settings changed in $folder. Use a new RUN_ID."
 }
 version() { "$1" --version 2>&1 || die "Cannot get version from $1"; }
 file_sha() { sha256sum "$1" | awk '{print $1}'; }
@@ -109,3 +111,9 @@ check_cov() {
     {err=$4-100*$5/($5+$6); if(err>0.02 || err< -0.02) bad++}
     END{if(NR==0 || bad){print "Invalid coverage rows:",bad+0,"records:",NR > "/dev/stderr";exit 1}}'
 }
+
+require_compute() {
+    [[ -n "${SLURM_JOB_ID:-}" || -n "${WGBS_IN_ALLOCATION:-}" ]] || die "Run this stage via Slurm, not the login node."
+}
+container_id() { require_file "$CONTAINER_RECORD"; awk 'NR==1{print $1}' "$CONTAINER_RECORD"; }
+manifest_id() { file_sha "$MANIFEST"; }

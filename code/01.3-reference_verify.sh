@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # 01.3 | Verify FASTA identity, sequence count, bases and complete NCBI dictionary.
 source "$(dirname "${BASH_SOURCE[0]}")/00.1-common.sh"
-start 01.3-reference_verify
+require_compute; start 01.3-reference_verify
 require_tool python3; require_file "$GENOME_FASTA"
 REPORT="$REF_DIR/unpacked/ncbi_dataset/data/$ASSEMBLY/sequence_report.jsonl"
 require_file "$REPORT"; mkdir -p "$REF_QC"

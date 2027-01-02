@@ -1,0 +1,17 @@
+Bootstrap: docker
+From: condaforge/miniforge3:24.11.3-0
+
+%post
+    set -eu
+    # Explicit legacy Bismark to retain the CLI and BAM/report semantics of the Raven scripts.
+    conda create -y -n wgbs --override-channels --strict-channel-priority \
+      -c conda-forge -c bioconda \
+      bismark=0.25.1 bowtie2=2.5 samtools=1.21 fastp=0.24 fastqc=0.12 multiqc=1.27 \
+      python=3.11 curl unzip coreutils gzip findutils
+    conda list -n wgbs --explicit > /opt/wgbs-conda-explicit.txt
+    conda clean -afy
+
+%environment
+    export PATH=/opt/conda/envs/wgbs/bin:$PATH
+    export LC_ALL=C
+    export LANG=C
